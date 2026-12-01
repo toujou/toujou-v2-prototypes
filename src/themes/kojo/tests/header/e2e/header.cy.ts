@@ -1,7 +1,7 @@
 /// <reference types="cypress" />
 
-const desktopViewportHeight = Cypress.env('desktopViewportHeight');
-const colors = Cypress.env('colors');
+const desktopViewportHeight = Cypress.expose('desktopViewportHeight');
+const colors = Cypress.expose('colors');
 
 describe('header', () => {
     beforeEach(() => {

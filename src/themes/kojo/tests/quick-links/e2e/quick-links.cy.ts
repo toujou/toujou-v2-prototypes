@@ -1,8 +1,8 @@
 /// <reference types="cypress" />
 /// <reference types="cypress-real-events" />
 
-const colors = Cypress.env('colors');
-const tokens = Cypress.env('tokens');
+const colors = Cypress.expose('colors');
+const tokens = Cypress.expose('tokens');
 
 const quickLinksSelector = '.quick-links';
 const firstQuickLinkSelector = '.quick-links .quick-links__item:first-child .quick-link';

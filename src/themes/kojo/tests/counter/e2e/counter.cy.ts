@@ -1,7 +1,7 @@
 /// <reference types="cypress" />
 
-const colors = Cypress.env('colors');
-const tokens = Cypress.env('tokens');
+const colors = Cypress.expose('colors');
+const tokens = Cypress.expose('tokens');
 
 // @ts-ignore
 import ToujouCounter from '../../../../node_modules/@toujou/toujou-counter';

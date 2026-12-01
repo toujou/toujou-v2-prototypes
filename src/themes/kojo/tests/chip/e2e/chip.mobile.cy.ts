@@ -1,8 +1,8 @@
 /// <reference types="cypress" />
 /// <reference types="cypress-real-events" />
 
-const colors = Cypress.env('colors');
-const tokens = Cypress.env('tokens');
+const colors = Cypress.expose('colors');
+const tokens = Cypress.expose('tokens');
 
 describe('toujou-chip [mobile]', () => {
     beforeEach(() => {
@@ -164,10 +164,10 @@ describe('toujou-chip - background-colors [mobile]', () => {
             e[0].setAttribute('chip-bg-color', 'font-light');
         });
         cy.get('.chip').should('have.css', 'background-color', colors.colorFontLight);
-        cy.get('.chip').should('have.css', 'color', colors.colorFontDark);
+        cy.get('.chip').should('have.css', 'color', colors.colorBg);
         cy.get('.chip').realHover();
         cy.get('.chip').should('have.css', 'background-color', colors.colorFontLight);
-        cy.get('.chip').should('have.css', 'color', colors.colorFontDark);
+        cy.get('.chip').should('have.css', 'color', colors.colorBg);
         cy.get('.chip').then((e) => {
             e[0].setAttribute('is-clickable', '');
         });

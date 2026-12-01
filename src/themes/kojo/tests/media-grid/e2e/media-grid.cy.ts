@@ -1,7 +1,7 @@
 /// <reference types="cypress" />
 /// <reference types="cypress-real-events" />
 
-const tokens = Cypress.env('tokens');
+const tokens = Cypress.expose('tokens');
 
 describe('media grid', () => {
     beforeEach(() => {

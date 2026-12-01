@@ -1,9 +1,9 @@
 /// <reference types="cypress" />
 
-const desktopViewportWidth = Cypress.env('desktopViewportWidth');
+const desktopViewportWidth = Cyress.expose('desktopViewportWidth');
 
-const colors = Cypress.env('colors');
-const tokens = Cypress.env('tokens');
+const colors = Cypress.expose('colors');
+const tokens = Cypress.expose('tokens');
 
 describe('header', () => {
     beforeEach(() => {

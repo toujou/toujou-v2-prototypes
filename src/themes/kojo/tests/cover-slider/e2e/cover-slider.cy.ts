@@ -1,7 +1,7 @@
 /// <reference types="cypress" />
 /// <reference types="cypress-real-events" />
 
-const colors = Cypress.env('colors');
+const colors = Cypress.expose('colors');
 
 describe('toujou-cover-slider - desktop', () => {
     beforeEach(() => {

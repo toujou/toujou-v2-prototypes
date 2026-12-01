@@ -1,6 +1,6 @@
 /// <reference types="cypress" />
 
-const colors = Cypress.env('colors');
+const colors = Cypress.expose('colors');
 
 describe('Forms / input group [mobile]', () => {
     beforeEach(() => {

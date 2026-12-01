@@ -23,9 +23,9 @@ export function createThemeConfig(themeName: keyof typeof themes) {
             specPattern: theme.specPattern,
             ...theme.e2e,
         },
-        env: {
-            ...baseConfig.env,
-            ...theme.env,
+        expose: {
+            ...baseConfig.expose,
+            ...theme.expose,
         },
     });
 }

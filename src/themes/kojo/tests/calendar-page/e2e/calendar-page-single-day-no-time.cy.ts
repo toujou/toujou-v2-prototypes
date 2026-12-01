@@ -3,8 +3,8 @@
 
 import { CALENDAR_PAGE_SELECTORS } from "../calendar-page-selectors";
 
-const colors = Cypress.env('colors');
-const tokens = Cypress.env('tokens');
+const colors = Cypress.expose('colors');
+const tokens = Cypress.expose('tokens');
 
 describe('Calendar page no time', () => {
     beforeEach(() => {

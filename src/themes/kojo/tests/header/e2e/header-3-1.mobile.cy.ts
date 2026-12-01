@@ -1,9 +1,9 @@
 /// <reference types="cypress" />
 
-const mobileViewportWidth = Cypress.env('mobileViewportWidth');
+const mobileViewportWidth = Cyress.expose('mobileViewportWidth');
 
-const colors = Cypress.env('colors');
-const tokens = Cypress.env('tokens');
+const colors = Cypress.expose('colors');
+const tokens = Cypress.expose('tokens');
 
 describe('header [mobile]', () => {
     beforeEach(() => {

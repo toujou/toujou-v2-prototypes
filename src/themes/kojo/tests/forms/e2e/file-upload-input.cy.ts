@@ -1,8 +1,8 @@
 /// <reference types="cypress" />
 /// <reference types="cypress-real-events" />
 
-const tokens = Cypress.env('tokens');
-const colors = Cypress.env('colors');
+const tokens = Cypress.expose('tokens');
+const colors = Cypress.expose('colors');
 
 describe('Forms / file upload', () => {
     beforeEach(() => {

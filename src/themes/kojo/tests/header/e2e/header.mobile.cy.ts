@@ -1,8 +1,8 @@
 /// <reference types="cypress" />
 
-const mobileViewportHeight = Cypress.env('mobileViewportHeight');
+const mobileViewportHeight = Cyress.expose('mobileViewportHeight');
 
-const colors = Cypress.env('colors');
+const colors = Cypress.expose('colors');
 
 describe('header [mobile]', () => {
     beforeEach(() => {

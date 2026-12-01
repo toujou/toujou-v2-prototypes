@@ -10,7 +10,7 @@ export type ThemeDefinition = {
     name: string;
     specPattern: string;
     /** Partial overrides merged on top of baseConfig.env (e.g., theme-specific colors) */
-    env?: DeepPartial<typeof baseConfig.env>;
+    expose?: DeepPartial<typeof baseConfig.expose>;
     /** Partial overrides merged on top of baseConfig.e2e (e.g. viewport, timeouts) */
     e2e?: Partial<typeof baseConfig.e2e>;
 };
@@ -29,7 +29,7 @@ export const themes: Record<ThemeKey, ThemeDefinition> = {
     toujou: {
         name: THEME_MANIFEST.toujou.key,
         specPattern: THEME_MANIFEST.toujou.specPattern,
-        env: {
+        expose: {
             colors: {
                 colorPrimary: 'rgb(200, 50, 80)',
             },
