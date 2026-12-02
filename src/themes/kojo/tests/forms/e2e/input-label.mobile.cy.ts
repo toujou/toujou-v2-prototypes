@@ -1,12 +1,13 @@
 /// <reference types="cypress" />
 
-const colors = Cypress.expose('colors');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
 const tokens = Cypress.expose('tokens');
 
 describe('Forms / input label [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-forms--text-inputs');
+        captureColors();
     });
 
     it('has correct styles', () => {
@@ -31,6 +32,7 @@ describe('Forms / input label - disabled group [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-forms--text-inputs&args=state:disabled');
+        captureColors();
     });
 
     it('has correct styles when group is disabled', () => {
@@ -42,6 +44,7 @@ describe('Forms / input label - success group [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-forms--text-inputs&args=state:success');
+        captureColors();
     });
 
     it('has correct styles when group has success', () => {
@@ -53,6 +56,7 @@ describe('Forms / input label - error group [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-forms--text-inputs&args=state:error');
+        captureColors();
     });
 
     it('has correct styles when group has error', () => {

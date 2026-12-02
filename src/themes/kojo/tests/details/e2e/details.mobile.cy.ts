@@ -1,11 +1,12 @@
 /// <reference types="cypress" />
 
-const colors = Cypress.expose('colors');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
 
 describe('toujou-details [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-accordion--details');
+        captureColors();
     })
 
     it('opens / closes on title click', () => {

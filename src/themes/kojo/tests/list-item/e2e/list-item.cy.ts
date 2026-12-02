@@ -1,6 +1,6 @@
 /// <reference types="cypress" />
 
-const colors = Cypress.expose('colors');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
 const tokens = Cypress.expose('tokens');
 
 const firstCardSelector = '.item-collection__item:first-child .collection-item';
@@ -8,6 +8,7 @@ const firstCardSelector = '.item-collection__item:first-child .collection-item';
 describe('list item - type default', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-collectionlists--list-item-default');
+        captureColors();
     });
 
     it('has correct class, attributes and tag name', () => {
@@ -90,6 +91,7 @@ describe('list item - type default', () => {
 describe('list item - type blog', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-collectionlists--list-item-blog');
+        captureColors();
         // @ts-ignore
         cy.get(`${firstCardSelector} .collection-item__button`).resetRealHover();
     });
@@ -120,6 +122,7 @@ describe('list item - type blog', () => {
 describe('list item - type event', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-collectionlists--list-item-event');
+        captureColors();
         // @ts-ignore
         cy.get(`${firstCardSelector} .collection-item__button`).resetRealHover();
     });
@@ -151,6 +154,7 @@ describe('list item - type event', () => {
 describe('collection item - type trip', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-collectionlists--list-item-trip');
+        captureColors();
         // @ts-ignore
         cy.get(`${firstCardSelector} .collection-item__button`).resetRealHover();
     });

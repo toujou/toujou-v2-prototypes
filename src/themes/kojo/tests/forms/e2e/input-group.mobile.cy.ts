@@ -1,6 +1,6 @@
 /// <reference types="cypress" />
 
-const colors = Cypress.expose('colors');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
 
 describe('Forms / input group [mobile]', () => {
     beforeEach(() => {
@@ -26,6 +26,7 @@ describe('Forms / input group with error [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-forms--text-inputs&args=state:error');
+        captureColors();
     });
 
     it('input group has correct styles', () => {
@@ -43,6 +44,7 @@ describe('Forms / input group with success [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-forms--text-inputs&args=state:success');
+        captureColors();
     });
 
     it('input group has correct styles', () => {

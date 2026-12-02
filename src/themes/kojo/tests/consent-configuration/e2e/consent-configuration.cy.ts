@@ -1,11 +1,12 @@
 /// <reference types="cypress" />
 
-const colors = Cypress.expose('colors');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
 const tokens = Cypress.expose('tokens');
 
 describe('consent configuration', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-consent--consent-configuration');
+        captureColors();
     });
 
     it('has correct attributes', () => {
@@ -48,6 +49,7 @@ describe('consent configuration', () => {
 describe('consent configuration with warning', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-consent--consent-configuration&args=showError:true');
+        captureColors();
     });
 
     it('consent widget warning element has correct styles', () => {

@@ -1,12 +1,13 @@
 /// <reference types="cypress" />
 /// <reference types="cypress-real-events" />
 
-const colors = Cypress.expose('colors');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
 const tokens = Cypress.expose('tokens');
 
 describe('blog plugin: archive', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-blog-plugin--archive');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
     });

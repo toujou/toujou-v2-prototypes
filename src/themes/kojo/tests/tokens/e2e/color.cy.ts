@@ -1,10 +1,11 @@
 /// <reference types="cypress" />
 
-const colors = Cypress.expose('colors');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
 
 describe('Tokens - color primary', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=tokens-color--primary-color');
+        captureColors();
     });
 
     it('has correct values for the primary color variables', () => {
@@ -17,6 +18,7 @@ describe('Tokens - color primary', () => {
 describe('Tokens - color secondary', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=tokens-color--secondary-color');
+        captureColors();
     });
 
     it('has correct values for the secondary color variables', () => {
@@ -29,6 +31,7 @@ describe('Tokens - color secondary', () => {
 describe('Tokens - color font', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=tokens-color--font-color');
+        captureColors();
     });
 
     it('has correct values for the font color variables', () => {
@@ -41,6 +44,7 @@ describe('Tokens - color font', () => {
 describe('Tokens - color extra', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=tokens-color--color-extra');
+        captureColors();
     });
 
     it('has correct values for the extra color variables', () => {
@@ -54,6 +58,7 @@ describe('Tokens - color extra', () => {
 describe('Tokens - color system', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=tokens-color--system-colors');
+        captureColors();
     });
 
     it('has correct values for the system color variables', () => {

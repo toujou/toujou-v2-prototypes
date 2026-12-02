@@ -1,7 +1,7 @@
 /// <reference types="cypress" />
 /// <reference types="cypress-real-events" />
 
-const colors = Cypress.expose('colors');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
 const tokens = Cypress.expose('tokens');
 
 const quickLinksSelector = '.quick-links';
@@ -12,6 +12,7 @@ const firstQuickLinkSelector = '.quick-links .quick-links__item:first-child .qui
 describe('quick-links - default', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-quicklinks--quick-links');
+        captureColors();
         // @ts-ignore
         cy.get('body').realHover();
         // @ts-ignore
@@ -107,6 +108,7 @@ describe('quick-links - default', () => {
 describe('quick-links - bgColor primary', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-quicklinks--quick-links&args=bgColor:primary');
+        captureColors();
         // @ts-ignore
         cy.get(firstQuickLinkSelector).resetRealHover();
     });
@@ -129,6 +131,7 @@ describe('quick-links - bgColor primary', () => {
 describe('quick-links - bgColor secondary', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-quicklinks--quick-links&args=bgColor:secondary');
+        captureColors();
         // @ts-ignore
         cy.get(firstQuickLinkSelector).resetRealHover();
     });
@@ -150,6 +153,7 @@ describe('quick-links - bgColor secondary', () => {
 describe('quick-links - bgColor font', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-quicklinks--quick-links&args=bgColor:inverted');
+        captureColors();
         // @ts-ignore
         cy.get(firstQuickLinkSelector).resetRealHover();
     });
@@ -316,6 +320,7 @@ describe('quick-links - iconOnly true', () => {
 describe('quick-links - iconOnly false', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-quicklinks--quick-links&args=iconOnly:false');
+        captureColors();
         // @ts-ignore
         cy.get(firstQuickLinkSelector).resetRealHover();
     });

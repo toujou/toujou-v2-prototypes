@@ -1,13 +1,14 @@
 /// <reference types="cypress" />
 /// <reference types="cypress-real-events" />
 
-const colors = Cypress.expose('colors');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
 const tokens = Cypress.expose('tokens');
 
 describe('Forms / multi-select input [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-forms--other-inputs');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
     });
@@ -46,6 +47,7 @@ describe('Forms / multi-select input - disabled [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-forms--other-inputs&args=state:disabled');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
     });
@@ -69,6 +71,7 @@ describe('Forms / multi-select - success [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-forms--other-inputs&args=state:success');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
     });
@@ -83,6 +86,7 @@ describe('Forms / multi-select - error [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-forms--other-inputs&args=state:error');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
     });

@@ -29,11 +29,6 @@ export const themes: Record<ThemeKey, ThemeDefinition> = {
     toujou: {
         name: THEME_MANIFEST.toujou.key,
         specPattern: THEME_MANIFEST.toujou.specPattern,
-        expose: {
-            colors: {
-                colorPrimary: 'rgb(200, 50, 80)',
-            },
-        },
     },
 };
 

@@ -1,7 +1,7 @@
 /// <reference types="cypress" />
 /// <reference types="cypress-real-events" />
 
-const colors = Cypress.expose('colors');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
 const tokens = Cypress.expose('tokens');
 
 const firstCardSelector = '.card-collection__item:first-child .collection-item';
@@ -10,6 +10,7 @@ describe('collection item - type default [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-collectioncards--card-default');
+        captureColors();
         // @ts-ignore
         cy.get(`${firstCardSelector} .collection-item__button`).resetRealHover();
     });
@@ -100,6 +101,7 @@ describe('collection item - type default, style primary [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-collectioncards--card-default&args=elementDesign:primary');
+        captureColors();
         // @ts-ignore
         cy.get(`${firstCardSelector} .collection-item__button`).resetRealHover();
     });
@@ -125,6 +127,7 @@ describe('collection item - type default, style secondary [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-collectioncards--card-default&args=elementDesign:secondary');
+        captureColors();
         // @ts-ignore
         cy.get(`${firstCardSelector} .collection-item__button`).resetRealHover();
     });
@@ -150,6 +153,7 @@ describe('collection item - type default, style inverted [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-collectioncards--card-default&args=elementDesign:inverted');
+        captureColors();
         // @ts-ignore
         cy.get(`${firstCardSelector} .collection-item__button`).resetRealHover();
     });
@@ -175,6 +179,7 @@ describe('collection item - type blog [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-collectioncards--card-blog');
+        captureColors();
         // @ts-ignore
         cy.get(`${firstCardSelector} .collection-item__button`).resetRealHover();
     });
@@ -206,6 +211,7 @@ describe('collection item - type event [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-collectioncards--card-event');
+        captureColors();
         // @ts-ignore
         cy.get(`${firstCardSelector} .collection-item__button`).resetRealHover();
     });
@@ -240,6 +246,7 @@ describe('collection item - type trip [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-collectioncards--card-trip');
+        captureColors();
         // @ts-ignore
         cy.get(`${firstCardSelector} .collection-item__button`).resetRealHover();
     });
@@ -321,6 +328,7 @@ describe('collection item - type person [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-collectioncards--card-person');
+        captureColors();
         // @ts-ignore
         cy.get(`${firstCardSelector}`).resetRealHover();
     });

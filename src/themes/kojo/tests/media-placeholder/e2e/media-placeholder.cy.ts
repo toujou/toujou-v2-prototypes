@@ -1,11 +1,12 @@
 /// <reference types="cypress" />
 
-const colors = Cypress.expose('colors');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
 const tokens = Cypress.expose('tokens');
 
 describe('rating-placeholder', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-mediaplaceholder--media-placeholder');
+        captureColors();
     });
 
     it('has correct class and tag name', () => {
@@ -40,7 +41,7 @@ describe('rating-placeholder', () => {
         // @ts-ignore
         cy.get('.media-placeholder').after('-webkit-mask-repeat').should('eq', 'no-repeat');
         // @ts-ignore
-        cy.get('.media-placeholder').after('-webkit-mask-image').should('eq', 'url("http://localhost:6006/assets/icons/icon-image-circle-filled.svg")');
+        cy.get('.media-placeholder').after('-webkit-mask-image').should('eq', 'url("http://localhost:6006/src/themes/kojo/assets/icons/icon-image-circle-filled.svg")');
     });
 })
 
@@ -55,7 +56,7 @@ describe('rating-placeholder - video', () => {
 
     it('has correct styles', () => {
         // @ts-ignore
-        cy.get('.media-placeholder').after('-webkit-mask-image').should('eq', 'url("http://localhost:6006/assets/icons/icon-videocam-circle-filled.svg")');
+        cy.get('.media-placeholder').after('-webkit-mask-image').should('eq', 'url("http://localhost:6006/src/themes/kojo/assets/icons/icon-videocam-circle-filled.svg")');
     });
 })
 
@@ -70,7 +71,7 @@ describe('rating-placeholder - audio', () => {
 
     it('has correct styles', () => {
         // @ts-ignore
-        cy.get('.media-placeholder').after('-webkit-mask-image').should('eq', 'url("http://localhost:6006/assets/icons/icon-audiotrack-circle-filled.svg")');
+        cy.get('.media-placeholder').after('-webkit-mask-image').should('eq', 'url("http://localhost:6006/src/themes/kojo/assets/icons/icon-audiotrack-circle-filled.svg")');
     });
 })
 

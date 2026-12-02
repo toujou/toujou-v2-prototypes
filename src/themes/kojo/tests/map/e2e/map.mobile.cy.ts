@@ -1,13 +1,14 @@
 /// <reference types="cypress" />
 /// <reference types="cypress-real-events" />
 
-const colors = Cypress.expose('colors');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
 const tokens = Cypress.expose('tokens');
 
 describe('Map [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-map--map');
+        captureColors();
     });
 
     it('has correct class, tag name and structure', () => {
@@ -114,6 +115,7 @@ describe('Map hover [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-map--map');
+        captureColors();
         // @ts-ignore
         cy.get('.map-contact').resetRealHover();
     });

@@ -2,12 +2,13 @@
 /// <reference types="cypress-real-events" />
 
 const tokens = Cypress.expose('tokens');
-const colors = Cypress.expose('colors');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
 
 describe('Forms / file upload [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-forms--other-inputs');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
     });
@@ -52,6 +53,7 @@ describe('Forms / file upload input - disabled [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-forms--other-inputs&args=state:disabled');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
     });
@@ -74,6 +76,7 @@ describe('Forms / file upload input - success [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-forms--other-inputs&args=state:success');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
     });
@@ -89,6 +92,7 @@ describe('Forms / file upload input - error [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-forms--other-inputs&args=state:error');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
     });

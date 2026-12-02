@@ -1,12 +1,13 @@
 /// <reference types="cypress" />
 /// <reference types="cypress-real-events" />
 
-const colors = Cypress.expose('colors');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
 const tokens = Cypress.expose('tokens');
 
 describe('Forms / text input', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-forms--text-inputs');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
     });
@@ -39,6 +40,7 @@ describe('Forms / text input', () => {
 describe('Forms / text input - disabled', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-forms--text-inputs&args=state:disabled');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
     });
@@ -60,6 +62,7 @@ describe('Forms / text input - disabled', () => {
 describe('Forms / text input - success', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-forms--text-inputs&args=state:success');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
     });
@@ -74,6 +77,7 @@ describe('Forms / text input - success', () => {
 describe('Forms / text input - error', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-forms--text-inputs&args=state:error');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
     });

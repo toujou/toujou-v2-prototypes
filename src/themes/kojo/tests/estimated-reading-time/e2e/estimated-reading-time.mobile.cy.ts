@@ -1,12 +1,13 @@
 /// <reference types="cypress" />
 
-const colors = Cypress.expose('colors');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
 const tokens = Cypress.expose('tokens');
 
 describe('estimated-reading-time [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-estimatedreadingtime--estimated-reading-time');
+        captureColors();
     });
 
     it('has correct class and tag name', () => {

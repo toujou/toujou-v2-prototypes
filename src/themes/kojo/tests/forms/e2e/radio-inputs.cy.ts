@@ -1,12 +1,13 @@
 /// <reference types="cypress" />
 /// <reference types="cypress-real-events" />
 
-const colors = Cypress.expose('colors');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
 const tokens = Cypress.expose('tokens');
 
 describe('Forms / radio input', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-forms--radio-inputs');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
     });
@@ -61,6 +62,7 @@ describe('Forms / radio input', () => {
 describe('Forms / radio input - disabled', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-forms--radio-inputs&args=state:disabled');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
     });
@@ -88,6 +90,7 @@ describe('Forms / radio input - disabled', () => {
 describe('Forms / radio input - success', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-forms--radio-inputs&args=state:success');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
     });
@@ -104,6 +107,7 @@ describe('Forms / radio input - success', () => {
 describe('Forms / radio input - error', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-forms--radio-inputs&args=state:error');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
     });

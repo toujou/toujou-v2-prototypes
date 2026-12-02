@@ -1,10 +1,11 @@
 /// <reference types="cypress" />
 
-const colors = Cypress.expose('colors');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
 
 describe('top button', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-topbutton--topbutton');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
         cy.scrollTo('top').wait(1000);

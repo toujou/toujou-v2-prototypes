@@ -1,11 +1,12 @@
 /// <reference types="cypress" />
 
-const colors = Cypress.expose('colors');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
 const tokens = Cypress.expose('tokens');
 
 describe('inpage-nav desktop - default', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-inpage-nav--inpage-nav');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
     });
@@ -162,6 +163,7 @@ describe('inpage-nav desktop - default', () => {
 describe('inpage-nav desktop - primary', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-inpage-nav--inpage-nav&args=elementDesign:primary');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
     });
@@ -217,6 +219,7 @@ describe('inpage-nav desktop - primary', () => {
 describe('inpage-nav desktop - secondary', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-inpage-nav--inpage-nav&args=elementDesign:secondary');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
     });
@@ -273,6 +276,7 @@ describe('inpage-nav desktop - secondary', () => {
 describe('inpage-nav desktop - inverted', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-inpage-nav--inpage-nav&args=elementDesign:inverted');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
     });

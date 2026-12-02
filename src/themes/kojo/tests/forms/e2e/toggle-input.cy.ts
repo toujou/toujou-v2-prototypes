@@ -1,12 +1,13 @@
 /// <reference types="cypress" />
 /// <reference types="cypress-real-events" />
 
-const colors = Cypress.expose('colors');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
 const tokens = Cypress.expose('tokens');
 
 describe('Forms / toggle input', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-forms--toggle-inputs');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
     });
@@ -98,6 +99,7 @@ describe('Forms / toggle input', () => {
 describe('Forms / toggle - disabled', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-forms--toggle-inputs&args=isDisabled:true');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
     });

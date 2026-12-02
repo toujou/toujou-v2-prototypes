@@ -1,7 +1,7 @@
 /// <reference types="cypress" />
 /// <reference types="cypress-real-events" />
 
-const colors = Cypress.expose('colors');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
 const tokens = Cypress.expose('tokens');
 
 describe('toujou-chip', () => {
@@ -17,6 +17,7 @@ describe('toujou-chip', () => {
 describe('toujou-chip - background-colors', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-chip--chip');
+        captureColors();
         // @ts-ignore
         cy.get('.chip').resetRealHover();
     });

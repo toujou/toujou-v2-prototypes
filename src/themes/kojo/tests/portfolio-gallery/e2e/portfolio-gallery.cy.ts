@@ -1,12 +1,13 @@
 /// <reference types="cypress" />
 /// <reference types="cypress-real-events" />
 
-const colors = Cypress.expose('colors');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
 const tokens = Cypress.expose('tokens');
 
 describe('Portfolio gallery', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-portfolio-gallery--portfolio-gallery');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
     });
@@ -136,7 +137,7 @@ describe('Portfolio gallery', () => {
         // @ts-ignore
         cy.get('.portfolio-gallery .slider-slide:nth-child(1) .portfolio-gallery__link').after('-webkit-mask-repeat').should('eq', 'no-repeat');
         // @ts-ignore
-        cy.get('.portfolio-gallery .slider-slide:nth-child(1) .portfolio-gallery__link').after('-webkit-mask-image').should('eq', 'url("http://localhost:6006/assets/icons/icon-image-circle-filled.svg")');
+        cy.get('.portfolio-gallery .slider-slide:nth-child(1) .portfolio-gallery__link').after('-webkit-mask-image').should('eq', 'url("http://localhost:6006/src/themes/kojo/assets/icons/icon-image-circle-filled.svg")');
         // @ts-ignore
         cy.get('.portfolio-gallery .slider-slide:nth-child(1) .portfolio-gallery__link').after('pointer-events').should('eq', 'none');
         // @ts-ignore

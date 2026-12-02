@@ -1,11 +1,12 @@
 /// <reference types="cypress" />
 
-const colors = Cypress.expose('colors');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
 const tokens = Cypress.expose('tokens');
 
 describe('blockquote', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-blockquote--blockquote');
+        captureColors();
     });
 
     it('has correct class and tag name', () => {
@@ -75,7 +76,7 @@ describe('blockquote', () => {
         // @ts-ignore
         cy.get('toujou-blockquote .blockquote__blockquote').before('background-color').should('eq', colors.colorFontDark);
         // @ts-ignore
-        cy.get('toujou-blockquote .blockquote__blockquote').before('-webkit-mask-image').should('eq', 'url("http://localhost:6006/assets/icons/icon-blockquote-round.svg")');
+        cy.get('toujou-blockquote .blockquote__blockquote').before('-webkit-mask-image').should('eq', 'url("http://localhost:6006/src/themes/kojo/assets/icons/icon-blockquote-round.svg")');
         // @ts-ignore
         cy.get('toujou-blockquote .blockquote__blockquote').before('-webkit-mask-position').should('eq', '50% 50%');
         // @ts-ignore
@@ -116,6 +117,7 @@ describe('blockquote - horizontal', () => {
 describe('blockquote - primary', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-blockquote--blockquote&args=elementDesign:primary');
+        captureColors();
     });
 
     it('has correct styles', () => {
@@ -130,6 +132,7 @@ describe('blockquote - primary', () => {
 describe('blockquote - secondary', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-blockquote--blockquote&args=elementDesign:secondary');
+        captureColors();
     });
 
     it('has correct styles', () => {
@@ -144,6 +147,7 @@ describe('blockquote - secondary', () => {
 describe('blockquote - inverted', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-blockquote--blockquote&args=elementDesign:inverted');
+        captureColors();
     });
 
     it('has correct styles', () => {

@@ -1,11 +1,12 @@
 /// <reference types="cypress" />
 
-const colors = Cypress.expose('colors');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
 const tokens = Cypress.expose('tokens');
 
 describe('content card - vertical', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-content-card--vertical-content-card');
+        captureColors();
         cy.get('body').click();
     });
 
@@ -75,6 +76,7 @@ describe('content card - vertical', () => {
 describe('content card - vertical - primary', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-content-card--vertical-content-card&args=cardVariant:primary');
+        captureColors();
         cy.get('body').click();
     });
 
@@ -90,6 +92,7 @@ describe('content card - vertical - primary', () => {
 describe('content card - vertical - secondary', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-content-card--vertical-content-card&args=cardVariant:secondary');
+        captureColors();
         cy.get('body').click();
     });
 
@@ -105,6 +108,7 @@ describe('content card - vertical - secondary', () => {
 describe('content card - vertical - inverted', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-content-card--vertical-content-card&args=cardVariant:inverted');
+        captureColors();
         cy.get('body').click();
     });
 

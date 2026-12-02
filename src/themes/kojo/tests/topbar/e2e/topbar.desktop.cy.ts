@@ -1,11 +1,12 @@
 /// <reference types="cypress" />
 
-const colors = Cypress.expose('colors');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
 const tokens = Cypress.expose('tokens');
 
 describe('topbar [desktop]', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-topbar--topbar');
+        captureColors();
     });
 
     it('it has correct attributes', () => {

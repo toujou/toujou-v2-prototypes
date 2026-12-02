@@ -1,11 +1,12 @@
 /// <reference types="cypress" />
 
-const colors = Cypress.expose('colors');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
 const tokens = Cypress.expose('tokens');
 
 describe('opening hours', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=pages-organization--organization-no-content');
+        captureColors();
     });
 
     it('has correct class and tag name', () => {

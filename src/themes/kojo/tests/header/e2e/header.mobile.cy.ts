@@ -2,7 +2,7 @@
 
 const mobileViewportHeight = Cyress.expose('mobileViewportHeight');
 
-const colors = Cypress.expose('colors');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
 
 describe('header [mobile]', () => {
     beforeEach(() => {
@@ -258,6 +258,7 @@ describe('header - accent color [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-header--header');
+        captureColors();
         // @ts-ignore
         cy.get('.header').resetRealHover();
     });

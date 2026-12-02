@@ -1,10 +1,11 @@
 /// <reference types="cypress" />
 
-const colors = Cypress.expose('colors');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
 
 describe('slider--logo', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-media--slider-logo');
+        captureColors();
     });
 
     it('has correct attributes', () => {

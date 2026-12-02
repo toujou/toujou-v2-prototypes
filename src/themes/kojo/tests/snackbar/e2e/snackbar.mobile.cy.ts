@@ -1,11 +1,12 @@
 /// <reference types="cypress" />
 
-const colors = Cypress.expose('colors');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
 
 describe('toujou-snackbar action [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-snackbar--snackbar&args=snackbarType:action');
+        captureColors();
     });
 
     it('has correct structure', () => {
@@ -42,6 +43,7 @@ describe('toujou-snackbar action info [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-snackbar--snackbar&args=snackbarType:action');
+        captureColors();
     });
 
     it('has correct info styles', () => {

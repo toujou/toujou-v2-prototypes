@@ -1,12 +1,13 @@
 /// <reference types="cypress" />
 
-const colors = Cypress.expose('colors');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
 const tokens = Cypress.expose('tokens');
 
 describe('inpage-nav mobile - default', () => {
     beforeEach(() => {
         cy.viewport('iphone-6')
         cy.visit('/iframe.html?viewMode=story&id=components-inpage-nav--inpage-nav');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
         cy.wait(1000);
@@ -140,6 +141,7 @@ describe('inpage-nav mobile - primary', () => {
     beforeEach(() => {
         cy.viewport('iphone-6')
         cy.visit('/iframe.html?viewMode=story&id=components-inpage-nav--inpage-nav&args=elementDesign:primary');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
     });
@@ -160,6 +162,7 @@ describe('inpage-nav mobile - secondary', () => {
     beforeEach(() => {
         cy.viewport('iphone-6')
         cy.visit('/iframe.html?viewMode=story&id=components-inpage-nav--inpage-nav&args=elementDesign:secondary');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
     });
@@ -180,6 +183,7 @@ describe('inpage-nav mobile - inverted', () => {
     beforeEach(() => {
         cy.viewport('iphone-6')
         cy.visit('/iframe.html?viewMode=story&id=components-inpage-nav--inpage-nav&args=elementDesign:inverted');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
     });

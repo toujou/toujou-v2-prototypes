@@ -1,11 +1,12 @@
 /// <reference types="cypress" />
 
-const colors = Cypress.expose('colors');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
 const tokens = Cypress.expose('tokens');
 
 describe('headline h6', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-headlines--headline-h-6');
+        captureColors();
     });
 
     it('has correct default styles', () => {

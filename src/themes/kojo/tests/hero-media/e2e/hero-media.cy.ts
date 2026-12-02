@@ -1,12 +1,13 @@
 /// <reference types="cypress" />
 /// <reference types="cypress-real-events" />
 
-const colors = Cypress.expose('colors');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
 const tokens = Cypress.expose('tokens');
 
 describe('hero media', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-media--hero-media');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
         cy.wait(300);
@@ -57,6 +58,7 @@ describe('hero media', () => {
 describe('hero media - alpha title', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-media--hero-media&args=headerSize:alpha');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
     });
@@ -71,6 +73,7 @@ describe('hero media - alpha title', () => {
 describe('hero media - beta title', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-media--hero-media&args=headerSize:beta');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
     });
@@ -85,6 +88,7 @@ describe('hero media - beta title', () => {
 describe('hero media - gamma title', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-media--hero-media&args=headerSize:gamma');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
     });
@@ -99,6 +103,7 @@ describe('hero media - gamma title', () => {
 describe('hero media - delta title', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-media--hero-media&args=headerSize:delta');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
     });
@@ -113,6 +118,7 @@ describe('hero media - delta title', () => {
 describe('hero media - epsilon title', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-media--hero-media&args=headerSize:epsilon');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
     });
@@ -127,6 +133,7 @@ describe('hero media - epsilon title', () => {
 describe('hero media - omega title', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-media--hero-media&args=headerSize:omega');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
     });
@@ -180,6 +187,7 @@ describe('hero media - header alignment right', () => {
 describe('hero media - hover', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-media--hero-media&args=headerAlignment:right');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
     });

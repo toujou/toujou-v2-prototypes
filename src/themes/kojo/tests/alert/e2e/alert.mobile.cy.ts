@@ -1,12 +1,13 @@
 /// <reference types="cypress" />
 
-const colors = Cypress.expose('colors');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
 const tokens = Cypress.expose('tokens');
 
 describe('alert [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6')
         cy.visit('/iframe.html?viewMode=story&id=components-alert--alert');
+        captureColors();
     });
 
     it('has correct class and tag name', () => {
@@ -33,6 +34,7 @@ describe('alert - primary [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6')
         cy.visit('/iframe.html?viewMode=story&id=components-alert--alert');
+        captureColors();
     });
 
     it('has correct primary styles', () => {
@@ -46,6 +48,7 @@ describe('alert - secondary [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6')
         cy.visit('/iframe.html?viewMode=story&id=components-alert--alert&args=alertVariant:secondary');
+        captureColors();
     });
 
     it('has correct secondary styles', () => {
@@ -59,6 +62,7 @@ describe('alert - warning [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6')
         cy.visit('/iframe.html?viewMode=story&id=components-alert--alert&args=alertVariant:warning');
+        captureColors();
     });
 
     it('has correct warning styles', () => {
@@ -72,6 +76,7 @@ describe('alert - error [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6')
         cy.visit('/iframe.html?viewMode=story&id=components-alert--alert&args=alertVariant:error');
+        captureColors();
     });
 
     it('has correct warning styles', () => {
@@ -85,6 +90,7 @@ describe('alert - success [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6')
         cy.visit('/iframe.html?viewMode=story&id=components-alert--alert&args=alertVariant:success');
+        captureColors();
     });
 
     it('has correct success styles', () => {
@@ -98,6 +104,7 @@ describe('alert - info [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6')
         cy.visit('/iframe.html?viewMode=story&id=components-alert--alert&args=alertVariant:info');
+        captureColors();
     });
 
     it('has correct info styles', () => {

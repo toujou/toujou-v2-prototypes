@@ -1,11 +1,12 @@
 /// <reference types="cypress" />
 
-const colors = Cypress.expose('colors');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
 const tokens = Cypress.expose('tokens');
 
 describe('alert', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-alert--alert');
+        captureColors();
     });
 
     it('has correct class and tag name', () => {
@@ -31,6 +32,7 @@ describe('alert', () => {
 describe('alert - primary', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-alert--alert');
+        captureColors();
     });
 
     it('has correct primary styles', () => {
@@ -43,6 +45,7 @@ describe('alert - primary', () => {
 describe('alert - secondary', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-alert--alert&args=alertVariant:secondary');
+        captureColors();
     });
 
     it('has correct secondary styles', () => {
@@ -55,6 +58,7 @@ describe('alert - secondary', () => {
 describe('alert - warning', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-alert--alert&args=alertVariant:warning');
+        captureColors();
     });
 
     it('has correct warning styles', () => {
@@ -67,6 +71,7 @@ describe('alert - warning', () => {
 describe('alert - error', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-alert--alert&args=alertVariant:error');
+        captureColors();
     });
 
     it('has correct warning styles', () => {
@@ -79,6 +84,7 @@ describe('alert - error', () => {
 describe('alert - success', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-alert--alert&args=alertVariant:success');
+        captureColors();
     });
 
     it('has correct success styles', () => {
@@ -91,6 +97,7 @@ describe('alert - success', () => {
 describe('alert - info', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-alert--alert&args=alertVariant:info');
+        captureColors();
     });
 
     it('has correct info styles', () => {

@@ -1,6 +1,6 @@
 /// <reference types="cypress" />
 
-const colors = Cypress.expose('colors');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
 const tokens = Cypress.expose('tokens');
 
 describe('Tokens - type font-families [mobile]', () => {
@@ -90,6 +90,7 @@ describe('Tokens - type tags [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=tokens-type--tags');
+        captureColors();
     });
 
     it('has correct styles for the different tags', () => {

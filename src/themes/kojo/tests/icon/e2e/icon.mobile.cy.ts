@@ -1,6 +1,6 @@
 /// <reference types="cypress" />
 
-const colors = Cypress.expose('colors');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
 const tokens = Cypress.expose('tokens');
 
 describe('toujou-icon [mobile]', () => {
@@ -52,6 +52,7 @@ describe('toujou-icon - colors [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-icons--icons');
+        captureColors();
     });
 
     Object.entries(colorMappings).forEach(([color, expectedColor]) => {

@@ -3,12 +3,13 @@
 
 import { CALENDAR_PAGE_SELECTORS } from "../calendar-page-selectors";
 
-const colors = Cypress.expose('colors');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
 const tokens = Cypress.expose('tokens');
 
 describe('Calendar page no time', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-calendar-pages--calendar-');
+        captureColors();
         cy.injectAxe();
     });
 

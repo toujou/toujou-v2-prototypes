@@ -1,11 +1,12 @@
 /// <reference types="cypress" />
 
-const colors = Cypress.expose('colors');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
 
 describe('teaser [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-teaser--teaser');
+        captureColors();
     });
 
     it('has correct class and tag name', () => {
@@ -145,6 +146,7 @@ describe('teaser - primary [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-teaser--teaser&args=elementDesign:primary');
+        captureColors();
     });
 
     it('has correct attributes', () => {
@@ -163,6 +165,7 @@ describe('teaser - secondary [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-teaser--teaser&args=elementDesign:secondary');
+        captureColors();
     });
 
     it('has correct attributes', () => {
@@ -181,6 +184,7 @@ describe('teaser - inverted [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-teaser--teaser&args=elementDesign:inverted');
+        captureColors();
     });
 
     it('has correct attributes', () => {

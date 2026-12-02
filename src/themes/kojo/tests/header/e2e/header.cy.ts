@@ -1,7 +1,7 @@
 /// <reference types="cypress" />
 
 const desktopViewportHeight = Cypress.expose('desktopViewportHeight');
-const colors = Cypress.expose('colors');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
 
 describe('header', () => {
     beforeEach(() => {
@@ -231,6 +231,7 @@ describe('header - content alignment', () => {
 describe('header - accent color', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-header--header');
+        captureColors();
         // @ts-ignore
         cy.get('.header').resetRealHover();
     });

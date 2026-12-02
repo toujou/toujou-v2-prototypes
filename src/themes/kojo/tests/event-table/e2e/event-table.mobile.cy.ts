@@ -1,6 +1,6 @@
 /// <reference types="cypress" />
 
-const colors = Cypress.expose('colors');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
 const tokens = Cypress.expose('tokens');
 const elSelector = 'main > .item-collection'
 const testEventCardSelector = 'main > .item-collection > .item-collection__item:first-child .event-table-card';

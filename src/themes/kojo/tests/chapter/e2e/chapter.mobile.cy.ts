@@ -1,6 +1,6 @@
 /// <reference types="cypress" />
 
-const colors = Cypress.expose('colors');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
 const tokens = Cypress.expose('tokens');
 
 describe('chapter [mobile]', () => {
@@ -30,6 +30,7 @@ describe('chapter bg-color default [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-chapter--chapter&args=backgroundColor:default');
+        captureColors();
     });
 
     it('has correct background color', () => {
@@ -43,6 +44,7 @@ describe('chapter bg-color background [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-chapter--chapter&args=backgroundColor:background');
+        captureColors();
     });
 
     it('has correct background color', () => {
@@ -56,6 +58,7 @@ describe('chapter bg-color primary [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-chapter--chapter&args=backgroundColor:primary');
+        captureColors();
     });
 
     it('has correct background color', () => {
@@ -69,6 +72,7 @@ describe('chapter bg-color primary-light [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-chapter--chapter&args=backgroundColor:primary-light');
+        captureColors();
     });
 
     it('has correct background color', () => {
@@ -82,6 +86,7 @@ describe('chapter bg-color primary-dark [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-chapter--chapter&args=backgroundColor:primary-dark');
+        captureColors();
     });
 
     it('has correct background color', () => {
@@ -95,6 +100,7 @@ describe('chapter bg-color secondary [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-chapter--chapter&args=backgroundColor:secondary');
+        captureColors();
     });
 
     it('has correct background color', () => {
@@ -108,6 +114,7 @@ describe('chapter bg-color secondary-light [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-chapter--chapter&args=backgroundColor:secondary-light');
+        captureColors();
     });
 
     it('has correct background color', () => {
@@ -121,6 +128,7 @@ describe('chapter bg-color secondary-dark [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-chapter--chapter&args=backgroundColor:secondary-dark');
+        captureColors();
     });
 
     it('has correct background color', () => {
@@ -134,6 +142,7 @@ describe('chapter bg-color font [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-chapter--chapter&args=backgroundColor:font');
+        captureColors();
     });
 
     it('has correct background color', () => {
@@ -147,6 +156,7 @@ describe('chapter bg-color font-light [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-chapter--chapter&args=backgroundColor:font-light');
+        captureColors();
     });
 
     it('has correct background color', () => {
@@ -160,6 +170,7 @@ describe('chapter bg-color font-dark [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-chapter--chapter&args=backgroundColor:font-dark');
+        captureColors();
     });
 
     it('has correct background color', () => {
@@ -177,6 +188,7 @@ describe('chapter font-color default [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-chapter--chapter&args=fontColor:default');
+        captureColors();
     });
 
     it('has correct font color', () => {
@@ -190,6 +202,7 @@ describe('chapter font-color background [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-chapter--chapter&args=fontColor:background');
+        captureColors();
     });
 
     it('has correct font color', () => {
@@ -203,6 +216,7 @@ describe('chapter font-color primary [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-chapter--chapter&args=fontColor:primary');
+        captureColors();
     });
 
     it('has correct font color', () => {
@@ -216,6 +230,7 @@ describe('chapter font-color primary-light [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-chapter--chapter&args=fontColor:primary-light');
+        captureColors();
     });
 
     it('has correct font color', () => {
@@ -229,6 +244,7 @@ describe('chapter font-color primary-dark [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-chapter--chapter&args=fontColor:primary-dark');
+        captureColors();
     });
 
     it('has correct font color', () => {
@@ -242,6 +258,7 @@ describe('chapter font-color secondary [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-chapter--chapter&args=fontColor:secondary');
+        captureColors();
     });
 
     it('has correct font color', () => {
@@ -255,6 +272,7 @@ describe('chapter font-color secondary-light [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-chapter--chapter&args=fontColor:secondary-light');
+        captureColors();
     });
 
     it('has correct font color', () => {
@@ -268,6 +286,7 @@ describe('chapter font-color secondary-dark [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-chapter--chapter&args=fontColor:secondary-dark');
+        captureColors();
     });
 
     it('has correct font color', () => {
@@ -281,6 +300,7 @@ describe('chapter font-color font [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-chapter--chapter&args=fontColor:font');
+        captureColors();
     });
 
     it('has correct font color', () => {
@@ -294,6 +314,7 @@ describe('chapter font-color font-light [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-chapter--chapter&args=fontColor:font-light');
+        captureColors();
     });
 
     it('has correct font color', () => {
@@ -307,6 +328,7 @@ describe('chapter font-color font-dark [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-chapter--chapter&args=fontColor:font-dark');
+        captureColors();
     });
 
     it('has correct font color', () => {

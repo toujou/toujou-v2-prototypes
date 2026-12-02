@@ -1,12 +1,13 @@
 /// <reference types="cypress" />
 /// <reference types="cypress-real-events" />
 
-const colors = Cypress.expose('colors');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
 const tokens = Cypress.expose('tokens');
 
 describe('toujou-button border', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-button--button&args=buttonType:border');
+        captureColors();
         // @ts-ignore
         cy.get('.button').resetRealHover();
     });

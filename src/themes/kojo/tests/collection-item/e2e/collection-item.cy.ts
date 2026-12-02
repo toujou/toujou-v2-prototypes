@@ -1,7 +1,7 @@
 /// <reference types="cypress" />
 /// <reference types="cypress-real-events" />
 
-const colors = Cypress.expose('colors');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
 const tokens = Cypress.expose('tokens');
 
 const firstCardSelector = '.card-collection__item:first-child .collection-item';
@@ -9,6 +9,7 @@ const firstCardSelector = '.card-collection__item:first-child .collection-item';
 describe('collection item - type default', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-collectioncards--card-default');
+        captureColors();
         // @ts-ignore
         cy.get('body').realHover();
         // @ts-ignore
@@ -100,6 +101,7 @@ describe('collection item - type default', () => {
 describe('collection item - type default, style primary', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-collectioncards--card-default&args=elementDesign:primary');
+        captureColors();
         // @ts-ignore
         cy.get(`${firstCardSelector} .collection-item__button`).resetRealHover();
     });
@@ -129,6 +131,7 @@ describe('collection item - type default, style primary', () => {
 describe('collection item - type default, style secondary', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-collectioncards--card-default&args=elementDesign:secondary');
+        captureColors();
         // @ts-ignore
         cy.get(`${firstCardSelector} .collection-item__button`).resetRealHover();
     });
@@ -158,6 +161,7 @@ describe('collection item - type default, style secondary', () => {
 describe('collection item - type default, style inverted', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-collectioncards--card-default&args=elementDesign:inverted');
+        captureColors();
         // @ts-ignore
         cy.get(`${firstCardSelector} .collection-item__button`).resetRealHover();
     });
@@ -187,6 +191,7 @@ describe('collection item - type default, style inverted', () => {
 describe('collection item - type blog', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-collectioncards--card-blog');
+        captureColors();
         // @ts-ignore
         cy.get(`${firstCardSelector} .collection-item__button`).resetRealHover();
     });
@@ -217,6 +222,7 @@ describe('collection item - type blog', () => {
 describe('collection item - type event', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-collectioncards--card-event');
+        captureColors();
         // @ts-ignore
         cy.get(`${firstCardSelector} .collection-item__button`).resetRealHover();
     });
@@ -250,6 +256,7 @@ describe('collection item - type event', () => {
 describe('collection item - type trip', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-collectioncards--card-trip');
+        captureColors();
         // @ts-ignore
         cy.get(`${firstCardSelector} .collection-item__button`).resetRealHover();
     });
@@ -329,6 +336,7 @@ describe('collection item - type product', () => {
 describe('collection item - type person', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-collectioncards--card-person');
+        captureColors();
         // @ts-ignore
         cy.get(`${firstCardSelector}`).resetRealHover();
     });
