@@ -1,13 +1,14 @@
 /// <reference types="cypress" />
 /// <reference types="cypress-real-events" />
 
-const colors = Cypress.env('colors');
-const tokens = Cypress.env('tokens');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
+const tokens = Cypress.expose('tokens');
 
 describe('hero media [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-media--hero-media');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
         cy.wait(300);
@@ -59,6 +60,7 @@ describe('hero media - alpha title [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-media--hero-media&args=headerSize:alpha');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
     });
@@ -74,6 +76,7 @@ describe('hero media - beta title [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-media--hero-media&args=headerSize:beta');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
     });
@@ -89,6 +92,7 @@ describe('hero media - gamma title [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-media--hero-media&args=headerSize:gamma');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
     });
@@ -104,6 +108,7 @@ describe('hero media - delta title [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-media--hero-media&args=headerSize:delta');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
     });
@@ -119,6 +124,7 @@ describe('hero media - epsilon title [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-media--hero-media&args=headerSize:epsilon');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
     });
@@ -134,6 +140,7 @@ describe('hero media - omega title [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-media--hero-media&args=headerSize:omega');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
     });
@@ -191,6 +198,7 @@ describe('hero media - hover [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-media--hero-media&args=headerAlignment:right');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
     });

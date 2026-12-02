@@ -1,10 +1,11 @@
 /// <reference types="cypress" />
 
-const colors = Cypress.env('colors');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
 
 describe('Slider - desktop', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-media--slider');
+        captureColors();
     });
 
     it('has correct attributes', () => {

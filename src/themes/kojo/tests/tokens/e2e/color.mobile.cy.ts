@@ -1,11 +1,12 @@
 /// <reference types="cypress" />
 
-const colors = Cypress.env('colors');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
 
 describe('Tokens - color primary [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=tokens-color--primary-color');
+        captureColors();
     });
 
     it('has correct values for the primary color variables', () => {
@@ -19,6 +20,7 @@ describe('Tokens - color secondary [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=tokens-color--secondary-color');
+        captureColors();
     });
 
     it('has correct values for the secondary color variables', () => {
@@ -32,6 +34,7 @@ describe('Tokens - color font [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=tokens-color--font-color');
+        captureColors();
     });
 
     it('has correct values for the font color variables', () => {
@@ -45,6 +48,7 @@ describe('Tokens - color extra [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=tokens-color--color-extra');
+        captureColors();
     });
 
     it('has correct values for the extra color variables', () => {
@@ -59,6 +63,7 @@ describe('Tokens - color system [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=tokens-color--system-colors');
+        captureColors();
     });
 
     it('has correct values for the system color variables', () => {

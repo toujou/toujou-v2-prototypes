@@ -1,6 +1,6 @@
 /// <reference types="cypress" />
 
-const tokens = Cypress.env('tokens');
+const tokens = Cypress.expose('tokens');
 
 describe('Tokens - shadow', () => {
     beforeEach(() => {

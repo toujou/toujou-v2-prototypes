@@ -1,13 +1,14 @@
 /// <reference types="cypress" />
 
-const colors = Cypress.env('colors');
-const tokens = Cypress.env('tokens');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
+const tokens = Cypress.expose('tokens');
 const elSelector = 'main > .item-collection'
 const testEventCardSelector = 'main > .item-collection > .item-collection__item:first-child .event-table-card';
 
 describe('event table', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-eventtable--event-table');
+        captureColors();
     });
 
     it('has correct class and tag name', () => {

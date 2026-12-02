@@ -1,12 +1,13 @@
 /// <reference types="cypress" />
 
-const colors = Cypress.env('colors');
-const tokens = Cypress.env('tokens');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
+const tokens = Cypress.expose('tokens');
 
 describe('blog plugin: post meta [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-blog-plugin--post-meta');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
     });
@@ -56,10 +57,10 @@ describe('blog plugin: post meta [mobile]', () => {
         cy.get('.post-meta .post-meta__group:nth-child(1) .post-meta__text').should('have.css', 'color', colors.colorFont);
 
         cy.get('.post-meta .post-meta__group:nth-child(4) .icon').should('have.css', 'background-color', colors.colorFont);
-        cy.get('.post-meta .post-meta__group:nth-child(4) .icon').should('have.css', '-webkit-mask-image', 'url("http://localhost:6006/assets/icons/icon-article.svg")');
+        cy.get('.post-meta .post-meta__group:nth-child(4) .icon').should('have.css', '-webkit-mask-image', 'url("http://localhost:6006/src/themes/kojo/assets/icons/icon-article.svg")');
 
         cy.get('.post-meta .post-meta__group:nth-child(5) .icon').should('have.css', 'background-color', colors.colorFont);
-        cy.get('.post-meta .post-meta__group:nth-child(5) .icon').should('have.css', '-webkit-mask-image', 'url("http://localhost:6006/assets/icons/icon-calendar-lines.svg")');
+        cy.get('.post-meta .post-meta__group:nth-child(5) .icon').should('have.css', '-webkit-mask-image', 'url("http://localhost:6006/src/themes/kojo/assets/icons/icon-calendar-lines.svg")');
     });
 });
 

@@ -1,12 +1,13 @@
 /// <reference types="cypress" />
 
-const colors = Cypress.env('colors');
-const tokens = Cypress.env('tokens');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
+const tokens = Cypress.expose('tokens');
 
 describe('rating-placeholder [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-mediaplaceholder--media-placeholder');
+        captureColors();
     });
 
     it('has correct class and tag name', () => {
@@ -41,7 +42,7 @@ describe('rating-placeholder [mobile]', () => {
         // @ts-ignore
         cy.get('.media-placeholder').after('-webkit-mask-repeat').should('eq', 'no-repeat');
         // @ts-ignore
-        cy.get('.media-placeholder').after('-webkit-mask-image').should('eq', 'url("http://localhost:6006/assets/icons/icon-image-circle-filled.svg")');
+        cy.get('.media-placeholder').after('-webkit-mask-image').should('eq', 'url("http://localhost:6006/src/themes/kojo/assets/icons/icon-image-circle-filled.svg")');
     });
 })
 
@@ -57,7 +58,7 @@ describe('rating-placeholder - video [mobile]', () => {
 
     it('has correct styles', () => {
         // @ts-ignore
-        cy.get('.media-placeholder').after('-webkit-mask-image').should('eq', 'url("http://localhost:6006/assets/icons/icon-videocam-circle-filled.svg")');
+        cy.get('.media-placeholder').after('-webkit-mask-image').should('eq', 'url("http://localhost:6006/src/themes/kojo/assets/icons/icon-videocam-circle-filled.svg")');
     });
 })
 
@@ -73,7 +74,7 @@ describe('rating-placeholder - audio [mobile]', () => {
 
     it('has correct styles', () => {
         // @ts-ignore
-        cy.get('.media-placeholder').after('-webkit-mask-image').should('eq', 'url("http://localhost:6006/assets/icons/icon-audiotrack-circle-filled.svg")');
+        cy.get('.media-placeholder').after('-webkit-mask-image').should('eq', 'url("http://localhost:6006/src/themes/kojo/assets/icons/icon-audiotrack-circle-filled.svg")');
     });
 })
 

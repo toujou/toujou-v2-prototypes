@@ -1,11 +1,12 @@
 /// <reference types="cypress" />
 
-const colors = Cypress.env('colors');
-const tokens = Cypress.env('tokens');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
+const tokens = Cypress.expose('tokens');
 
 describe('footer', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-footer--footer');
+        captureColors();
     });
 
     it('has correct class and tag name', () => {

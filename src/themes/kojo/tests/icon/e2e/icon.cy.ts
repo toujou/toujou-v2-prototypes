@@ -1,7 +1,7 @@
 /// <reference types="cypress" />
 
-const colors = Cypress.env("colors");
-const tokens = Cypress.env("tokens");
+const colors = Cyress.expose("colors");
+const tokens = Cyress.expose("tokens");
 
 describe("toujou-icon", () => {
     beforeEach(() => {

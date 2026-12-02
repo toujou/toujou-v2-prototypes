@@ -1,7 +1,7 @@
 /// <reference types="cypress" />
 
-const colors = Cypress.env('colors');
-const tokens = Cypress.env('tokens');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
+const tokens = Cypress.expose('tokens');
 
 // @ts-ignore
 import ToujouCounter from '../../../../node_modules/@toujou/toujou-counter';
@@ -9,6 +9,7 @@ import ToujouCounter from '../../../../node_modules/@toujou/toujou-counter';
 describe('counter', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-counter--counter');
+        captureColors();
     });
 
     it('has correct class and tag name', () => {
@@ -72,6 +73,7 @@ describe('counter', () => {
 describe('counter - primary', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-counter--counter&args=elementDesign:primary');
+        captureColors();
     });
 
     it('has correct attributes', () => {
@@ -94,6 +96,7 @@ describe('counter - primary', () => {
 describe('counter - secondary', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-counter--counter&args=elementDesign:secondary');
+        captureColors();
     });
 
     it('has correct attributes', () => {
@@ -116,6 +119,7 @@ describe('counter - secondary', () => {
 describe('counter - inverted', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-counter--counter&args=elementDesign:inverted');
+        captureColors();
     });
 
     it('has correct attributes', () => {
@@ -170,7 +174,6 @@ describe('counter - events', () => {
 describe('counter - speed animation', () => {
     it('dispatches "toujou-counter-init" event', () => {
         cy.visit('/iframe.html?viewMode=story&id=components-counter--counter');
-
         cy.get('toujou-counter').then((counterEls) => {
             const counterEl: ToujouCounter = counterEls[0];
 
@@ -180,7 +183,6 @@ describe('counter - speed animation', () => {
 
     it('dispatches "toujou-counter-init" event', () => {
         cy.visit('/iframe.html?viewMode=story&id=components-counter--counter&args=animationDuration:slow');
-
         cy.get('toujou-counter').then((counterEls) => {
             const counterEl: ToujouCounter = counterEls[0];
 
@@ -190,7 +192,6 @@ describe('counter - speed animation', () => {
 
     it('dispatches "toujou-counter-init" event', () => {
         cy.visit('/iframe.html?viewMode=story&id=components-counter--counter&args=animationDuration:fast');
-
         cy.get('toujou-counter').then((counterEls) => {
             const counterEl: ToujouCounter = counterEls[0];
 
@@ -202,7 +203,6 @@ describe('counter - speed animation', () => {
 describe('counter - page lang', () => {
     it('dispatches "toujou-counter-init" event', () => {
         cy.visit('/iframe.html?viewMode=story&id=components-counter--counter');
-
         cy.get('toujou-counter').then((counterEls) => {
             const counterEl: ToujouCounter = counterEls[0];
 

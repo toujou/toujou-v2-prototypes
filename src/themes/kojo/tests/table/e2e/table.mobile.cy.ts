@@ -1,11 +1,12 @@
 /// <reference types="cypress" />
 
-const colors = Cypress.env('colors');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
 
 describe('table [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-table--table');
+        captureColors();
     });
 
     it('has correct class', () => {

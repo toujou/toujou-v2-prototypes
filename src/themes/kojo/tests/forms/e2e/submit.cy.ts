@@ -1,10 +1,11 @@
 /// <reference types="cypress" />
 
-const colors = Cypress.env('colors');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
 
 describe('Forms / required inputs', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-forms--submit');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
     });

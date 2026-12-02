@@ -1,9 +1,9 @@
 /// <reference types="cypress" />
 
-const mobileViewportWidth = Cypress.env('mobileViewportWidth');
+const mobileViewportWidth = Cyress.expose('mobileViewportWidth');
 
-const colors = Cypress.env('colors');
-const tokens = Cypress.env('tokens');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
+const tokens = Cypress.expose('tokens');
 
 describe('header [mobile]', () => {
     beforeEach(() => {
@@ -179,6 +179,7 @@ describe('header - accent color [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-header--header-three-to-one');
+        captureColors();
         // @ts-ignore
         cy.get('.header').resetRealHover();
     });

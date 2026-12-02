@@ -1,11 +1,12 @@
 /// <reference types="cypress" />
 
-const colors = Cypress.env('colors');
-const tokens = Cypress.env('tokens');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
+const tokens = Cypress.expose('tokens');
 
 describe('Forms / fieldset', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-forms--fieldset');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
     });
@@ -43,6 +44,7 @@ describe('Forms / fieldset', () => {
 describe('Forms / fieldset - disabled', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-forms--fieldset&args=state:disabled');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
     });
@@ -62,6 +64,7 @@ describe('Forms / fieldset - disabled', () => {
 describe('Forms / fieldset - success', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-forms--fieldset&args=state:success');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
     });
@@ -75,6 +78,7 @@ describe('Forms / fieldset - success', () => {
 describe('Forms / fieldset - error', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-forms--fieldset&args=state:error');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
     });

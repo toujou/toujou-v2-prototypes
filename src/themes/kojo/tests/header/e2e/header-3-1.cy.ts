@@ -1,9 +1,9 @@
 /// <reference types="cypress" />
 
-const desktopViewportWidth = Cypress.env('desktopViewportWidth');
+const desktopViewportWidth = Cyress.expose('desktopViewportWidth');
 
-const colors = Cypress.env('colors');
-const tokens = Cypress.env('tokens');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
+const tokens = Cypress.expose('tokens');
 
 describe('header', () => {
     beforeEach(() => {
@@ -174,6 +174,7 @@ describe('header - content alignment', () => {
 describe('header - accent color', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-header--header-three-to-one');
+        captureColors();
         // @ts-ignore
         cy.get('.header').resetRealHover();
     });

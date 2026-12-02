@@ -1,11 +1,12 @@
 /// <reference types="cypress" />
 
-const colors = Cypress.env('colors');
-const tokens = Cypress.env('tokens');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
+const tokens = Cypress.expose('tokens');
 
 describe('Forms / select input', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-forms--select-input');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
     });
@@ -33,7 +34,7 @@ describe('Forms / select input', () => {
         // @ts-ignore
         cy.get('.input-group--single-select .select__wrapper').after('right').should('eq', tokens.spacing.s);
         // @ts-ignore
-        cy.get('.input-group--single-select .select__wrapper').after('-webkit-mask-image').should('contain', 'url("http://localhost:6006/assets/icons/icon-chevron-down.svg")');
+        cy.get('.input-group--single-select .select__wrapper').after('-webkit-mask-image').should('contain', 'url("http://localhost:6006/src/themes/kojo/assets/icons/icon-chevron-down.svg")');
     });
 
     it('select has correct hover styles', () => {
@@ -51,6 +52,7 @@ describe('Forms / select input', () => {
 describe('Forms / select input - disabled', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-forms--select-input&args=state:disabled');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
     });
@@ -77,6 +79,7 @@ describe('Forms / select input - disabled', () => {
 describe('Forms / select input - success', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-forms--select-input&args=state:success');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
     });
@@ -91,6 +94,7 @@ describe('Forms / select input - success', () => {
 describe('Forms / select input - error', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-forms--select-input&args=state:error');
+        captureColors();
         // @ts-ignore
         cy.get('body').resetRealHover();
     });

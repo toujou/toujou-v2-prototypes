@@ -1,12 +1,13 @@
 /// <reference types="cypress" />
 
-const colors = Cypress.env('colors');
-const tokens = Cypress.env('tokens');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
+const tokens = Cypress.expose('tokens');
 
 describe('content card - vertical [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-content-card--vertical-content-card');
+        captureColors();
         cy.get('body').click();
     });
 
@@ -77,6 +78,7 @@ describe('content card - vertical - primary [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-content-card--vertical-content-card&args=cardVariant:primary');
+        captureColors();
         cy.get('body').click();
     });
 
@@ -93,6 +95,7 @@ describe('content card - vertical - secondary [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-content-card--vertical-content-card&args=cardVariant:secondary');
+        captureColors();
         cy.get('body').click();
     });
 
@@ -109,6 +112,7 @@ describe('content card - vertical - inverted [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-content-card--vertical-content-card&args=cardVariant:inverted');
+        captureColors();
         cy.get('body').click();
     });
 

@@ -1,8 +1,8 @@
 /// <reference types="cypress" />
 /// <reference types="cypress-real-events" />
 
-const colors = Cypress.env('colors');
-const tokens = Cypress.env('tokens');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
+const tokens = Cypress.expose('tokens');
 
 describe('toujou-chip [mobile]', () => {
     beforeEach(() => {
@@ -19,6 +19,7 @@ describe('toujou-chip - background-colors [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-chip--chip');
+        captureColors();
         // @ts-ignore
         cy.get('.chip').resetRealHover();
     });
@@ -164,10 +165,10 @@ describe('toujou-chip - background-colors [mobile]', () => {
             e[0].setAttribute('chip-bg-color', 'font-light');
         });
         cy.get('.chip').should('have.css', 'background-color', colors.colorFontLight);
-        cy.get('.chip').should('have.css', 'color', colors.colorFontDark);
+        cy.get('.chip').should('have.css', 'color', colors.colorBg);
         cy.get('.chip').realHover();
         cy.get('.chip').should('have.css', 'background-color', colors.colorFontLight);
-        cy.get('.chip').should('have.css', 'color', colors.colorFontDark);
+        cy.get('.chip').should('have.css', 'color', colors.colorBg);
         cy.get('.chip').then((e) => {
             e[0].setAttribute('is-clickable', '');
         });

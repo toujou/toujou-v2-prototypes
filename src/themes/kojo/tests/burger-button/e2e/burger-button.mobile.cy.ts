@@ -1,11 +1,12 @@
 /// <reference types="cypress" />
 
-const colors = Cypress.env('colors');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
 
 describe('burger-button [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-topbar--topbar');
+        captureColors();
     });
 
     it('it has correct attributes', () => {
@@ -66,6 +67,7 @@ describe('open burger-button [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-topbar--topbar');
+        captureColors();
         cy.get('.burger-button').click();
     });
 

@@ -1,12 +1,13 @@
 /// <reference types="cypress" />
 
-const colors = Cypress.env('colors');
-const tokens = Cypress.env('tokens');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
+const tokens = Cypress.expose('tokens');
 const avrRatingSelector = '.average-rating[is-test-target]';
 
 describe('average rating', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-average-rating--average-rating');
+        captureColors();
     });
 
     it('has correct class and tag name', () => {

@@ -1,12 +1,14 @@
 /// <reference types="cypress" />
 /// <reference types="cypress-axe" />
 
-const tokens = Cypress.env('tokens');
-const colors = Cypress.env('colors');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
+
+const tokens = Cypress.expose('tokens');
 
 describe('a11y-info', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-a11yinfo--a-11-y-info');
+        captureColors();
     });
 
     it('should exist and have correct tag', () => {
@@ -39,6 +41,7 @@ describe('a11y-info', () => {
 
     it('should have correct styling on focus', () => {
         cy.get('.a11y-info').focus().then($el => {
+                console.log('colors!!!', colors);
             cy.wrap($el).should('have.css', 'background-color', colors.colorPrimary);
             cy.get('.a11y-info__item').each($item => {
                 cy.wrap($item).should('have.css', 'color', colors.colorBg);

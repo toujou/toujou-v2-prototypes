@@ -1,12 +1,13 @@
 /// <reference types="cypress" />
 
-const colors = Cypress.env('colors');
-const tokens = Cypress.env('tokens');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
+const tokens = Cypress.expose('tokens');
 
 describe('blockquote tag [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-blockquote--blockquote-tag');
+        captureColors();
     });
 
     it('has correct structure', () => {
@@ -15,7 +16,7 @@ describe('blockquote tag [mobile]', () => {
         // @ts-ignore
         cy.get('blockquote').before().should('exist');
         // @ts-ignore
-        cy.get('blockquote').before('-webkit-mask-image').should('eq', 'url("http://localhost:6006/assets/icons/icon-blockquote-round.svg")');
+        cy.get('blockquote').before('-webkit-mask-image').should('eq', 'url("http://localhost:6006/src/themes/kojo/assets/icons/icon-blockquote-round.svg")');
         cy.get('blockquote').should('have.class', '');
     });
 

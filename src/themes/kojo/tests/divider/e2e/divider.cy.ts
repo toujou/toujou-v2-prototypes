@@ -1,11 +1,12 @@
 /// <reference types="cypress" />
 
-const colors = Cypress.env('colors');
-const tokens = Cypress.env('tokens');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
+const tokens = Cypress.expose('tokens');
 
 describe('divider', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-divider--divider');
+        captureColors();
     });
 
     it('has correct class', () => {
@@ -30,6 +31,7 @@ describe('divider', () => {
 describe('divider - type background', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-divider--divider&args=dividerType:background');
+        captureColors();
     });
 
     it('has correct background color', () => {
@@ -40,6 +42,7 @@ describe('divider - type background', () => {
 describe('divider - type primary', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-divider--divider&args=dividerType:primary');
+        captureColors();
     });
 
     it('has correct primary color', () => {
@@ -50,6 +53,7 @@ describe('divider - type primary', () => {
 describe('divider - type secondary', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-divider--divider&args=dividerType:secondary');
+        captureColors();
     });
 
     it('has correct secondary color', () => {
@@ -60,6 +64,7 @@ describe('divider - type secondary', () => {
 describe('divider - type grey', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-divider--divider&args=dividerType:grey');
+        captureColors();
     });
 
     it('has correct grey color', () => {

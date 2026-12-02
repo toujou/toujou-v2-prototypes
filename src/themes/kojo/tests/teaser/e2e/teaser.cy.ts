@@ -1,10 +1,11 @@
 /// <reference types="cypress" />
 
-const colors = Cypress.env('colors');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
 
 describe('teaser', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-teaser--teaser');
+        captureColors();
     });
 
     it('has correct class and tag name', () => {
@@ -139,6 +140,7 @@ describe('teaser - image 66% right', () => {
 describe('teaser - primary', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-teaser--teaser&args=elementDesign:primary');
+        captureColors();
     });
 
     it('has correct attributes', () => {
@@ -156,6 +158,7 @@ describe('teaser - primary', () => {
 describe('teaser - secondary', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-teaser--teaser&args=elementDesign:secondary');
+        captureColors();
     });
 
     it('has correct attributes', () => {
@@ -173,6 +176,7 @@ describe('teaser - secondary', () => {
 describe('teaser - inverted', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-teaser--teaser&args=elementDesign:inverted');
+        captureColors();
     });
 
     it('has correct attributes', () => {

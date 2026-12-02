@@ -1,12 +1,13 @@
 /// <reference types="cypress" />
 
-const colors = Cypress.env('colors');
-const tokens = Cypress.env('tokens');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
+const tokens = Cypress.expose('tokens');
 
 describe('consent configuration [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-consent--consent-configuration');
+        captureColors();
     });
 
     it('has correct class', () => {
@@ -50,6 +51,7 @@ describe('consent configuration with warning [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-consent--consent-configuration&args=showError:true');
+        captureColors();
     });
 
     it('consent widget warning element has correct styles', () => {

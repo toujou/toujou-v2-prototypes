@@ -1,7 +1,7 @@
 /// <reference types="cypress" />
 
-const colors = Cypress.env('colors');
-const tokens = Cypress.env('tokens');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
+const tokens = Cypress.expose('tokens');
 
 describe('Tokens - type font-families', () => {
     beforeEach(() => {
@@ -84,6 +84,7 @@ describe('Tokens - type font-styles', () => {
 describe('Tokens - type tags', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=tokens-type--tags');
+        captureColors();
     });
 
     it('has correct styles for the different tags', () => {

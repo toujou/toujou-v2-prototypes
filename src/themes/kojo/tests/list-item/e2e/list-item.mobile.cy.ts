@@ -1,7 +1,7 @@
 /// <reference types="cypress" />
 
-const colors = Cypress.env('colors');
-const tokens = Cypress.env('tokens');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
+const tokens = Cypress.expose('tokens');
 
 const firstCardSelector = '.item-collection__item:first-child .collection-item';
 
@@ -9,6 +9,7 @@ describe('list item - type default [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-collectionlists--list-item-default');
+        captureColors();
     });
 
     it('has correct class, attributes and tag name', () => {
@@ -93,6 +94,7 @@ describe('list item - type blog [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-collectionlists--list-item-blog');
+        captureColors();
         // @ts-ignore
         cy.get(`${firstCardSelector} .collection-item__button`).resetRealHover();
     });
@@ -124,6 +126,7 @@ describe('list item - type event [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-collectionlists--list-item-event');
+        captureColors();
         // @ts-ignore
         cy.get(`${firstCardSelector} .collection-item__button`).resetRealHover();
     });
@@ -156,6 +159,7 @@ describe('collection item - type trip [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-collectionlists--list-item-trip');
+        captureColors();
         // @ts-ignore
         cy.get(`${firstCardSelector} .collection-item__button`).resetRealHover();
     });
@@ -222,6 +226,7 @@ describe('collection item - type product [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-collectionlists--list-item-product');
+        captureColors();
         // @ts-ignore
         cy.get(`${firstCardSelector}`).resetRealHover();
     });

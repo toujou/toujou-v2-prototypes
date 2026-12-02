@@ -1,12 +1,13 @@
 /// <reference types="cypress" />
 /// <reference types="cypress-real-events" />
 
-const colors = Cypress.env('colors');
-const tokens = Cypress.env('tokens');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
+const tokens = Cypress.expose('tokens');
 
 describe('Map', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-map--map');
+        captureColors();
     });
 
     it('has correct class, tag name and structure', () => {
@@ -109,6 +110,7 @@ describe('Map aspect ratio 16:9', () => {
 describe('Map hover', () => {
     beforeEach(() => {
         cy.visit('/iframe.html?viewMode=story&id=components-map--map');
+        captureColors();
         // @ts-ignore
         cy.get('.map-contact').resetRealHover();
     });

@@ -1,12 +1,13 @@
 /// <reference types="cypress" />
 
-const colors = Cypress.env('colors');
-const tokens = Cypress.env('tokens');
+import { colorTokens as colors, captureColors } from '../../../../../../cypress/support/colors';
+const tokens = Cypress.expose('tokens');
 
 describe('divider [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-divider--divider');
+        captureColors();
     });
 
     it('has correct class', () => {
@@ -32,6 +33,7 @@ describe('divider - type background [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-divider--divider&args=dividerType:background');
+        captureColors();
     });
 
     it('has correct background color', () => {
@@ -43,6 +45,7 @@ describe('divider - type primary [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-divider--divider&args=dividerType:primary');
+        captureColors();
     });
 
     it('has correct primary color', () => {
@@ -54,6 +57,7 @@ describe('divider - type secondary [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-divider--divider&args=dividerType:secondary');
+        captureColors();
     });
 
     it('has correct secondary color', () => {
@@ -65,6 +69,7 @@ describe('divider - type grey [mobile]', () => {
     beforeEach(() => {
         cy.viewport('iphone-6');
         cy.visit('/iframe.html?viewMode=story&id=components-divider--divider&args=dividerType:grey');
+        captureColors();
     });
 
     it('has correct grey color', () => {
