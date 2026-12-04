@@ -56,7 +56,7 @@ export default defineConfig({
          */
         emptyOutDir: false,
         terserOptions: {
-            output: {
+            format: {
                 comments: false,
             }
         }
