@@ -4,7 +4,7 @@ import { renderBreadcrumbExampleBlock } from "../../02-elements/breadrumb/exampl
 import { renderRatingStarsExampleBlock } from "../../02-elements/rating-stars/example-block/rating-stars-example";
 
 export default {
-    title: 'PAGES/DestinationOne',
+    title: 'PAGES/DestinationOne/Destination One Tour',
     parameters: {
         layout: 'fullwidth',
     },

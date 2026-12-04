@@ -1,7 +1,7 @@
 import { StoryFn, Meta } from '@storybook/web-components-vite';
 
 export default {
-    title: 'PAGES/Event',
+    title: 'PAGES/Event/No Content',
     parameters: {
         layout: "fullscreen"
     },

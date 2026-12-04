@@ -1,7 +1,7 @@
 import { Meta } from '@storybook/web-components-vite';
 
 export default {
-    title: 'COMPONENTS/IframeResizer',
+    title: 'COMPONENTS/IframeResizer/Iframe Resizer',
 } satisfies Meta;
 
 const Template = () => {

@@ -1,7 +1,7 @@
 import { StoryFn, Meta } from '@storybook/web-components-vite';
 
 export default {
-    title: 'COMPONENTS/Content Card',
+    title: 'COMPONENTS/Content Card/Vertical Content Card',
     argTypes: {
         columnCount: {
             table: {

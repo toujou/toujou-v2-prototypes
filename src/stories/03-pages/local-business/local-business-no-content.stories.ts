@@ -1,7 +1,7 @@
 import { Meta } from '@storybook/web-components-vite';
 
 export default {
-    title: 'PAGES/LocalBusiness',
+    title: 'PAGES/LocalBusiness/Local Business No Content',
 } satisfies Meta;
 
 const Template = () => {

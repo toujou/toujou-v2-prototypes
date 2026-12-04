@@ -1,7 +1,7 @@
 import { Meta } from '@storybook/web-components-vite';
 
 export default {
-    title: 'TESTS/Type Tests',
+    title: 'TESTS/Type Tests/Text Tags',
 } satisfies Meta;
 
 const Template = () => {
@@ -298,6 +298,6 @@ const Template = () => {
     `;
 };
 
-export const TypeSpacingTests = Template.bind({});
+export const TextTags = Template.bind({});
 
 

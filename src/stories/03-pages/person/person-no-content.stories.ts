@@ -1,7 +1,7 @@
 import { Meta } from '@storybook/web-components-vite';
 
 export default {
-    title: 'PAGES/Person',
+    title: 'PAGES/Person/Person No Content',
     parameters: {
         layout: "fullwidth"
     },

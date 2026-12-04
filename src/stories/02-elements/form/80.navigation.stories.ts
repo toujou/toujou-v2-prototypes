@@ -1,7 +1,7 @@
 import { Meta } from '@storybook/web-components-vite';
 
 export default {
-    title: 'COMPONENTS/Forms',
+    title: 'COMPONENTS/Forms/Form Navigation',
 } satisfies Meta;
 
 const Template = () => {

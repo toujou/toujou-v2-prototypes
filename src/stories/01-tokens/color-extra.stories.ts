@@ -1,7 +1,7 @@
 import { Meta } from '@storybook/web-components-vite';
 
 export default {
-    title: 'TOKENS/Color',
+    title: 'TOKENS/Color/Color Extra',
     argTypes: {}
 } satisfies Meta;
 

@@ -1,7 +1,7 @@
 import { Meta } from '@storybook/web-components-vite';
 
 export default {
-    title: 'COMPONENTS/Indexed Search',
+    title: 'COMPONENTS/Indexed Search/Indexed Search Page',
 } satisfies Meta;
 
 const Template = () => {

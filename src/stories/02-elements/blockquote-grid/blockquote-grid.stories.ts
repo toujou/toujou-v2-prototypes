@@ -1,7 +1,7 @@
 import { StoryFn, Meta } from '@storybook/web-components-vite';
 
 export default {
-    title: 'COMPONENTS/Blockquote',
+    title: 'COMPONENTS/Blockquote/Toujou Blockquote Grid',
     argTypes: {
         direction: {
             table: {

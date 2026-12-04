@@ -1,7 +1,7 @@
 import {Meta} from '@storybook/web-components-vite';
 
 export default {
-    title: 'COMPONENTS/Text Elements',
+    title: 'COMPONENTS/Text Elements/Text Block Third',
 } satisfies Meta;
 
 const Template = () => {

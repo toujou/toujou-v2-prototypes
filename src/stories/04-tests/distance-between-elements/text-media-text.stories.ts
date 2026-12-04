@@ -1,7 +1,7 @@
 import { Meta } from '@storybook/web-components-vite';
 
 export default {
-    title: 'TESTS/Distance between',
+    title: 'TESTS/Distance between/Text Media Text',
 } satisfies Meta;
 
 const Template = () => {

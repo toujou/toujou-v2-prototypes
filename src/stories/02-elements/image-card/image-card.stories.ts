@@ -4,7 +4,7 @@
 import { StoryFn, Meta } from '@storybook/web-components-vite';
 
 export default {
-    title: 'COMPONENTS/Image Card',
+    title: 'COMPONENTS/Image Card/Image Card',
     argTypes: {
         imageFormat: {
             table: {

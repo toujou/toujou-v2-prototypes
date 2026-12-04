@@ -1,7 +1,7 @@
 import { StoryFn, Meta } from '@storybook/web-components-vite';
 
 export default {
-    title: 'COMPONENTS/Text Elements',
+    title: 'COMPONENTS/Text Elements/Text Elements Examples',
     argTypes: {
         tableAlignment: {
             table: {

@@ -4,7 +4,7 @@
 import { StoryFn, Meta } from '@storybook/web-components-vite';
 
 export default {
-    title: 'COMPONENTS/Consent',
+    title: 'COMPONENTS/Consent/Consent Configuration',
     argTypes: {
         showError: {
             table: {

@@ -3,7 +3,7 @@ import { StoryFn, Meta } from '@storybook/web-components-vite';
 const DEFAULT_BUTTON_TEXT = 'Hello world';
 
 export default {
-    title: 'COMPONENTS/Button',
+    title: 'COMPONENTS/Button/Button',
     argTypes: {
         buttonVariant: {
             table: {

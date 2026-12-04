@@ -1,7 +1,7 @@
 import {Meta} from '@storybook/web-components-vite';
 
 export default {
-    title: 'TESTS/Content Cards',
+    title: 'TESTS/Content Cards/Content Cards Vertical',
 } satisfies Meta;
 
 const Template = () => {
