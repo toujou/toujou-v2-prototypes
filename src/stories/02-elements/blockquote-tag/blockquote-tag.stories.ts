@@ -1,7 +1,7 @@
 import { Meta } from '@storybook/web-components-vite';
 
 export default {
-    title: 'COMPONENTS/Blockquote',
+    title: 'COMPONENTS/Blockquote/Blockquote Tag',
 } satisfies Meta;
 
 const blockquoteTagComponent = () => {

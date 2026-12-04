@@ -3,7 +3,7 @@ import { StoryFn, Meta } from '@storybook/web-components-vite';
 import { renderCardCategoryChips } from "../01. helpers/_renderCardCategoriChips";
 
 export default {
-    title: 'COMPONENTS/SelectedPages',
+    title: 'COMPONENTS/SelectedPages/Selected Pages As Card Collection Show More',
     argTypes: {
         isLoading: {
             table: {

@@ -1,7 +1,7 @@
 import { StoryFn, Meta } from '@storybook/web-components-vite';
 
 export default {
-    title: 'COMPONENTS/Image Card',
+    title: 'COMPONENTS/Image Card/Image Card With Text',
     argTypes: {
         direction: {
             table: {

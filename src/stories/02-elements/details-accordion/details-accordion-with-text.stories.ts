@@ -1,7 +1,7 @@
 import { StoryFn, Meta } from '@storybook/web-components-vite';
 
 export default {
-    title: 'COMPONENTS/Accordion',
+    title: 'COMPONENTS/Accordion/Details Accordion With Text',
     argTypes: {
         columnsLayout: {
             table: {

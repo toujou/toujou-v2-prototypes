@@ -3,7 +3,7 @@ import { Meta } from '@storybook/web-components-vite';
 import '../../../shared/js/utils/photoswipe-lightbox-creator/photoswipe-lightbox-creator'
 
 export default {
-    title: 'COMPONENTS/Media',
+    title: 'COMPONENTS/Media/Gallery',
 } satisfies Meta;
 
 const Template = () => {

@@ -1,7 +1,7 @@
 import { StoryFn, Meta } from '@storybook/web-components-vite';
 
 export default {
-    title: 'COMPONENTS/Header',
+    title: 'COMPONENTS/Header/Header Slider',
     parameters: {
         layout: "fullscreen",
     },

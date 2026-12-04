@@ -5,7 +5,7 @@ import { StoryFn, Meta } from '@storybook/web-components-vite';
 import '../../../shared/js/utils/video-autoplay/video-autoplay'
 
 export default {
-    title: 'COMPONENTS/Media',
+    title: 'COMPONENTS/Media/Video Autoplay',
     argTypes: {
         autoplay: {
             table: {

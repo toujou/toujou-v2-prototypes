@@ -4,6 +4,11 @@ import BurgerButtonDocs from './burger-button.docs.mdx'
 import TopbarMobileImage from './docs-images/topbar-mobile.jpg'
 import TopbarDesktopImage from './docs-images/topbar-desktop.jpg'
 
+import { Meta } from '@storybook/addon-docs/blocks';
+import * as TopbarStories from './topbar.stories';
+
+<Meta of={TopbarStories} name="Topbar Docs" />
+
 # Topbar
 
 The topbar is a complex element, which render a topbar possibly with a main navigation, service navigation, logo and burger button.

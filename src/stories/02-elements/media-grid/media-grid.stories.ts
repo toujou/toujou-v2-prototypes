@@ -4,7 +4,7 @@
 import { StoryFn, Meta } from '@storybook/web-components-vite';
 
 export default {
-    title: 'COMPONENTS/Media',
+    title: 'COMPONENTS/Media/Media Grid',
     argTypes: {
         mediaType: {
             table: {

@@ -1,7 +1,7 @@
 import { StoryFn, Meta } from '@storybook/web-components-vite';
 
 export default {
-    title: 'COMPONENTS/CollectionImageCards',
+    title: 'COMPONENTS/CollectionImageCards/Image Card Slider',
     argTypes: {
         imageFormat: {
             table: {

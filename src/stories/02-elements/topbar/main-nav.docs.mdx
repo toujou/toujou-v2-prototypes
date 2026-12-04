@@ -1,6 +1,11 @@
 import MainNavMobileImage from './docs-images/main-nav-mobile.jpg'
 import MainNavDesktopImage from './docs-images/main-nav-desktop.jpg'
 
+import { Meta } from '@storybook/addon-docs/blocks';
+import * as TopbarStories from './topbar.stories';
+
+<Meta of={TopbarStories} name="Main Nav" />
+
 ## Main nav
 The main navigation render a `<nav>` element which allows the users to navigate between the different pages on the website.
 
@@ -59,7 +64,6 @@ The mobile main navigation requires click to navigate between the different menu
 
 The desktop navigation open and closes on hover events
 <img src={MainNavDesktopImage}/>
-
 
 ## Active menu items
 The active menu items get an extra `active` attribute, which we use to style them accordingly

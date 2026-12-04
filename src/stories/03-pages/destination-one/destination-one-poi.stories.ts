@@ -3,7 +3,7 @@ import { renderDi1PageIntroSection } from "./blocks/destinationOneIntroSection";
 import { renderBreadcrumbExampleBlock } from "../../02-elements/breadrumb/example-block/breadcrumb-example";
 
 export default {
-    title: 'PAGES/DestinationOne',
+    title: 'PAGES/DestinationOne/Destination One Poi',
     parameters: {
         layout: 'fullwidth',
     },
