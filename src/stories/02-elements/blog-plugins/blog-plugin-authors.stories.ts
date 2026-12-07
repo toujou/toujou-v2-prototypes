@@ -1,7 +1,7 @@
 import { Meta, StoryFn } from '@storybook/web-components-vite';
 
 export default {
-    title: 'COMPONENTS/Blog Plugin',
+    title: 'COMPONENTS/Blog Plugin/Authors',
     argTypes: {
         hasAvatar: {
             table: {

@@ -1,7 +1,7 @@
 import { StoryFn, Meta } from '@storybook/web-components-vite';
 
 export default {
-    title: 'COMPONENTS/Forms',
+    title: 'COMPONENTS/Forms/Submit',
 } satisfies Meta;
 
 interface ToujouRequireInputStoryProps {}

@@ -1,4 +1,7 @@
 import { definePreview } from '@storybook/web-components-vite';
+import * as addonLinks from '@storybook/addon-links/preview';
+import * as addonDocs from '@storybook/addon-docs/preview';
+import * as addonA11y from '@storybook/addon-a11y/preview';
 
 // ─── Theme config ──────────────────────────────────────────────────────────────
 import { THEMES, DEFAULT_THEME } from './config-utils/themes-config';
@@ -23,6 +26,7 @@ import '../src/shared/styles/storybook-stories-styles/storybook-stories-styles.c
 // await setThemeStylesheets({ globals: { toujouTheme: DEFAULT_THEME } });
 
 export default definePreview({
+    addons: [addonLinks, addonDocs, addonA11y],
     async setup() {
         await setThemeStylesheets({ globals: { toujouTheme: DEFAULT_THEME } });
     },

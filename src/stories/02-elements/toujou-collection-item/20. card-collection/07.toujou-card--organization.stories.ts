@@ -3,7 +3,7 @@ import { StoryFn, Meta } from '@storybook/web-components-vite';
 import { renderCardCategoryChips } from "../01. helpers/_renderCardCategoriChips";
 
 export default {
-    title: 'COMPONENTS/CollectionCards',
+    title: 'COMPONENTS/CollectionCards/Card Organization',
     argTypes: {
         elementDesign: {
             table: {

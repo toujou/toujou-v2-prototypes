@@ -1,7 +1,7 @@
 import { Meta, StoryFn } from '@storybook/web-components-vite';
 
 export default {
-    title: 'COMPONENTS/Teaser',
+    title: 'COMPONENTS/Teaser/Teaser Slider',
     argTypes: {
         teaserDirection: {
             table: {

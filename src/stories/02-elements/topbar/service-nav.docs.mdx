@@ -1,15 +1,17 @@
 import ServiceNavMobileImage from './docs-images/service-nav-mobile.jpg'
 import ServiceNavDesktopImage from './docs-images/service-nav-desktop.jpg'
 
+import { Meta } from '@storybook/addon-docs/blocks';
+import * as TopbarStories from './topbar.stories';
+
+<Meta of={TopbarStories} name="Service Nav" />
+
 ## Service nav
 The service navigation renders a `nav` element, which allows users to quickly navigate to the most important service pages on the website.
 
 It is automatically generated according to the pages added to the `Service-Navigation` folder on the BE.
 
 On mobile it is visible inside the menu, which can be opened / closed with a burger button click. It is also rendered on the default footer
-
-
-
 
 ## Main nav
 The main navigation render a `<nav>` element which allows the users to navigate between the different pages on the website.

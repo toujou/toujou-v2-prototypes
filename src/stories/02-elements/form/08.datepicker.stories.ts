@@ -13,7 +13,7 @@ const MODES = {
 }
 
 export default {
-    title: 'COMPONENTS/Forms',
+    title: 'COMPONENTS/Forms/Date Picker',
     argTypes: {
         dateFormat: {
             name: 'Date format',

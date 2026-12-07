@@ -1,7 +1,7 @@
 import { Meta } from '@storybook/web-components-vite';
 
 export default {
-    title: 'COMPONENTS/Button',
+    title: 'COMPONENTS/Button/Old Buttons',
 } satisfies Meta;
 
 

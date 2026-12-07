@@ -1,7 +1,7 @@
 import { StoryFn, Meta } from '@storybook/web-components-vite';
 
 export default {
-    title: 'PAGES/Event',
+    title: 'PAGES/Event/With Content',
     parameters: {
         layout: "fullscreen"
     },
@@ -242,7 +242,7 @@ const Template: StoryFn<EvenWithContentProps> = (args: EvenWithContentProps) => 
     `;
 };
 
-export const EvenWithContent = Template.bind({});
+export const EventWithContent = Template.bind({});
 
 EvenWithContent.args = {
     hideImage: false,

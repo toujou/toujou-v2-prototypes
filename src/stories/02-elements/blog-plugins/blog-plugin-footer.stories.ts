@@ -1,7 +1,7 @@
 import { Meta } from '@storybook/web-components-vite';
 
 export default {
-    title: 'COMPONENTS/Blog Plugin',
+    title: 'COMPONENTS/Blog Plugin/Footer',
     parameters: {
         layout: 'fullwidth'
     },

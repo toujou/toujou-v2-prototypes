@@ -1,7 +1,7 @@
 import { Meta } from '@storybook/web-components-vite';
 
 export default {
-    title: 'COMPONENTS/felogin',
+    title: 'COMPONENTS/felogin/Login',
 } satisfies Meta;
 
 const feloginBlock = () => {
