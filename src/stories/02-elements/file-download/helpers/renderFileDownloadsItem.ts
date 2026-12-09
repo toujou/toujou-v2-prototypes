@@ -1,7 +1,7 @@
 type ElementDesign = 'default' | 'primary' | 'secondary' | 'inverted';
 type itemType = 'list' | 'grid';
 
-export interface FileDownloadItem {
+export interface FileDownloadsItem {
     id: number;
     elementDesign: ElementDesign;
     title: string;
@@ -12,20 +12,19 @@ export interface FileDownloadItem {
     thumbnail?: string;
 }
 
-export const renderFileDownloadItem = (item: FileDownloadItem, itemType: itemType) => {
+export const renderFileDownloadsItem = (item: FileDownloadsItem, itemType: itemType) => {
     const metaId = `fd-meta-${item.id}`;
     const descriptionId = item.description ? `fd-description-${item.id}` : '';
     const ariaDescribedBy = [metaId, descriptionId].filter(Boolean).join(' ');
     const mimeType = getMimeType(item.extension);
     const iconName = getFileIconName(mimeType);
-    console.log(iconName)
     return `
-        <li class="file-download-item" data-item-type="${itemType}" data-element-design="${item.elementDesign}">
-            <div class="file-download-item__content">
+        <li class="file-downloads-item" data-item-type="${itemType}" data-element-design="${item.elementDesign}">
+            <div class="file-downloads-item__content">
                 ${item.thumbnail
                     ? `
                         <img
-                            class="file-download-item__thumbnail"
+                            class="file-downloads-item__thumbnail"
                             src="${item.thumbnail}"
                             width="48"
                             height="48"
@@ -36,20 +35,20 @@ export const renderFileDownloadItem = (item: FileDownloadItem, itemType: itemTyp
                         >
                     `
                     : `
-                        <toujou-icon class="icon file-download-item__icon" icon-name="${iconName}" icon-color="font-light"></toujou-icon>
+                        <toujou-icon class="icon file-downloads-item__icon" icon-name="${iconName}" icon-color="font-light"></toujou-icon>
                     `
                 }
 
-                <div class="file-download-item__header">
-                    <h3 class="file-download-item__title">${item.title}</h3>
+                <div class="file-downloads-item__header">
+                    <h3 class="file-downloads-item__title">${item.title}</h3>
     
-                    <div class="file-download-item__meta" id="${metaId}">
-                        <span class="file-download-item__meta-info file-download-item__extension">
+                    <div class="file-downloads-item__meta" id="${metaId}">
+                        <span class="file-downloads-item__meta-info file-downloads-item__extension">
                             <span is-visually-hidden>Dateityp</span>
                             ${item.extension}
                         </span>
     
-                        <span class="file-download-item__meta-info file-download-item__size">
+                        <span class="file-downloads-item__meta-info file-downloads-item__size">
                             <span is-visually-hidden>Dateigröße</span>
                             ${item.size}
                         </span>
@@ -58,7 +57,7 @@ export const renderFileDownloadItem = (item: FileDownloadItem, itemType: itemTyp
 
                 ${item.description
                      ? `
-                        <p class="file-download-item__description" id="${descriptionId}">
+                        <p class="file-downloads-item__description" id="${descriptionId}">
                             ${item.description}
                         </p>
                     `
@@ -66,7 +65,7 @@ export const renderFileDownloadItem = (item: FileDownloadItem, itemType: itemTyp
                 }
 
                 <a
-                    class="button file-download-item__button"
+                    class="button file-downloads-item__button"
                     button-size="small"
                     button-variant="primary"
                     button-icon-position="left"
@@ -75,7 +74,7 @@ export const renderFileDownloadItem = (item: FileDownloadItem, itemType: itemTyp
                     download=""
                     href="${item.href}"
                 >
-                    <toujou-icon class="icon file-download-item__button-icon" icon-name="file-download" icon-size="ms"></toujou-icon>
+                    <toujou-icon class="icon file-downloads-item__button-icon" icon-name="file-download" icon-size="ms"></toujou-icon>
                     Herunterladen
                 </a>
             </div>

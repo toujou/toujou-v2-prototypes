@@ -1,6 +1,6 @@
-import { FileDownloadItem } from "./renderFileDownloadItem";
+import { FileDownloadsItem } from "./renderFileDownloadsItem";
 
-export const fileDownloadItems: FileDownloadItem[] = [
+export const fileDownloadsItems: FileDownloadsItem[] = [
     {
         id: 1,
         elementDesign: 'default',
