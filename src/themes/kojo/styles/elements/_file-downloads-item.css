@@ -1,0 +1,221 @@
+.file-downloads-item {
+    --file-downloads-item-width: 100%;
+
+    --file-downloads-item-content-display: grid;
+    --file-downloads-item-content-grid-template-columns: auto minmax(0, 1fr);
+    --file-downloads-item-content-grid-template-areas:
+        "icon header"
+        "button button";
+    --file-downloads-item-content-gap: var(--spacing-normal);
+    --file-downloads-item-content-background-color: var(--color-bg);
+    --file-downloads-item-content-border-radius: var(--border-radius-default);
+    --file-downloads-item-content-padding: var(--content-inner-padding);
+
+    --file-downloads-item-icon-size: var(--spacing-xl);
+    --file-downloads-item-icon-border-radius: var(--border-radius-normal);
+    --file-downloads-item-icon-color: var(--color-font-light);
+
+    --file-downloads-item-title-text-decoration: none;
+    --file-downloads-item-title-color: var(--color-primary);
+    --file-downloads-item-title-font-size: var(--font-size-ms);
+
+    --file-downloads-item-meta-display: flex;
+    --file-downloads-item-meta-flex-flow: row nowrap;
+    --file-downloads-item-meta-gap: var(--spacing-normal);
+    --file-downloads-item-meta-font-size: var(--font-size-s);
+
+    --file-downloads-item-meta-info-position: relative;
+    --file-downloads-item-meta-info-color: var(--color-font-light);
+    --file-downloads-item-meta-info-text-transform: uppercase;
+    --file-downloads-item-meta-info-separator-display: block;
+    --file-downloads-item-meta-info-separator-size: var(--spacing-xs);
+    --file-downloads-item-meta-info-separator-border-radius: 50%;
+
+    --file-downloads-item-description-margin: 0;
+    --file-downloads-item-description-color: var(--color-font);
+
+    --file-downloads-item-button-color-bg: var(--color-primary);
+    --file-downloads-item-button-color-bg-hover: var(--color-primary-dark);
+    --file-downloads-item-button-color-text: var(--color-bg);
+    --file-downloads-item-button-color-text-hover: var(--color-bg);
+    --file-downloads-item-button-align-self: end;
+    --file-downloads-item-button-justify-self: end;
+
+    container-name: file-downloads-item;
+    container-type: inline-size;
+    border-bottom: var(--file-downloads-item-border);
+    padding: var(--file-downloads-item-padding);
+    box-shadow: var(--file-downloads-item-box-shadow);
+    width: var(--file-downloads-item-width);
+    max-width: var(--file-downloads-item-max-width);
+}
+
+.file-downloads-item:has(.file-downloads-item__description) {
+    --file-downloads-item-content-grid-template-areas:
+        "icon header"
+        "description description"
+        "button button";
+}
+
+.file-downloads-item:first-child {
+    border-top: var(--file-downloads-item-border);
+}
+
+.file-downloads-item[data-item-type="list"] {
+    --file-downloads-item-border: var(--border-width-normal) solid var(--border-color-default);
+    --file-downloads-item-padding: var(--spacing-normal) 0;
+    --file-downloads-item-box-shadow: none;
+    --file-downloads-item-max-width: 100%;
+}
+
+.file-downloads-item[data-item-type="grid"] {
+    --file-downloads-item-border: none;
+    --file-downloads-item-padding: 0;
+    --file-downloads-item-box-shadow: var(--shadow-s);
+}
+
+.file-downloads-item:not([data-element-design="default"]) {
+    --file-downloads-item-title-color: var(--color-bg);
+    --file-downloads-item-meta-info-color: var(--color-bg-o-75);
+    --file-downloads-item-description-color: var(--color-bg);
+    --file-downloads-item-button-color-bg: var(--color-bg);
+    --file-downloads-item-button-color-text-hover: var(--color-bg);
+    --file-downloads-item-icon-color: var(--color-bg);
+}
+
+.file-downloads-item[data-element-design="primary"] {
+    --file-downloads-item-content-background-color: var(--color-primary);
+    --file-downloads-item-button-color-bg-hover: var(--color-primary-dark);
+    --file-downloads-item-button-color-text: var(--color-primary);
+}
+
+.file-downloads-item[data-element-design="secondary"] {
+    --file-downloads-item-content-background-color: var(--color-secondary);
+    --file-downloads-item-button-color-bg-hover: var(--color-secondary-dark);
+    --file-downloads-item-button-color-text: var(--color-secondary);
+}
+
+.file-downloads-item[data-element-design="inverted"] {
+    --file-downloads-item-content-background-color: var(--color-font);
+    --file-downloads-item-button-color-bg-hover: var(--color-font-dark);
+    --file-downloads-item-button-color-text: var(--color-font);
+}
+
+.file-downloads-item__content {
+    display: var(--file-downloads-item-content-display);
+    grid-template-columns: var(--file-downloads-item-content-grid-template-columns);
+    grid-template-areas: var(--file-downloads-item-content-grid-template-areas);
+    gap: var(--file-downloads-item-content-gap);
+    background-color: var(--file-downloads-item-content-background-color);
+    border-radius: var(--file-downloads-item-content-border-radius);
+    padding: var(--file-downloads-item-content-padding);
+    height: 100%;
+}
+
+.file-downloads-item__title {
+    text-decoration: var(--file-downloads-item-title-text-decoration);
+    color: var(--file-downloads-item-title-color);
+    font-size: var(--file-downloads-item-title-font-size);
+}
+
+.file-downloads-item__thumbnail {
+    grid-area: icon;
+    height: var(--file-downloads-item-icon-size);
+    width: var(--file-downloads-item-icon-size);
+    border-radius: var(--file-downloads-item-icon-border-radius);
+    object-fit: contain;
+}
+
+.icon.file-downloads-item__icon {
+    --icon-color: var(--file-downloads-item-icon-color);
+
+    grid-area: icon;
+    height: var(--file-downloads-item-icon-size);
+    width: var(--file-downloads-item-icon-size);
+}
+
+.file-downloads-item__header {
+    grid-area: header;
+}
+
+.file-downloads-item__meta {
+    display: var(--file-downloads-item-meta-display);
+    flex-flow: var(--file-downloads-item-meta-flex-flow);
+}
+
+.file-downloads-item__meta-info {
+    color: var(--file-downloads-item-meta-info-color);
+    text-transform: var(--file-downloads-item-meta-info-text-transform);
+    position: var(--file-downloads-item-meta-info-position);
+    font-size: var(--file-downloads-item-meta-font-size);
+}
+
+.file-downloads-item__meta-info + .file-downloads-item__meta-info {
+    margin-left: calc(var(--file-downloads-item-meta-gap) / 2);
+    padding-left: calc(var(--file-downloads-item-meta-gap) / 2);
+}
+
+.file-downloads-item__meta-info + .file-downloads-item__meta-info::before {
+    content: '';
+    display: var(--file-downloads-item-meta-info-separator-display);
+    width: var(--file-downloads-item-meta-info-separator-size);
+    height: var(--file-downloads-item-meta-info-separator-size);
+    border-radius: var(--file-downloads-item-meta-info-separator-border-radius);
+    background-color: currentColor;
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translate(-50%, -50%);
+}
+
+.file-downloads-item__description {
+    grid-area: description;
+    margin: var(--file-downloads-item-description-margin);
+    color: var(--file-downloads-item-description-color);
+}
+
+.button.file-downloads-item__button {
+    --button-color-bg: var(--file-downloads-item-button-color-bg);
+    --button-color-text: var(--file-downloads-item-button-color-text);
+
+    grid-area: button;
+    height: fit-content;
+    justify-self: var(--file-downloads-item-button-justify-self);
+    align-self: var(--file-downloads-item-button-align-self);
+}
+
+.button.file-downloads-item__button:is(:hover, :focus-visible) {
+    --button-color-bg: var(--file-downloads-item-button-color-bg-hover);
+    --button-color-text: var(--file-downloads-item-button-color-text-hover);
+}
+
+@container file-downloads (width >= 640px) {
+    .file-downloads-item[data-item-type="grid"] {
+        --file-downloads-item-max-width: calc((100% - var(--file-downloads-list-gap)) / 2);
+    }
+}
+
+@container file-downloads (width >= 1024px) {
+    .file-downloads-item[data-item-type="grid"] {
+        --file-downloads-item-max-width: calc(calc(100% - var(--file-downloads-list-gap) * 2) / 3);
+    }
+}
+
+@container file-downloads (width >= 1280px) {
+    .file-downloads-item[data-item-type="grid"] {
+        --file-downloads-item-max-width: calc(calc(100% - var(--file-downloads-list-gap) * 3) / 4);
+    }
+}
+
+@container file-downloads-item (width >= 640px) {
+    .file-downloads-item .file-downloads-item__content {
+        --file-downloads-item-content-grid-template-areas:
+            "icon header button";
+    }
+
+    .file-downloads-item:has(.file-downloads-item__description) .file-downloads-item__content {
+        --file-downloads-item-content-grid-template-areas:
+            "icon header button"
+            "icon description description";
+    }
+}
