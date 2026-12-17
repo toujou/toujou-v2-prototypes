@@ -1,0 +1,2 @@
+import{u as r,j as n}from"./index-C-o2a2qR.js";import{M as s}from"./blocks-CMJ9ceIb.js";import{G as i}from"./group-trip.stories-CjR6WHt1.js";import"./iframe-CuMWFR1K.js";import"./preload-helper-PPVm8Dsz.js";function e(t){const o={h1:"h1",...r(),...t.components};return n.jsxs(n.Fragment,{children:[n.jsx(s,{of:i,name:"Docs"}),`
+`,n.jsx(o.h1,{id:"trip-page",children:"Trip page"})]})}function x(t={}){const{wrapper:o}={...r(),...t.components};return o?n.jsx(o,{...t,children:n.jsx(e,{...t})}):e(t)}export{x as default};

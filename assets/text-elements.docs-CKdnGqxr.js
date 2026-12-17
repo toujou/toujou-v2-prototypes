@@ -1,0 +1,2 @@
+import{u as s,j as e}from"./index-C-o2a2qR.js";import{M as r}from"./blocks-CMJ9ceIb.js";import{T as m}from"./text-elements.stories-DurKCNB-.js";import"./iframe-CuMWFR1K.js";import"./preload-helper-PPVm8Dsz.js";function o(t){const n={h1:"h1",...s(),...t.components};return e.jsxs(e.Fragment,{children:[e.jsx(r,{of:m,name:"Docs"}),`
+`,e.jsx(n.h1,{id:"text-elements",children:"Text elements"})]})}function f(t={}){const{wrapper:n}={...s(),...t.components};return n?e.jsx(n,{...t,children:e.jsx(o,{...t})}):o(t)}export{f as default};

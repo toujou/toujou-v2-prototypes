@@ -1,0 +1,2 @@
+import{u as r,j as o}from"./index-C-o2a2qR.js";import{M as s}from"./blocks-CMJ9ceIb.js";import{C as m}from"./countdown.stories-CrJZeONU.js";import"./iframe-CuMWFR1K.js";import"./preload-helper-PPVm8Dsz.js";function e(n){const t={h1:"h1",...r(),...n.components};return o.jsxs(o.Fragment,{children:[o.jsx(s,{of:m,name:"Docs"}),`
+`,o.jsx(t.h1,{id:"countdown",children:"countdown"})]})}function x(n={}){const{wrapper:t}={...r(),...n.components};return t?o.jsx(t,{...n,children:o.jsx(e,{...n})}):e(n)}export{x as default};

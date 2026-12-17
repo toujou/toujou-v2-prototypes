@@ -1,2 +1,0 @@
-import{u as r,j as o}from"./index-Q7bqQqrB.js";import{M as s}from"./blocks-DdO59GqM.js";import{P as a}from"./poster-reveal.stories-dfpxOXvA.js";import"./iframe-N6yAUVnu.js";import"./preload-helper-PPVm8Dsz.js";function n(t){const e={h1:"h1",...r(),...t.components};return o.jsxs(o.Fragment,{children:[o.jsx(s,{of:a,name:"Docs"}),`
-`,o.jsx(e.h1,{id:"toujou-poster-reveal",children:"toujou-poster-reveal"})]})}function p(t={}){const{wrapper:e}={...r(),...t.components};return e?o.jsx(e,{...t,children:o.jsx(n,{...t})}):n(t)}export{p as default};

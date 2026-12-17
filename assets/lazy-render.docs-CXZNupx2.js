@@ -1,0 +1,3 @@
+import{u as r,j as e}from"./index-C-o2a2qR.js";import{M as s}from"./blocks-CMJ9ceIb.js";import{L as c}from"./lazy-render.stories-i1o5e_WK.js";import"./iframe-CuMWFR1K.js";import"./preload-helper-PPVm8Dsz.js";function t(n){const o={code:"code",p:"p",...r(),...n.components};return e.jsxs(e.Fragment,{children:[e.jsx(s,{of:c,name:"Docs"}),`
+`,e.jsx(o.p,{children:"#lazy render"}),`
+`,e.jsxs(o.p,{children:["User the ",e.jsx(o.code,{children:"toujou-lazy-render"})," web-component"]})]})}function u(n={}){const{wrapper:o}={...r(),...n.components};return o?e.jsx(o,{...n,children:e.jsx(t,{...n})}):t(n)}export{u as default};

@@ -1,0 +1,2 @@
+import{u as m,j as t}from"./index-C-o2a2qR.js";import{M as a}from"./blocks-CMJ9ceIb.js";import{A as c}from"./accommodation-with-content.stories-kT2KKaEi.js";import"./iframe-CuMWFR1K.js";import"./preload-helper-PPVm8Dsz.js";function e(o){const n={h1:"h1",...m(),...o.components};return t.jsxs(t.Fragment,{children:[t.jsx(a,{of:c,name:"Docs"}),`
+`,t.jsx(n.h1,{id:"accommodation-page",children:"Accommodation page"})]})}function u(o={}){const{wrapper:n}={...m(),...o.components};return n?t.jsx(n,{...o,children:t.jsx(e,{...o})}):e(o)}export{u as default};

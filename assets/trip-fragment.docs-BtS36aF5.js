@@ -1,0 +1,3 @@
+import{u as r,j as t}from"./index-C-o2a2qR.js";import{M as i}from"./blocks-CMJ9ceIb.js";import{T as s}from"./trip-fragment.stories-DlKvyTiF.js";import"./iframe-CuMWFR1K.js";import"./preload-helper-PPVm8Dsz.js";function e(n){const o={h1:"h1",p:"p",...r(),...n.components};return t.jsxs(t.Fragment,{children:[t.jsx(i,{of:s,name:"Docs"}),`
+`,t.jsx(o.h1,{id:"trip-fragment",children:"Trip Fragment"}),`
+`,t.jsx(o.p,{children:"Introduction section that is shown on all trip pages, with some information about the trip"})]})}function u(n={}){const{wrapper:o}={...r(),...n.components};return o?t.jsx(o,{...n,children:t.jsx(e,{...n})}):e(n)}export{u as default};

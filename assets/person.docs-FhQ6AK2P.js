@@ -1,0 +1,2 @@
+import{u as r,j as t}from"./index-C-o2a2qR.js";import{M as s}from"./blocks-CMJ9ceIb.js";import{P as m}from"./person-with-content.stories-XVPhk_Cm.js";import"./iframe-CuMWFR1K.js";import"./preload-helper-PPVm8Dsz.js";function e(n){const o={h1:"h1",...r(),...n.components};return t.jsxs(t.Fragment,{children:[t.jsx(s,{of:m,name:"Docs"}),`
+`,t.jsx(o.h1,{id:"person-page",children:"Person page"})]})}function x(n={}){const{wrapper:o}={...r(),...n.components};return o?t.jsx(o,{...n,children:t.jsx(e,{...n})}):e(n)}export{x as default};

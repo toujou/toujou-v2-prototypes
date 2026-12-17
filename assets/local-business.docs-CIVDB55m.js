@@ -1,2 +1,0 @@
-import{u as s,j as t}from"./index-Q7bqQqrB.js";import{M as r}from"./blocks-DdO59GqM.js";import{L as a}from"./local-business-with-content.stories-CmAQkP05.js";import"./iframe-N6yAUVnu.js";import"./preload-helper-PPVm8Dsz.js";function e(n){const o={h1:"h1",...s(),...n.components};return t.jsxs(t.Fragment,{children:[t.jsx(r,{of:a,name:"Docs"}),`
-`,t.jsx(o.h1,{id:"local-business-page",children:"Local Business page"})]})}function x(n={}){const{wrapper:o}={...s(),...n.components};return o?t.jsx(o,{...n,children:t.jsx(e,{...n})}):e(n)}export{x as default};
