@@ -9,7 +9,7 @@
     --file-downloads-item-content-gap: var(--spacing-normal);
     --file-downloads-item-content-background-color: var(--color-bg);
     --file-downloads-item-content-border-radius: var(--border-radius-default);
-    --file-downloads-item-content-padding: var(--content-inner-padding);
+    --file-downloads-item-content-padding: var(--spacing-normal);
 
     --file-downloads-item-icon-size: var(--spacing-xl);
     --file-downloads-item-icon-border-radius: var(--border-radius-normal);
@@ -66,6 +66,10 @@
     --file-downloads-item-padding: var(--spacing-normal) 0;
     --file-downloads-item-box-shadow: none;
     --file-downloads-item-max-width: 100%;
+}
+
+.file-downloads-item[data-item-type="list"][data-element-design="default"] {
+    --file-downloads-item-content-padding: 0 var(--spacing-normal);
 }
 
 .file-downloads-item[data-item-type="grid"] {
@@ -217,5 +221,15 @@
         --file-downloads-item-content-grid-template-areas:
             "icon header button"
             "icon description description";
+    }
+}
+
+@container file-downloads-item (width >= 840px) {
+    .file-downloads-item {
+        --file-downloads-item-content-padding: var(--spacing-m);
+    }
+
+    .file-downloads-item[data-item-type="list"][data-element-design="default"] {
+        --file-downloads-item-content-padding: 0 var(--spacing-m);
     }
 }
