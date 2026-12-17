@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-readmore": {
+      "id": "components-readmore",
+      "name": "components-readmore",
+      "docs": {
+        "components-readmore--docs": {
+          "id": "components-readmore--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/read-more/read-more.docs.mdx",
+          "title": "COMPONENTS/ReadMore",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as ReadMoreStories from './read-more.stories';\n\n<Meta of={ReadMoreStories} name=\"Docs\" />\n\n# &lt;toujou-read-more&gt;\nThe `&lt;toujou-read-more&gt;` is a custom element that renders a alert element to the page.\n",
+          "summary": "# &lt;toujou-read-more&gt; The `&lt;toujou-read-more&gt;` is a custom element that renders..."
+        }
+      }
+    }
+  }
+}

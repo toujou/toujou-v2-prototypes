@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-collectioncards-card-accommodation": {
+      "id": "components-collectioncards-card-accommodation",
+      "name": "Card Accommodation",
+      "path": "./src/stories/02-elements/toujou-collection-item/20. card-collection/09.toujou-card--accommodation.stories.ts",
+      "stories": {
+        "components-collectioncards-card-accommodation--card-accommodation": {
+          "id": "components-collectioncards-card-accommodation--card-accommodation",
+          "name": "Card Accommodation",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

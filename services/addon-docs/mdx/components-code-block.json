@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-code-block": {
+      "id": "components-code-block",
+      "name": "components-code-block",
+      "docs": {
+        "components-code-block--docs": {
+          "id": "components-code-block--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/code-block/code-block.docs.mdx",
+          "title": "COMPONENTS/Code Block",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as CodeBlockStories from './code-block.stories';\n\n<Meta of={CodeBlockStories} name=\"Docs\" />\n\n# Code block\n\nThe code block is a content element that can be added to any page to display a syntax highlighted code example\n\nBy default, it is not available to all installations, it must be installed extra.\n\nUsers can add the code snippet and choose the language on the content element itself.\n\n## Markup example\n```html\n<toujou-code-block class=\"code-block\">\n    <pre class=\"code-block__pre\">\n        <code class=\"code-block__code hljs javascript\">\n            ...code snippet...\n        </code>\n    </pre>\n    <span class=\"code-block__language-tag\">Javascript</span>\n</toujou-code-block>\n```\n\n## Syntax highlighter\nThe highlighting is done with [highlight.js](https://highlightjs.org/), by default using the Dracula theme.\n\n## Code Block extension\nThere is documentation on how to install and configure it on the [Code Block extension repo](https://code.dfau.de/toujou/codeblock)\n\n## How to customize\nOn the customizations the syntax highlighting should be changed via:\n`tt_content.codeblock.20.settings.pathToCssFile`",
+          "summary": "# Code block The code block is a content element that can be added to any page to display ..."
+        }
+      }
+    }
+  }
+}

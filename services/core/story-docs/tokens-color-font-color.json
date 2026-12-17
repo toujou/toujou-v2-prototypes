@@ -1,0 +1,17 @@
+{
+  "components": {
+    "tokens-color-font-color": {
+      "id": "tokens-color-font-color",
+      "name": "Font Color",
+      "path": "./src/stories/01-tokens/color-font.stories.ts",
+      "stories": {
+        "tokens-color-font-color--font-color": {
+          "id": "tokens-color-font-color--font-color",
+          "name": "Font Color",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

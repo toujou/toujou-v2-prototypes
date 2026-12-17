@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-collectioncards-card-external-link": {
+      "id": "components-collectioncards-card-external-link",
+      "name": "Card External Link",
+      "path": "./src/stories/02-elements/toujou-collection-item/20. card-collection/10.toujou-card--external-link.stories.ts",
+      "stories": {
+        "components-collectioncards-card-external-link--card-external-link": {
+          "id": "components-collectioncards-card-external-link--card-external-link",
+          "name": "Card External Link",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

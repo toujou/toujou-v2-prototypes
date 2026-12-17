@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-forms-submit": {
+      "id": "components-forms-submit",
+      "name": "Submit",
+      "path": "./src/stories/02-elements/form/50.submit.stories.ts",
+      "stories": {
+        "components-forms-submit--submit": {
+          "id": "components-forms-submit--submit",
+          "name": "Submit",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

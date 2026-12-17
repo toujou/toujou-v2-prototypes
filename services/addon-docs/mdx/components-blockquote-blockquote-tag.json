@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-blockquote-blockquote-tag": {
+      "id": "components-blockquote-blockquote-tag",
+      "name": "components-blockquote-blockquote-tag",
+      "docs": {
+        "components-blockquote-blockquote-tag--docs": {
+          "id": "components-blockquote-blockquote-tag--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/blockquote-tag/blockquote-tag.docs.mdx",
+          "title": "COMPONENTS/Blockquote/Blockquote Tag",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as BlockquoteTagStories from './blockquote-tag.stories';\n\n<Meta of={BlockquoteTagStories} name=\"Docs\" />\n\n# &lt;blockquote&gt;\n\nThe `<blockquote>` is added when the user uses the \"Blockquote\" content element from the \"Blockquotes\" tab\n\n\n## Markup example\n```html\n<blockquote>\n    <p>This is a simple element containing a blockquote. There are no restrictions for the amount of content. So feel free to add as much information as long as it helps your story or your customer.</p>\n</blockquote>\n<p class=\"blockquote__author\">– Your Name</p>\n```",
+          "summary": "# &lt;blockquote&gt; The `` is added when the user uses the \"Blockquote\" content element f..."
+        }
+      }
+    }
+  }
+}

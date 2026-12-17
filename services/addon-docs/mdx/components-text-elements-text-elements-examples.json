@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-text-elements-text-elements-examples": {
+      "id": "components-text-elements-text-elements-examples",
+      "name": "components-text-elements-text-elements-examples",
+      "docs": {
+        "components-text-elements-text-elements-examples--docs": {
+          "id": "components-text-elements-text-elements-examples--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/text-elements/text-elements.docs.mdx",
+          "title": "COMPONENTS/Text Elements/Text Elements Examples",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as TextElementsStories from './text-elements.stories';\n\n<Meta of={TextElementsStories} name=\"Docs\" />\n\n# Text elements\n",
+          "summary": "# Text elements"
+        }
+      }
+    }
+  }
+}

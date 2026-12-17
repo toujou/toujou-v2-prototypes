@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-collectionimagecards-image-card-slider": {
+      "id": "components-collectionimagecards-image-card-slider",
+      "name": "Image Card Slider",
+      "path": "./src/stories/02-elements/image-card-collection/25.toujou-image-card-slider.stories.ts",
+      "stories": {
+        "components-collectionimagecards-image-card-slider--image-card-slider": {
+          "id": "components-collectionimagecards-image-card-slider--image-card-slider",
+          "name": "Image Card Slider",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

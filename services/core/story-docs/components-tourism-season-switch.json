@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-tourism-season-switch": {
+      "id": "components-tourism-season-switch",
+      "name": "Season Switch",
+      "path": "./src/stories/02-elements/season-switch/season-switch.stories.ts",
+      "stories": {
+        "components-tourism-season-switch--season-switch": {
+          "id": "components-tourism-season-switch--season-switch",
+          "name": "Season Switch",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

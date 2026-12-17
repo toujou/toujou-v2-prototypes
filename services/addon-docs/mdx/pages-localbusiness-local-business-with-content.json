@@ -1,0 +1,18 @@
+{
+  "components": {
+    "pages-localbusiness-local-business-with-content": {
+      "id": "pages-localbusiness-local-business-with-content",
+      "name": "pages-localbusiness-local-business-with-content",
+      "docs": {
+        "pages-localbusiness-local-business-with-content--docs": {
+          "id": "pages-localbusiness-local-business-with-content--docs",
+          "name": "Docs",
+          "path": "./src/stories/03-pages/local-business/local-business.docs.mdx",
+          "title": "PAGES/LocalBusiness/Local Business With Content",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as LocalBusinessWithContent from './local-business-with-content.stories';\n\n<Meta of={LocalBusinessWithContent} name=\"Docs\" />\n\n# Local Business page\n",
+          "summary": "# Local Business page"
+        }
+      }
+    }
+  }
+}

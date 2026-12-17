@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-skiplinks": {
+      "id": "components-skiplinks",
+      "name": "components-skiplinks",
+      "docs": {
+        "components-skiplinks--docs": {
+          "id": "components-skiplinks--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/skip-links/skip-links.docs.mdx",
+          "title": "COMPONENTS/SkipLinks",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as SkipLinksStories from './skip-links.stories';\n\n<Meta of={SkipLinksStories} name=\"Docs\" />\n\n# Skip-links\nSkip links are links that are placed before any other content and provide a way for assistive technology users to jump to the most important sections of the page, like for instance the main content, or even jump directly to a search input on the page.\n\n## Markup Example\n```html\n<skippy-links></skippy-links>\n```\n\n| ⚠️ The `<skippy-links>` element should always be the first element on the page's `body` section |\n|-------------------------------------------------------------------------------------------------|\n\n## NPM package\nSkippy link: https://www.npmjs.com/package/skippy-links\n\nFor mode documentation: [skippy-links on github](https://github.com/boguz/skippy-links#readme)",
+          "summary": "# Skip-links Skip links are links that are placed before any other content and provide a w..."
+        }
+      }
+    }
+  }
+}

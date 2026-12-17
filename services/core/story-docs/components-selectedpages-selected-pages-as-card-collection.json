@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-selectedpages-selected-pages-as-card-collection": {
+      "id": "components-selectedpages-selected-pages-as-card-collection",
+      "name": "Selected Pages As Card Collection",
+      "path": "./src/stories/02-elements/toujou-collection-item/60. Selected pages/01.selected-pages-as-card-collection.stories.ts",
+      "stories": {
+        "components-selectedpages-selected-pages-as-card-collection--selected-pages-as-card-collection": {
+          "id": "components-selectedpages-selected-pages-as-card-collection--selected-pages-as-card-collection",
+          "name": "Selected Pages As Card Collection",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,17 @@
+{
+  "components": {
+    "pages-destinationone-destination-one-hotel": {
+      "id": "pages-destinationone-destination-one-hotel",
+      "name": "Destination One Hotel",
+      "path": "./src/stories/03-pages/destination-one/destination-one-hotel.stories.ts",
+      "stories": {
+        "pages-destinationone-destination-one-hotel--destination-one-hotel": {
+          "id": "pages-destinationone-destination-one-hotel--destination-one-hotel",
+          "name": "Destination One Hotel",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,17 @@
+{
+  "components": {
+    "pages-destinationone-destination-one-tour": {
+      "id": "pages-destinationone-destination-one-tour",
+      "name": "Destination One Tour",
+      "path": "./src/stories/03-pages/destination-one/destination-one-tour.stories.ts",
+      "stories": {
+        "pages-destinationone-destination-one-tour--destination-one-tour": {
+          "id": "pages-destinationone-destination-one-tour--destination-one-tour",
+          "name": "Destination One Tour",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

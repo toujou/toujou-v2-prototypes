@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-estimatedreadingtime": {
+      "id": "components-estimatedreadingtime",
+      "name": "components-estimatedreadingtime",
+      "docs": {
+        "components-estimatedreadingtime--docs": {
+          "id": "components-estimatedreadingtime--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/estimated-reading-time/estimated-reading-time.docs.mdx",
+          "title": "COMPONENTS/EstimatedReadingTime",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as EstimatedReadingTimeStories from './estimated-reading-time.stories';\n\n<Meta of={EstimatedReadingTimeStories} name=\"Docs\" />\n\n# Estimated reading time\n\nThe `toujou-estimated-reading-time` is an element that estimated the time needed to read a document (in minutes) depending on a reading speed.\n\n## Markup example\n```html\n    <toujou-estimated-reading-time class=\"estimated-reading-time\" target-selector=\"main\">\n        <span slot=\"label\">Estimated reading time:</span>\n    </toujou-estimated-reading-time>\n```\n\n## Attributes\n\n### class <toujou-chip class=\"chip\" chip-bg-color=\"warning\">required</toujou-chip>\nThe `estimated-reading-time` class is required for the element to be displayed correctly\n\n### target-selector <toujou-chip class=\"chip\" chip-bg-color=\"warning\">required</toujou-chip>\nThe `target-selector` attribute defines the container from which we will get the word count to estimate the reading time\n\n### reading-speed\nWith the `reading-speed` attribute we can set a different reading speed.\n\nThe default is 250 words per minute\n\n### minutes-singular-text\nThe `minutes-singular-text` attribute gives us the opportunity to set custom text for the word `minute`.\n\nDefault is `minute`\n\nExample:\n```html\n    <toujou-estimated-reading-time class=\"estimated-reading-time\" target-selector=\"main\" minutes-singular-text=\"Minuto\">\n        <span slot=\"label\">Estimated reading time:</span>\n    </toujou-estimated-reading-time>\n\nrenders: \"Estimated reading time: 1 Minuto\"\n```\n\n### minutes-plural-text\nThe `minutes-plural-text` attribute gives us the opportunity to set custom text for the word `minutes`\n.\n\nDefault is `minutes\n`\nExample:\n```html\n    <toujou-estimated-reading-time class=\"estimated-reading-time\" target-selector=\"main\" minutes-plural-text=\"Minutos\">\n        <span slot=\"label\">Estimated reading time:</span>\n    </toujou-estimated-reading-time>\n```\nrenders: \"Estimated reading time: 2 Minutos\"\n\n### less-than-text\nThe `less-than-text` attribute gives us the opportunity to set custom text for the word `under`.\n\nDefault is `under`\n\nExample:\n```html\n    <toujou-estimated-reading-time class=\"estimated-reading-time\" target-selector=\"main\" minutes-singular-text=\"minuto\" less-than-text=\"Menos de\">\n        <span slot=\"label\">Estimated reading time:</span>\n    </toujou-estimated-reading-time>\n```\n\nrenders: \"Estimated reading time: Menos de 1 minuto\"\n",
+          "summary": "# Estimated reading time The `toujou-estimated-reading-time` is an element that estimated ..."
+        }
+      }
+    }
+  }
+}

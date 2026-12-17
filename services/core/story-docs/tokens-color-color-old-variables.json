@@ -1,0 +1,17 @@
+{
+  "components": {
+    "tokens-color-color-old-variables": {
+      "id": "tokens-color-color-old-variables",
+      "name": "Color Old Variables",
+      "path": "./src/stories/01-tokens/color-old-variables.stories.ts",
+      "stories": {
+        "tokens-color-color-old-variables--color-old-variables": {
+          "id": "tokens-color-color-old-variables--color-old-variables",
+          "name": "Color Old Variables",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

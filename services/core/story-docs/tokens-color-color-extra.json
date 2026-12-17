@@ -1,0 +1,17 @@
+{
+  "components": {
+    "tokens-color-color-extra": {
+      "id": "tokens-color-color-extra",
+      "name": "Color Extra",
+      "path": "./src/stories/01-tokens/color-extra.stories.ts",
+      "stories": {
+        "tokens-color-color-extra--color-extra": {
+          "id": "tokens-color-color-extra--color-extra",
+          "name": "Color Extra",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

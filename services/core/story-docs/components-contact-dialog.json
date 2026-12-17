@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-contact-dialog": {
+      "id": "components-contact-dialog",
+      "name": "Contact Dialog",
+      "path": "./src/stories/02-elements/contact-dialog/contact-dialog.stories.ts",
+      "stories": {
+        "components-contact-dialog--contact-dialog": {
+          "id": "components-contact-dialog--contact-dialog",
+          "name": "Contact Dialog",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

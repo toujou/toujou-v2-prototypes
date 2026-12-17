@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-button-button": {
+      "id": "components-button-button",
+      "name": "Button",
+      "path": "./src/stories/02-elements/button/button.stories.ts",
+      "stories": {
+        "components-button-button--button": {
+          "id": "components-button-button--button",
+          "name": "Button",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

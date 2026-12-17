@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-a11yinfo": {
+      "id": "components-a11yinfo",
+      "name": "components-a11yinfo",
+      "docs": {
+        "components-a11yinfo--docs": {
+          "id": "components-a11yinfo--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/a11y-info/a11y-info.docs.mdx",
+          "title": "COMPONENTS/A11yInfo",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as A11yInfoStories from './a11y-info.stories';\n\n<Meta of={A11yInfoStories} name=\"Docs\" />\n\n# A11y-info\nThe a11y-info component is a non-intrusive accessibility help panel intended for keyboard and assistive technology users.\nIt behaves similarly to a skip link: it remains hidden visually and from mouse users but becomes visible when focused via keyboard navigation (typically by pressing Tab after the skip link).\n\nThis panel provides:\n- A list of common keyboard shortcuts\n- Tips for navigating the page via keyboard\n\nIt is typically placed immediately after skip links, making it easily discoverable by keyboard users.\n\n## Markup example\n```\n<section class=\"a11y-info\" tabindex=\"0\" aria-labelledby=\"a11y-info-headline\">\n    <h2 id=\"a11y-info-headline\" class=\"a11y-info__headline\">Accessibility Information</h2>\n    <p class=\"a11y-info__description\">You can use the following keyboard shortcuts to navigate more quickly:</p>\n    <ul class=\"a11y-info__list\">\n        <li class=\"a11y-info__item\">\n            <kbd class=\"keyboard-key\">Alt</kbd> + <kbd class=\"keyboard-key\">Home</kbd>: Go to your homepage\n        </li>\n        <li class=\"a11y-info__item\">\n            <kbd class=\"keyboard-key\">Alt</kbd> + <kbd class=\"keyboard-key\">Arrow Left</kbd>: Go back to the previous page\n        </li>\n        <li class=\"a11y-info__item\">\n            <kbd class=\"keyboard-key\">Alt</kbd> + <kbd class=\"keyboard-key\">Arrow Right</kbd>: Go forward to the next page\n        </li>\n    </ul>\n</section>\n```\n",
+          "summary": "# A11y-info The a11y-info component is a non-intrusive accessibility help panel intended f..."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-eventtable": {
+      "id": "components-eventtable",
+      "name": "EventTable",
+      "path": "./src/stories/02-elements/event-table/event-table.stories.ts",
+      "stories": {
+        "components-eventtable--event-table": {
+          "id": "components-eventtable--event-table",
+          "name": "Event Table",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

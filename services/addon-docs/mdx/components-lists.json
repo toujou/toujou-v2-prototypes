@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-lists": {
+      "id": "components-lists",
+      "name": "components-lists",
+      "docs": {
+        "components-lists--docs": {
+          "id": "components-lists--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/lists/lists.docs.mdx",
+          "title": "COMPONENTS/Lists",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as ListsStories from './lists.stories';\n\n<Meta of={ListsStories} name=\"Docs\" />\n\n# Lists\n",
+          "summary": "# Lists"
+        }
+      }
+    }
+  }
+}

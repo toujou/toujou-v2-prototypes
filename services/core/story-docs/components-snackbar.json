@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-snackbar": {
+      "id": "components-snackbar",
+      "name": "Snackbar",
+      "path": "./src/stories/02-elements/snackbar/snackbar.stories.ts",
+      "stories": {
+        "components-snackbar--snackbar": {
+          "id": "components-snackbar--snackbar",
+          "name": "Snackbar",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-tourism-booking-sidebar": {
+      "id": "components-tourism-booking-sidebar",
+      "name": "components-tourism-booking-sidebar",
+      "docs": {
+        "components-tourism-booking-sidebar--docs": {
+          "id": "components-tourism-booking-sidebar--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/trip-booking-sidebar/trip-booking-sidebar.docs.mdx",
+          "title": "COMPONENTS/Tourism/Booking Sidebar",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as TripBookingSidebarStories from './trip-booking-sidebar.stories';\n\n<Meta of={TripBookingSidebarStories} name=\"Docs\" />\n\n# Trip page booking sidebar\n\nSide bar rendered on teh trip booking page with a contact-teaser and a booking-summary sections\n",
+          "summary": "# Trip page booking sidebar Side bar rendered on teh trip booking page with a contact-teas..."
+        }
+      }
+    }
+  }
+}

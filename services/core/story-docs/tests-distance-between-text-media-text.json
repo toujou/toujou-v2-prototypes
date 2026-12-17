@@ -1,0 +1,17 @@
+{
+  "components": {
+    "tests-distance-between-text-media-text": {
+      "id": "tests-distance-between-text-media-text",
+      "name": "Text Media Text",
+      "path": "./src/stories/04-tests/distance-between-elements/text-media-text.stories.ts",
+      "stories": {
+        "tests-distance-between-text-media-text--text-media-text": {
+          "id": "tests-distance-between-text-media-text--text-media-text",
+          "name": "Text Media Text",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

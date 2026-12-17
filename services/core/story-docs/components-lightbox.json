@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-lightbox": {
+      "id": "components-lightbox",
+      "name": "Lightbox",
+      "path": "./src/stories/02-elements/lightbox/lightbox.stories.ts",
+      "stories": {
+        "components-lightbox--lightbox": {
+          "id": "components-lightbox--lightbox",
+          "name": "Lightbox",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

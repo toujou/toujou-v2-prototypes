@@ -1,0 +1,18 @@
+{
+  "components": {
+    "pages-person-person-with-content": {
+      "id": "pages-person-person-with-content",
+      "name": "pages-person-person-with-content",
+      "docs": {
+        "pages-person-person-with-content--docs": {
+          "id": "pages-person-person-with-content--docs",
+          "name": "Docs",
+          "path": "./src/stories/03-pages/person/person.docs.mdx",
+          "title": "PAGES/Person/Person With Content",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as PersonWithContent from './person-with-content.stories';\n\n<Meta of={PersonWithContent} name=\"Docs\" />\n\n# Person page\n",
+          "summary": "# Person page"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-quicklinks": {
+      "id": "components-quicklinks",
+      "name": "QuickLinks",
+      "path": "./src/stories/02-elements/quick-links/quick-links.stories.ts",
+      "stories": {
+        "components-quicklinks--quick-links": {
+          "id": "components-quicklinks--quick-links",
+          "name": "Quick Links",
+          "warning": "No static snippet: `meta.component` is not set.",
+          "description": "Main Story Template"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

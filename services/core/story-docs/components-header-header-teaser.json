@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-header-header-teaser": {
+      "id": "components-header-header-teaser",
+      "name": "Header Teaser",
+      "path": "./src/stories/02-elements/header/header-teaser.stories.ts",
+      "stories": {
+        "components-header-header-teaser--header-teaser": {
+          "id": "components-header-header-teaser--header-teaser",
+          "name": "Header Teaser",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

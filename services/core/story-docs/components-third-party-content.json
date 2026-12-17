@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-third-party-content": {
+      "id": "components-third-party-content",
+      "name": "Third Party Content",
+      "path": "./src/stories/02-elements/third-party-content/third-party-content.stories.ts",
+      "stories": {
+        "components-third-party-content--third-party-content": {
+          "id": "components-third-party-content--third-party-content",
+          "name": "Third Party Content",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

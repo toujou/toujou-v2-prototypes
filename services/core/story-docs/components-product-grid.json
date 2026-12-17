@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-product-grid": {
+      "id": "components-product-grid",
+      "name": "Product Grid",
+      "path": "./src/stories/02-elements/product-grid/product-grid.stories.ts",
+      "stories": {
+        "components-product-grid--product-grid": {
+          "id": "components-product-grid--product-grid",
+          "name": "Product Grid",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

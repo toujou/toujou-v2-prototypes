@@ -1,0 +1,18 @@
+{
+  "components": {
+    "pages-blogpost": {
+      "id": "pages-blogpost",
+      "name": "pages-blogpost",
+      "docs": {
+        "pages-blogpost--docs": {
+          "id": "pages-blogpost--docs",
+          "name": "Docs",
+          "path": "./src/stories/03-pages/blog/blog-post.docs.mdx",
+          "title": "PAGES/BlogPost",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as BlogPostStories from './blog-post.stories';\n\n<Meta of={BlogPostStories} name=\"Docs\" />\n\n# Blog post\n\nLayout for the blog post pages.\n\nThese pages render a couple of extra elements, depending on them being available and the typoscript settings for the website:\n\n- blog post data\n    - Post creation date\n    - Post author\n- Comments\n- Categories list\n\n",
+          "summary": "# Blog post Layout for the blog post pages. These pages render a couple of extra elements,..."
+        }
+      }
+    }
+  }
+}

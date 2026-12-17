@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-collectionimagecards-image-card-default": {
+      "id": "components-collectionimagecards-image-card-default",
+      "name": "Image Card Default",
+      "path": "./src/stories/02-elements/image-card-collection/01.image-card-collection--default.stories.ts",
+      "stories": {
+        "components-collectionimagecards-image-card-default--image-card-default": {
+          "id": "components-collectionimagecards-image-card-default--image-card-default",
+          "name": "Image Card Default",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-image-card-image-card": {
+      "id": "components-image-card-image-card",
+      "name": "components-image-card-image-card",
+      "docs": {
+        "components-image-card-image-card--docs": {
+          "id": "components-image-card-image-card--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/image-card/image-card.docs.mdx",
+          "title": "COMPONENTS/Image Card/Image Card",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as ImageCardStories from './image-card.stories';\n\n<Meta of={ImageCardStories} name=\"Docs\" />\n\n# &lt;toujou-image-card&gt;\nThe `<toujou-image-card>` is a simple element that renders an image card on the page (image, with a title, either as link or as a simple card)\n\n| ⚠️ The `<toujou-image-card>` element must be rendered inside a `<toujou-image-card-grid>` element |\n|---------------------------------------------------------------------------------------------------|\n\nIf there is a link available, the whole card will be linked. If no link is available, instead of an `<a>` it will be rendered as a `<toujou-image-card>` element.\n\n| ℹ️ The `toujou-image-card` are also used on the [Product Grid](/story/components-product-grid--product-grid) |\n|---------------------------------------------------------------------------------------------------|\n\nMarkup Example:\n```html\n<toujou-image-card-grid class=\"image-card-grid\">\n    <a class=\"image-card\" href=\"#\" image-format=\"square\" card-variant=\"secondary\">\n        <figure class=\"image-card__figure\">\n            <img src=\"https://picsum.photos/400/400\" alt=\"beautiful image\" class=\"image-card__image\" />\n        </figure>\n        <h3 class=\"image-card__title\">\n            <toujou-icon class=\"icon\" icon-name=\"arrow-right\"></toujou-icon>\n            Beautiful title\n        </h3>\n    </a>\n</toujou-image-card-grid>\n```\n\n## Attributes\nThere are a couple of attributes that allow us to customize the `<toujou-image-card>` element\n\n\n### card variant <toujou-chip class=\"chip\" chip-bg-color=\"warning\">required</toujou-chip>\nBy setting the `card-variant` attribute we can choose between the default, primary, secondary or inverted element designs (can be set on the BE by the users).\n\nValid values are:\n- `default`\n- `primary`\n- `secondary`\n- `inverted`\n\n### image format <toujou-chip class=\"chip\" chip-bg-color=\"warning\">required</toujou-chip>\nBy setting the `image-format` attribute we can choose between the \"cinema\" and \"square\" formats for the image cards image (depending on the BE element used)\n\nValid values are:\n- `16-9`\n- `square`",
+          "summary": "# &lt;toujou-image-card&gt; The `` is a simple element that renders an image card on the p..."
+        }
+      }
+    }
+  }
+}

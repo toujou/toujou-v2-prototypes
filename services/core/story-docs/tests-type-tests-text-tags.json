@@ -1,0 +1,17 @@
+{
+  "components": {
+    "tests-type-tests-text-tags": {
+      "id": "tests-type-tests-text-tags",
+      "name": "Text Tags",
+      "path": "./src/stories/04-tests/type-tests/03. text-tags.stories.ts",
+      "stories": {
+        "tests-type-tests-text-tags--text-tags": {
+          "id": "tests-type-tests-text-tags--text-tags",
+          "name": "Text Tags",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

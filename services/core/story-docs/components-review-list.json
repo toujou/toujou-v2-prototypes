@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-review-list": {
+      "id": "components-review-list",
+      "name": "Review List",
+      "path": "./src/stories/02-elements/review-list/review-list.stories.ts",
+      "stories": {
+        "components-review-list--review-list": {
+          "id": "components-review-list--review-list",
+          "name": "Review List",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

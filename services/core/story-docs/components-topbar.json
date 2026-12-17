@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-topbar": {
+      "id": "components-topbar",
+      "name": "Topbar",
+      "path": "./src/stories/02-elements/topbar/topbar.stories.ts",
+      "stories": {
+        "components-topbar--topbar": {
+          "id": "components-topbar--topbar",
+          "name": "Topbar",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

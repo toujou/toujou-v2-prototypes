@@ -1,0 +1,17 @@
+{
+  "components": {
+    "tests-modal-content": {
+      "id": "tests-modal-content",
+      "name": "Modal Content",
+      "path": "./src/stories/04-tests/modal-content/modal-content.stories.ts",
+      "stories": {
+        "tests-modal-content--modal-content": {
+          "id": "tests-modal-content--modal-content",
+          "name": "Modal Content",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

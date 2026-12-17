@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-breadcrumb": {
+      "id": "components-breadcrumb",
+      "name": "components-breadcrumb",
+      "docs": {
+        "components-breadcrumb--docs": {
+          "id": "components-breadcrumb--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/breadrumb/breadcrumb.docs.mdx",
+          "title": "COMPONENTS/Breadcrumb",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as BreadcrumbStories from './breadcrumb.stories';\n\n<Meta of={BreadcrumbStories} name=\"Docs\" />\n\n# &lt;toujou-breadcrumb&gt;\nThe `<toujou-breadcrumb>` is a custom element that renders a breadcrumb navigation.\n\n## toujou breadcrumb modes\nThe `<toujou-breadcrumb>` has two render modes: a \"normal\" and a \"mobile\" mode.\n\nThe normal mode is displayed whenever there is enough place on the page to show all breadcrumb links side by side.\n\nIf the links take more space then the page's width, then it will automatically change into \"mobile\" mode, where it show the links in a dropdown menu.\n\n## Markup example\n```html\n<toujou-breadcrumb role=\"navigation\" aria-label=\"Breadcrumb\" class=\"breadcrumb\">\n    <button slot=\"toggle-buttons\" class=\"breadcrumb__toggle breadcrumb__toggle--open\">\n        <toujou-icon class=\"icon breadcrumb__toggle-icon\" icon-name=\"arrow-left\"></toujou-icon>\n    </button>\n\n    <button slot=\"toggle-buttons\" class=\"breadcrumb__toggle breadcrumb__toggle--close\">\n        <toujou-icon class=\"icon breadcrumb__toggle-icon\" icon-name=\"close\"></toujou-icon>\n    </button>\n\n    <ol class=\"breadcrumb__list\" slot=\"list\">\n        <li class=\"breadcrumb__item\">\n            <a href=\"#\" class=\"breadcrumb__link\">Home</a>\n        </li>\n        <li class=\"breadcrumb__item\">\n            <a href=\"#\" class=\"breadcrumb__link\">Item One</a>\n        </li>\n        <li class=\"breadcrumb__item\">\n            <a href=\"#\" class=\"breadcrumb__link\">Item Two</a>\n        </li>\n        <li class=\"breadcrumb__item\">\n            <a href=\"#\" class=\"breadcrumb__link\">Item Three</a>\n        </li>\n        <li class=\"breadcrumb__item\">\n            <a href=\"#\" class=\"breadcrumb__link\">Item Four</a>\n        </li>\n        <li class=\"breadcrumb__item\">\n            <a href=\"#\" class=\"breadcrumb__link\">Item Five</a>\n        </li>\n        <li class=\"breadcrumb__item\">\n            <a href=\"#\" class=\"breadcrumb__link\" aria-current=\"page\">Item Six</a>\n        </li>\n    </ol>\n</toujou-breadcrumb>\n```\n\n## Accessibility\n- The `<toujou-breadcrumb>` element needs the `role=\"navigation\"` and `aria-label=\"Breadcrumb\"` attributes\n- The item for the current page needs the `aria-current=\"page\"` attribute\n",
+          "summary": "# &lt;toujou-breadcrumb&gt; The `` is a custom element that renders a breadcrumb navigatio..."
+        }
+      }
+    }
+  }
+}

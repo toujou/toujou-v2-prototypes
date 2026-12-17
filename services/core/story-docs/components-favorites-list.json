@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-favorites-list": {
+      "id": "components-favorites-list",
+      "name": "Favorites List",
+      "path": "./src/stories/02-elements/favorites-list/favorites-list.stories.ts",
+      "stories": {
+        "components-favorites-list--favorites-list": {
+          "id": "components-favorites-list--favorites-list",
+          "name": "Favorites List",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-footer-layouts": {
+      "id": "components-footer-layouts",
+      "name": "components-footer-layouts",
+      "docs": {
+        "components-footer-layouts--docs": {
+          "id": "components-footer-layouts--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/footer-layouts/footer-layouts.docs.mdx",
+          "title": "COMPONENTS/Footer Layouts",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as FooterLayoutsStories from './footer-layouts.stories';\n\n<Meta of={FooterLayoutsStories} name=\"Docs\" />\n\n# footer layouts\n\nElement to render the different footer layout options available on the Backend Layout select options for the footer pages\n\n## Markup example\n```html\n<footer class=\"footer footer-layout\" data-footer-layout=\"fourColumns\" data-footer-column-count=\"4\">\n    <div class=\"footer-layout__row\" data-row-name=\"intro\">\n        <div class=\"footer-layout__column\" data-column-name=\"intro\"></div>\n    </div>\n\n    <div class=\"footer-layout__row\" data-row-name=\"content\">\n        <div class=\"footer-layout__column\" data-column-name=\"outer-left\"></div>\n        <div class=\"footer-layout__column\" data-column-name=\"inner-left\"></div>\n        <div class=\"footer-layout__column\" data-column-name=\"inner-right\"></div>\n        <div class=\"footer-layout__column\" data-column-name=\"outer-right\"></div>\n    </div>\n\n    <div class=\"footer-layout__row\" data-row-name=\"end\">\n        <div class=\"footer-layout__column\" data-column-name=\"end\"></div>\n    </div>\n</footer>\n```\n",
+          "summary": "# footer layouts Element to render the different footer layout options available on the Ba..."
+        }
+      }
+    }
+  }
+}

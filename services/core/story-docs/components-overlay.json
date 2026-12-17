@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-overlay": {
+      "id": "components-overlay",
+      "name": "Overlay",
+      "path": "./src/stories/02-elements/overlay/overlay.stories.ts",
+      "stories": {
+        "components-overlay--overlay": {
+          "id": "components-overlay--overlay",
+          "name": "Overlay",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

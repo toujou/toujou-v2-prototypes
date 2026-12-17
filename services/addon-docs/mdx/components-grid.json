@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-grid": {
+      "id": "components-grid",
+      "name": "components-grid",
+      "docs": {
+        "components-grid--docs": {
+          "id": "components-grid--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/grid/grid.docs.mdx",
+          "title": "COMPONENTS/Grid",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as GridStories from './grid.stories';\n\n<Meta of={GridStories} name=\"Docs\" />\n\n# &lt;toujou-grid&gt;\nThe `<toujou-grid>` is a custom element to help us place content on the page. It provides a width and max-width and nothing else\n\n\n## Markup example\n```html\n<toujou-grid class=\"toujou-grid\" grid-type=\"fullwidth\" number-of-columns=\"4\">\n    ...\n</toujou-grid>\n```\n\n\n## Attributes\nThis element has a single attribute (`grid-type`) which defines how wide the grid is on the page\n\n\n### grid-type <toujou-chip class=\"chip\" chip-bg-color=\"warning\">required</toujou-chip>\n\n| value     | width                                              | Example                               |\n|-----------|----------------------------------------------------|:--------------------------------------|\n| default   | normal content width and max-width                 | `<toujou-grid grid-type=\"default\">`   |\n| medium    | medium content max-width                           | `<toujou-grid grid-type=\"medium\">`    |\n| wide      | wide content max-width                             | `<toujou-grid grid-type=\"wide\">`      |\n| fullwidth | fullwidth, no paddings or margins                  | `<toujou-grid grid-type=\"fullwidth\">` |\n| ignore    | `display: contents` so the grid element is ignored | `<toujou-grid grid-type=\"ignore\">`    |\n\n### number-of-columns <toujou-chip class=\"chip\" chip-bg-color=\"warning\">required</toujou-chip>\nDefine the number of columns for the grid (may not be the same across all viewport widths).\n\nPossible values are: `1`, `2`, `3`, and `4`\n\n### column-layout\nThe column layout defines the columns width for the grid with two columns.\n\nIt uses the following CSS:\n\n`.grid[number-of-columns=\"2\"][column-layout=\"third-left\"]`\n\n| value         | description             | Example                                                                              |\n|---------------|-------------------------|:-------------------------------------------------------------------------------------|\n| `third-left`  | define a 33% - 66% grid | `<toujou-grid grid-type=\"default\" number-of-columns=\"2\" column-layout=third-left\">`  |\n| `third-right` | define a 66% - 33% grid | `<toujou-grid grid-type=\"default\" number-of-columns=\"2\" column-layout=third-right\">` |\n",
+          "summary": "# &lt;toujou-grid&gt; The `` is a custom element to help us place content on the page. It ..."
+        }
+      }
+    }
+  }
+}

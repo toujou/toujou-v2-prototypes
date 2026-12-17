@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-collectionlists-list-item-destination-one-hotel": {
+      "id": "components-collectionlists-list-item-destination-one-hotel",
+      "name": "List Item Destination One Hotel",
+      "path": "./src/stories/02-elements/toujou-collection-item/40. item-collection/14.toujou-list-item--d1i-hotel.stories.ts",
+      "stories": {
+        "components-collectionlists-list-item-destination-one-hotel--list-item-destination-one-hotel": {
+          "id": "components-collectionlists-list-item-destination-one-hotel--list-item-destination-one-hotel",
+          "name": "List Item Destination One Hotel",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

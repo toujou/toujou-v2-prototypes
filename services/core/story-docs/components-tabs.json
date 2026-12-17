@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-tabs": {
+      "id": "components-tabs",
+      "name": "Tabs",
+      "path": "./src/stories/02-elements/tabs/tabs.stories.ts",
+      "stories": {
+        "components-tabs--tabs": {
+          "id": "components-tabs--tabs",
+          "name": "Tabs",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

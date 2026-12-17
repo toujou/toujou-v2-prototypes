@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-search": {
+      "id": "components-search",
+      "name": "components-search",
+      "docs": {
+        "components-search--docs": {
+          "id": "components-search--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/search/search.docs.mdx",
+          "title": "COMPONENTS/Search",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as SearchStories from './search.stories';\n\n<Meta of={SearchStories} name=\"Docs\" />\n\n# Search\n\nThe `<toujou-search>` element delivers a single input field with a \"reset\" button as well as a mangifying\nglass icon with which to power search interactions.\n\n## Markup example\n```html\n<toujou-search class=\"search\">\n    <input class=\"input input--search\" type=\"search\" placeholder=\"Search...\">\n    <button\n        is=\"toujou-button\"\n        class=\"button button--search\"\n        button-variant=\"primary\"\n        button-type=\"default\"\n        button-size=\"normal\"\n        aria-label=\"Search\"\n        >\n        <span class=\"search__button-text\">Search</span>\n        <toujou-icon class=\"icon\" icon-name=\"search\" icon-size=\"l\" icon-color=\"white\"></toujou-icon>\n    </button>\n</toujou-search>\n```\n",
+          "summary": "# Search The `` element delivers a single input field with a \"reset\" button as well as a m..."
+        }
+      }
+    }
+  }
+}

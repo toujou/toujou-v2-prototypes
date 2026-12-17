@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-header-header-three-to-one": {
+      "id": "components-header-header-three-to-one",
+      "name": "Header Three To One",
+      "path": "./src/stories/02-elements/header-3-1/header-3-1.stories.ts",
+      "stories": {
+        "components-header-header-three-to-one--header-three-to-one": {
+          "id": "components-header-header-three-to-one--header-three-to-one",
+          "name": "Header Three To One",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

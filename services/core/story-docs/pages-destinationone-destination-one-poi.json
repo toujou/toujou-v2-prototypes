@@ -1,0 +1,17 @@
+{
+  "components": {
+    "pages-destinationone-destination-one-poi": {
+      "id": "pages-destinationone-destination-one-poi",
+      "name": "Destination One Poi",
+      "path": "./src/stories/03-pages/destination-one/destination-one-poi.stories.ts",
+      "stories": {
+        "pages-destinationone-destination-one-poi--destination-one-poi": {
+          "id": "pages-destinationone-destination-one-poi--destination-one-poi",
+          "name": "Destination One Poi",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

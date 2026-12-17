@@ -1,0 +1,17 @@
+{
+  "components": {
+    "tests-smoothscroll": {
+      "id": "tests-smoothscroll",
+      "name": "SmoothScroll",
+      "path": "./src/stories/04-tests/smooth-scroll/scrooth-scroll.stories.ts",
+      "stories": {
+        "tests-smoothscroll--smooth-scroll": {
+          "id": "tests-smoothscroll--smooth-scroll",
+          "name": "Smooth Scroll",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

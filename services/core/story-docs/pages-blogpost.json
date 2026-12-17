@@ -1,0 +1,17 @@
+{
+  "components": {
+    "pages-blogpost": {
+      "id": "pages-blogpost",
+      "name": "BlogPost",
+      "path": "./src/stories/03-pages/blog/blog-post.stories.ts",
+      "stories": {
+        "pages-blogpost--blog-post": {
+          "id": "pages-blogpost--blog-post",
+          "name": "Blog Post",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

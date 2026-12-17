@@ -1,0 +1,3 @@
+import{u as r,j as o}from"./index-CRPybKER.js";import{M as s}from"./blocks-DcwY6Dte.js";import{T as m}from"./trip-accommodations.stories-CeOjMpCm.js";import"./iframe-B85Ak9Zo.js";import"./preload-helper-PPVm8Dsz.js";function e(n){const t={h1:"h1",p:"p",...r(),...n.components};return o.jsxs(o.Fragment,{children:[o.jsx(s,{of:m,name:"Docs"}),`
+`,o.jsx(t.h1,{id:"trip-accommodations",children:"Trip Accommodations"}),`
+`,o.jsx(t.p,{children:"Renders the Trip / Accommodations content element"})]})}function x(n={}){const{wrapper:t}={...r(),...n.components};return t?o.jsx(t,{...n,children:o.jsx(e,{...n})}):e(n)}export{x as default};

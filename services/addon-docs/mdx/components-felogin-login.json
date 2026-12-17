@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-felogin-login": {
+      "id": "components-felogin-login",
+      "name": "components-felogin-login",
+      "docs": {
+        "components-felogin-login--docs": {
+          "id": "components-felogin-login--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/felogin/felogin.docs.mdx",
+          "title": "COMPONENTS/felogin/Login",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as FeloginLoginStories from './felogin-login.stories';\n\n<Meta of={FeloginLoginStories} name=\"Docs\" />\n\n# Felogin\n\n",
+          "summary": "# Felogin"
+        }
+      }
+    }
+  }
+}

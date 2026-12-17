@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-grid": {
+      "id": "components-grid",
+      "name": "Grid",
+      "path": "./src/stories/02-elements/grid/grid.stories.ts",
+      "stories": {
+        "components-grid--grid": {
+          "id": "components-grid--grid",
+          "name": "Grid",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

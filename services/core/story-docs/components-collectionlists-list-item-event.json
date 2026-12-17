@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-collectionlists-list-item-event": {
+      "id": "components-collectionlists-list-item-event",
+      "name": "List Item Event",
+      "path": "./src/stories/02-elements/toujou-collection-item/40. item-collection/03.toujou-list-item--event.stories.ts",
+      "stories": {
+        "components-collectionlists-list-item-event--list-item-event": {
+          "id": "components-collectionlists-list-item-event--list-item-event",
+          "name": "List Item Event",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

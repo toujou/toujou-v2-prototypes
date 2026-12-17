@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-forms-form-navigation": {
+      "id": "components-forms-form-navigation",
+      "name": "Form Navigation",
+      "path": "./src/stories/02-elements/form/80.navigation.stories.ts",
+      "stories": {
+        "components-forms-form-navigation--form-navigation": {
+          "id": "components-forms-form-navigation--form-navigation",
+          "name": "Form Navigation",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

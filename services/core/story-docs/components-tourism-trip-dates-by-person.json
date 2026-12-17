@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-tourism-trip-dates-by-person": {
+      "id": "components-tourism-trip-dates-by-person",
+      "name": "Trip Dates By Person",
+      "path": "./src/stories/02-elements/trip-dates-by-person/trip-dates-by-person.stories.ts",
+      "stories": {
+        "components-tourism-trip-dates-by-person--tripdates-by-person": {
+          "id": "components-tourism-trip-dates-by-person--tripdates-by-person",
+          "name": "Tripdates By Person",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

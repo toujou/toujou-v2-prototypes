@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-collectionlists-list-item-job": {
+      "id": "components-collectionlists-list-item-job",
+      "name": "List Item Job",
+      "path": "./src/stories/02-elements/toujou-collection-item/40. item-collection/08.toujou-list-item--job.stories.ts",
+      "stories": {
+        "components-collectionlists-list-item-job--list-item-job": {
+          "id": "components-collectionlists-list-item-job--list-item-job",
+          "name": "List Item Job",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

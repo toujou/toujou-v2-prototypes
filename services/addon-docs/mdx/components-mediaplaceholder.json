@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-mediaplaceholder": {
+      "id": "components-mediaplaceholder",
+      "name": "components-mediaplaceholder",
+      "docs": {
+        "components-mediaplaceholder--docs": {
+          "id": "components-mediaplaceholder--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/media-placeholder/media-placeholder.docs.mdx",
+          "title": "COMPONENTS/MediaPlaceholder",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as MediaPlaceholderStories from './media-placeholder.stories';\n\n<Meta of={MediaPlaceholderStories} name=\"Docs\" />\n\n# Media placeholder\n\nThe `toujou-media-placeholder` is shown whenever we can't render some kind of media\n\n## Markup example\n```html\n    <toujou-media-placeholder class=\"media-placeholder\" media-type=\"image\"></toujou-media-placeholder>\n```\n\n## Attributes\n\n### media-type\nWith the `media-type` attribute we can set what type of media the element is replacing. It will show the corresponding icon\n\nAccepted values are:\n- `image`\n- `video`\n- `audio`\n",
+          "summary": "# Media placeholder The `toujou-media-placeholder` is shown whenever we can't render some ..."
+        }
+      }
+    }
+  }
+}

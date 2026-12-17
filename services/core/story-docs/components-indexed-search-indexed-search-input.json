@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-indexed-search-indexed-search-input": {
+      "id": "components-indexed-search-indexed-search-input",
+      "name": "Indexed Search Input",
+      "path": "./src/stories/02-elements/indexed-search/indexed-search-input.stories.ts",
+      "stories": {
+        "components-indexed-search-indexed-search-input--indexed-search-input": {
+          "id": "components-indexed-search-indexed-search-input--indexed-search-input",
+          "name": "Indexed Search Input",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-tourism-accommodations": {
+      "id": "components-tourism-accommodations",
+      "name": "Accommodations",
+      "path": "./src/stories/02-elements/trip-accommodations/trip-accommodations.stories.ts",
+      "stories": {
+        "components-tourism-accommodations--accommodations": {
+          "id": "components-tourism-accommodations--accommodations",
+          "name": "Accommodations",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

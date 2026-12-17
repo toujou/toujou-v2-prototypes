@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-favorites-list": {
+      "id": "components-favorites-list",
+      "name": "components-favorites-list",
+      "docs": {
+        "components-favorites-list--docs": {
+          "id": "components-favorites-list--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/favorites-list/favorites-list.docs.mdx",
+          "title": "COMPONENTS/Favorites List",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as FavoritesListStories from './favorites-list.stories';\n\n<Meta of={FavoritesListStories} name=\"Docs\" />\n\n# Favorites-list\n",
+          "summary": "# Favorites-list"
+        }
+      }
+    }
+  }
+}

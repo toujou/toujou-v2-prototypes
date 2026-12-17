@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-media-gallery": {
+      "id": "components-media-gallery",
+      "name": "Gallery",
+      "path": "./src/stories/02-elements/gallery/gallery.stories.ts",
+      "stories": {
+        "components-media-gallery--gallery": {
+          "id": "components-media-gallery--gallery",
+          "name": "Gallery",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

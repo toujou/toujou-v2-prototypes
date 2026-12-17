@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-collectioncards-collection-slider": {
+      "id": "components-collectioncards-collection-slider",
+      "name": "Collection Slider",
+      "path": "./src/stories/02-elements/toujou-collection-item/20. card-collection/25.toujou-card-slider.stories.ts",
+      "stories": {
+        "components-collectioncards-collection-slider--collection-slider": {
+          "id": "components-collectioncards-collection-slider--collection-slider",
+          "name": "Collection Slider",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

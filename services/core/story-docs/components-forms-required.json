@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-forms-required": {
+      "id": "components-forms-required",
+      "name": "Required",
+      "path": "./src/stories/02-elements/form/40.required.stories.ts",
+      "stories": {
+        "components-forms-required--required": {
+          "id": "components-forms-required--required",
+          "name": "Required",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

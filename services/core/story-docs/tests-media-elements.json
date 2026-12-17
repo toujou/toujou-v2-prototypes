@@ -1,0 +1,17 @@
+{
+  "components": {
+    "tests-media-elements": {
+      "id": "tests-media-elements",
+      "name": "Media Elements",
+      "path": "./src/stories/04-tests/media-elements/media-elements.stories.ts",
+      "stories": {
+        "tests-media-elements--media-elements": {
+          "id": "tests-media-elements--media-elements",
+          "name": "Media Elements",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

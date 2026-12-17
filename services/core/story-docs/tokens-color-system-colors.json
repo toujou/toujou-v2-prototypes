@@ -1,0 +1,17 @@
+{
+  "components": {
+    "tokens-color-system-colors": {
+      "id": "tokens-color-system-colors",
+      "name": "System Colors",
+      "path": "./src/stories/01-tokens/color-system.stories.ts",
+      "stories": {
+        "tokens-color-system-colors--system-colors": {
+          "id": "tokens-color-system-colors--system-colors",
+          "name": "System Colors",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-footer": {
+      "id": "components-footer",
+      "name": "components-footer",
+      "docs": {
+        "components-footer--docs": {
+          "id": "components-footer--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/footer/footer.docs.mdx",
+          "title": "COMPONENTS/Footer",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as FooterStories from './footer.stories';\n\n<Meta of={FooterStories} name=\"Docs\" />\n\n# footer\n\nThe default footer element render 4 columns:\n- logo\n- Service navigation\n- Footer navigation\n- Contact\n\n## Markup example\n```html\n<footer class=\"footer\">\n    <footer-content class=\"footer-content\">\n        <footer-column class=\"footer-column\" column-name=\"logo\">\n            <img class=\"footer__logo\" src=\"https://placehold.co/240x80/cccccc/969696?text=Logo\" alt=\"quote image\" />\n        </footer-column>\n        <footer-column class=\"footer-column\" column-name=\"service-nav\">\n            <ul class=\"footer__list\">\n                <li class=\"footer__list-item\">\n                    <a href=\"#\" class=\"footer__list-link\">Lösungen</a>\n                </li>\n                <li class=\"footer__list-item\">\n                    <a href=\"#\" class=\"footer__list-link\">Preise</a>\n                </li>\n                </li>\n            </ul>\n        </footer-column>\n        <footer-column class=\"footer-column\" column-name=\"footer-nav\">\n            <ul class=\"footer__list\">\n                <li class=\"footer__list-item\">\n                    <a href=\"#\" class=\"footer__list-link\">Blog | Jobs</a>\n                </li>\n                <li class=\"footer__list-item\">\n                    <a href=\"#\" class=\"footer__list-link\">Events</a>\n                </li>\n                </li>\n            </ul>\n        </footer-column>\n        <footer-column class=\"footer-column\" column-name=\"address\">\n            <address class=\"footer__address\">\n                <p class=\"footer__address-title\">Ein Service der:</p>\n                <p class=\"footer__address-text footer__address-text--name\">DFAU GmbH</p>\n                <p class=\"footer__address-text footer__address-text--street\">Gustav-Weißkopf-Straße 5</p>\n            </address>\n            <div class=\"footer__socials\">\n                <a href=\"#\" class=\"footer__socials-link\" aria-label=\"Our Facebook account\">\n                    <toujou-icon class=\"icon\" icon-name=\"sm-facebook\" icon-size=\"l\"></toujou-icon>\n                </a>\n                <a href=\"#\" class=\"footer__socials-link\" aria-label=\"Our Twitter account\">\n                    <toujou-icon class=\"icon\" icon-name=\"sm-twitter\" icon-size=\"l\"></toujou-icon>\n                </a>\n            </div>\n        </footer-column>\n    </footer-content>\n</footer>\n```\n\nIt is possible to create a custom footer by adding a \"Footer\" Page to the \"Storage Folder\" Folder in the BE\n",
+          "summary": "# footer The default footer element render 4 columns: - logo - Service navigation - Footer..."
+        }
+      }
+    }
+  }
+}

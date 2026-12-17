@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-social-media-bar": {
+      "id": "components-social-media-bar",
+      "name": "Social Media Bar",
+      "path": "./src/stories/02-elements/social-media-bar/social-media-bar.stories.ts",
+      "stories": {
+        "components-social-media-bar--social-media-bar": {
+          "id": "components-social-media-bar--social-media-bar",
+          "name": "Social Media Bar",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

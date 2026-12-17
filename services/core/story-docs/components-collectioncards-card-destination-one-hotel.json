@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-collectioncards-card-destination-one-hotel": {
+      "id": "components-collectioncards-card-destination-one-hotel",
+      "name": "Card Destination One Hotel",
+      "path": "./src/stories/02-elements/toujou-collection-item/20. card-collection/14.toujou-card--d1i-hotel.stories.ts",
+      "stories": {
+        "components-collectioncards-card-destination-one-hotel--card-destination-one-hotel": {
+          "id": "components-collectioncards-card-destination-one-hotel--card-destination-one-hotel",
+          "name": "Card Destination One Hotel",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

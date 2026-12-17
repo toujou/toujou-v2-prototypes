@@ -1,0 +1,17 @@
+{
+  "components": {
+    "pages-trip-group-trip": {
+      "id": "pages-trip-group-trip",
+      "name": "Group Trip",
+      "path": "./src/stories/03-pages/trip/group-trip.stories.ts",
+      "stories": {
+        "pages-trip-group-trip--group-trip": {
+          "id": "pages-trip-group-trip--group-trip",
+          "name": "Group Trip",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

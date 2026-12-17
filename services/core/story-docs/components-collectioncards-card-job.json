@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-collectioncards-card-job": {
+      "id": "components-collectioncards-card-job",
+      "name": "Card Job",
+      "path": "./src/stories/02-elements/toujou-collection-item/20. card-collection/08.toujou-card--job.stories.ts",
+      "stories": {
+        "components-collectioncards-card-job--card-job": {
+          "id": "components-collectioncards-card-job--card-job",
+          "name": "Card Job",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

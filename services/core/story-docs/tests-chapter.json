@@ -1,0 +1,17 @@
+{
+  "components": {
+    "tests-chapter": {
+      "id": "tests-chapter",
+      "name": "Chapter",
+      "path": "./src/stories/04-tests/chapter/chapter.stories.ts",
+      "stories": {
+        "tests-chapter--chapter": {
+          "id": "tests-chapter--chapter",
+          "name": "Chapter",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

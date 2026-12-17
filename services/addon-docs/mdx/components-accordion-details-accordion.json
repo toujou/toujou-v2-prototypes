@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-accordion-details-accordion": {
+      "id": "components-accordion-details-accordion",
+      "name": "components-accordion-details-accordion",
+      "docs": {
+        "components-accordion-details-accordion--docs": {
+          "id": "components-accordion-details-accordion--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/details-accordion/details-accordion.docs.mdx",
+          "title": "COMPONENTS/Accordion/Details Accordion",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as DetailsAccordionStories from './details-accordion.stories';\n\n<Meta of={DetailsAccordionStories} name=\"Docs\" />\n\n# &lt;toujou-details&gt;\nThe `<toujou-details-accordion>` renders an accordion element consisting of multiple `<toujou-details>` elements\n\n## Markup example\n```html\n<toujou-details-accordion class=\"details-accordion\" single-expand-mode>\n    <toujou-details id=\"details-1\" class=\"details\" is-open element-design=\"default\">\n        <h3 slot=\"summary\" class=\"details__title\">This is the first summary</h3>\n        <toujou-icon class=\"icon details__chevron\" icon-name=\"chevron-down\" slot=\"chevron\"></toujou-icon>\n        <p slot=\"content\">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>\n    </toujou-details>\n    <toujou-details id=\"details-1\" class=\"details\" element-design=\"default\">\n        <h3 slot=\"summary\" class=\"details__title\">Just another summary</h3>\n        <toujou-icon class=\"icon details__chevron\" icon-name=\"chevron-down\" slot=\"chevron\"></toujou-icon>\n        <p slot=\"content\">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>\n    </toujou-details>\n</toujou-details-accordion>\n```\n\n## Attributes\nThere are some attributes that allow us to customize the button\n\n\n### single-expand-mode\nWhen the `single-expand-mode` attribute is set, only one `<toujou-details>` element can be open at a time. When we open one accordion item, all others close.\n\nThis attribute is set when the corresponding option on the BE is selected.\n\nExample:\n```html\n<toujou-details-accordion class=\"details-accordion\" single-expand-mode>\n    ...\n</toujou-details-accordion>\n```\n",
+          "summary": "# &lt;toujou-details&gt; The `` renders an accordion element consisting of multiple `` ele..."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-forms-file-inputs": {
+      "id": "components-forms-file-inputs",
+      "name": "File Inputs",
+      "path": "./src/stories/02-elements/form/13.file-input.stories.ts",
+      "stories": {
+        "components-forms-file-inputs--file-inputs": {
+          "id": "components-forms-file-inputs--file-inputs",
+          "name": "File Inputs",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

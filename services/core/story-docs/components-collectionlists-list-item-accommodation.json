@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-collectionlists-list-item-accommodation": {
+      "id": "components-collectionlists-list-item-accommodation",
+      "name": "List Item Accommodation",
+      "path": "./src/stories/02-elements/toujou-collection-item/40. item-collection/09.toujou-list-item--accommodation.stories.ts",
+      "stories": {
+        "components-collectionlists-list-item-accommodation--list-item-accommodation": {
+          "id": "components-collectionlists-list-item-accommodation--list-item-accommodation",
+          "name": "List Item Accommodation",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

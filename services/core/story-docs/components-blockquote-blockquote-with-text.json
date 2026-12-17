@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-blockquote-blockquote-with-text": {
+      "id": "components-blockquote-blockquote-with-text",
+      "name": "Blockquote With Text",
+      "path": "./src/stories/02-elements/blockquote/blockquote-with-text.stories.ts",
+      "stories": {
+        "components-blockquote-blockquote-with-text--blockquote-with-text": {
+          "id": "components-blockquote-blockquote-with-text--blockquote-with-text",
+          "name": "Blockquote With Text",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

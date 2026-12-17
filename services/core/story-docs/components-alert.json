@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-alert": {
+      "id": "components-alert",
+      "name": "Alert",
+      "path": "./src/stories/02-elements/alert/alert.stories.ts",
+      "stories": {
+        "components-alert--alert": {
+          "id": "components-alert--alert",
+          "name": "Alert",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

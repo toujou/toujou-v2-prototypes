@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-calendar-pages": {
+      "id": "components-calendar-pages",
+      "name": "Calendar Pages",
+      "path": "./src/stories/02-elements/calendar-pages/calendar-pages.stories.ts",
+      "stories": {
+        "components-calendar-pages--calendar-pages": {
+          "id": "components-calendar-pages--calendar-pages",
+          "name": "Calendar Pages",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

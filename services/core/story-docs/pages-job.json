@@ -1,0 +1,17 @@
+{
+  "components": {
+    "pages-job": {
+      "id": "pages-job",
+      "name": "Job",
+      "path": "./src/stories/03-pages/job/job-no-content.stories.ts",
+      "stories": {
+        "pages-job--job-no-content": {
+          "id": "pages-job--job-no-content",
+          "name": "Job No Content",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

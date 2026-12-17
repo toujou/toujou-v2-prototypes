@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-media-slider": {
+      "id": "components-media-slider",
+      "name": "Slider",
+      "path": "./src/stories/02-elements/slider/slider.stories.ts",
+      "stories": {
+        "components-media-slider--slider": {
+          "id": "components-media-slider--slider",
+          "name": "Slider",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

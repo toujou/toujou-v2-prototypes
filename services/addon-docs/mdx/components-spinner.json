@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-spinner": {
+      "id": "components-spinner",
+      "name": "components-spinner",
+      "docs": {
+        "components-spinner--docs": {
+          "id": "components-spinner--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/spinner/spinner.docs.mdx",
+          "title": "COMPONENTS/Spinner",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as SpinnerStories from './spinner.stories';\n\n<Meta of={SpinnerStories} name=\"Docs\" />\n\n# spinner\n\nThe `<toujou-spinner>` element renders a spinner on the page so show that something is loading.\n\n<toujou-spinner class=\"spinner\"></toujou-spinner>\n\n## Markup example\n```html\n    <toujou-spinner class=\"spinner\"></toujou-spinner>\n```\n\n## Attributes\nThere are some attributes that allow us to customize the spinner element.\n\n\n### centered-on-page\nBy default the `<toujou-spinner>` element is rendered inline. If we need to show it centered on the page and on top of all the content we can give it the `centered-on-page` attribute.\n\nExample:\n```html\n    <toujou-spinner class=\"spinner\" centered-on-page></toujou-spinner>\n```",
+          "summary": "# spinner The `` element renders a spinner on the page so show that something is loading. ..."
+        }
+      }
+    }
+  }
+}

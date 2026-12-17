@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-html": {
+      "id": "components-html",
+      "name": "components-html",
+      "docs": {
+        "components-html--docs": {
+          "id": "components-html--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/html/html.docs.mdx",
+          "title": "COMPONENTS/HTML",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as S01HtmlStories from './01. html.stories';\n\n<Meta of={S01HtmlStories} name=\"Docs\" />\n\n# HTML\n\nThe HTML element allows users to add their own custom html to the page. You can add it to the page in the BE.\n\n## Markup example\n```html\n<toujou-html-container class=\"html-container\" fullwidth>\n    <!-- Here goes the custom html -->\n</toujou-html-container>\n```\n\n## Attributes\n\n### fullwidth\nThere are two different HTML content elements widths that we can use:\n    - content width\n    - fullwidth\n\nIf the users select the fullwidth HTML content element, then it must have the `fullwidth` attribute",
+          "summary": "# HTML The HTML element allows users to add their own custom html to the page. You can add..."
+        }
+      }
+    }
+  }
+}

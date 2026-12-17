@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-timeline": {
+      "id": "components-timeline",
+      "name": "Timeline",
+      "path": "./src/stories/02-elements/timeline/timeline.stories.ts",
+      "stories": {
+        "components-timeline--timeline": {
+          "id": "components-timeline--timeline",
+          "name": "Timeline",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

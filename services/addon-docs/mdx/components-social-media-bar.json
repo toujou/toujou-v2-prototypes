@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-social-media-bar": {
+      "id": "components-social-media-bar",
+      "name": "components-social-media-bar",
+      "docs": {
+        "components-social-media-bar--docs": {
+          "id": "components-social-media-bar--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/social-media-bar/social-media-bar.docs.mdx",
+          "title": "COMPONENTS/Social Media Bar",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as SocialMediaBarStories from './social-media-bar.stories';\n\n<Meta of={SocialMediaBarStories} name=\"Docs\" />\n\n# Social media bar\n\nThe social media bar element is rendered when the \"Social Media Bar\" content element is used.\n\nIt renders a section on the page containing a headline (optional) and links for social media accounts.\n\nIt can be displayed in the default, 'primary', 'secondary' or 'inverted' designs, which are selected on the BE.\n\n## Markup example:\n```html\n<toujou-social-media-bar class=\"social-media-bar\" element-design=\"default\">\n    <h3 class=\"social-media-bar__headline\">Get in touch</h3>\n    <div class=\"social-media-bar__links\">\n        <a href=\"#\" class=\"social-media-bar__link\" aria-label=\"Our facebook account\">\n            <toujou-icon class=\"icon\" icon-name=\"sm-facebook\" icon-size=\"xxl\" icon-color=\"primary\" aria-hidden></toujou-icon>\n        </a>\n        <a href=\"#\" class=\"social-media-bar__link\" aria-label=\"Our twitter account\">\n            <toujou-icon class=\"icon\" icon-name=\"sm-twitter\" icon-size=\"xxl\" icon-color=\"primary\" aria-hidden></toujou-icon>\n        </a>\n    </div>\n</toujou-social-media-bar>\n```\n\n## Attributes\n\n### No headline\nThe `no-headline` attribute should be added to the element if relevant.\n```html\n<toujou-social-media-bar class=\"social-media-bar\" element-design=\"default\" no-headline>\n    <div class=\"social-media-bar__links\">\n        <a href=\"#\" class=\"social-media-bar__link\" aria-label=\"Our facebook account\">\n            <toujou-icon class=\"icon\" icon-name=\"sm-facebook\" icon-size=\"xxl\" icon-color=\"primary\" aria-hidden></toujou-icon>\n        </a>\n    </div>\n</toujou-social-media-bar>\n```\n\n### Element design\nWith the `element-design` element we can set element's colors. Accepted values are:\n- `default`\n- `primary`\n- `secondary`\n- `inverted`\n\n### inline\nWith the `inline` attribute we can place the social-media-bar inline with other elements, like for instance inside the address element.\n\nThis attribute adds styles to remove padding, margins, and alignment.\n\nWorks well combined with the `no-headline` attribute.\n\n> Icon inside the `inline` social-media-bar are only `l` in size, instead of `xxl` in the normal social-media-bar\n\n```html\n<toujou-social-media-bar class=\"social-media-bar\" element-design=\"default\" no-headline inline>\n    <div class=\"social-media-bar__links\">\n        <a href=\"#\" class=\"social-media-bar__link\" aria-label=\"Our facebook account\">\n            <toujou-icon class=\"icon\" icon-name=\"sm-facebook\" icon-size=\"l\" icon-color=\"primary\" aria-hidden></toujou-icon>\n        </a>\n    </div>\n</toujou-social-media-bar>\n```\n",
+          "summary": "# Social media bar The social media bar element is rendered when the \"Social Media Bar\" co..."
+        }
+      }
+    }
+  }
+}

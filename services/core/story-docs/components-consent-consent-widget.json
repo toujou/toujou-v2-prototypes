@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-consent-consent-widget": {
+      "id": "components-consent-consent-widget",
+      "name": "Consent Widget",
+      "path": "./src/stories/02-elements/consent/consent-widget.stories.ts",
+      "stories": {
+        "components-consent-consent-widget--consent-widget": {
+          "id": "components-consent-consent-widget--consent-widget",
+          "name": "Consent Widget",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

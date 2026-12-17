@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-blog-plugin-authors": {
+      "id": "components-blog-plugin-authors",
+      "name": "Authors",
+      "path": "./src/stories/02-elements/blog-plugins/blog-plugin-authors.stories.ts",
+      "stories": {
+        "components-blog-plugin-authors--authors": {
+          "id": "components-blog-plugin-authors--authors",
+          "name": "Authors",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

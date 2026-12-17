@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-counter": {
+      "id": "components-counter",
+      "name": "components-counter",
+      "docs": {
+        "components-counter--docs": {
+          "id": "components-counter--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/counter/counter.docs.mdx",
+          "title": "COMPONENTS/Counter",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as CounterStories from './counter.stories';\n\n<Meta of={CounterStories} name=\"Docs\" />\n\n# &lt;toujou-counter&gt;\nThe `<toujou-acounter>` is a custom element animates a number counting up / down.\n\n\n## Markup example\n```html\n<toujou-alert class=\"alert\" role=\"alert\" alert-variant=\"primary\">\n    <typo3-icon></typo3-icon>\n    This is an alert\n</toujou-alert>\n```\n",
+          "summary": "# &lt;toujou-counter&gt; The `` is a custom element animates a number counting up / down. ..."
+        }
+      }
+    }
+  }
+}

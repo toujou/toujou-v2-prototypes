@@ -1,0 +1,3 @@
+import{u as o,j as t}from"./index-CRPybKER.js";import{M as i}from"./blocks-DcwY6Dte.js";import{T as r}from"./times-list.stories-D9lsnr2S.js";import"./iframe-B85Ak9Zo.js";import"./preload-helper-PPVm8Dsz.js";function s(n){const e={h1:"h1",p:"p",...o(),...n.components};return t.jsxs(t.Fragment,{children:[t.jsx(i,{of:r,name:"Docs"}),`
+`,t.jsx(e.h1,{id:"times-list",children:"Times list"}),`
+`,t.jsx(e.p,{children:"Render a list of times, for instance repeating opening hours"})]})}function x(n={}){const{wrapper:e}={...o(),...n.components};return e?t.jsx(e,{...n,children:t.jsx(s,{...n})}):s(n)}export{x as default};

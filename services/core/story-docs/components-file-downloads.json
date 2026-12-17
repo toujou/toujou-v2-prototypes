@@ -1,0 +1,22 @@
+{
+  "components": {
+    "components-file-downloads": {
+      "id": "components-file-downloads",
+      "name": "File Downloads",
+      "path": "./src/stories/02-elements/file-download/file-downloads-as-list.stories.ts",
+      "stories": {
+        "components-file-downloads--file-downloads-as-grid": {
+          "id": "components-file-downloads--file-downloads-as-grid",
+          "name": "File Downloads As Grid",
+          "warning": "No static snippet: `meta.component` is not set."
+        },
+        "components-file-downloads--file-downloads-as-list": {
+          "id": "components-file-downloads--file-downloads-as-list",
+          "name": "File Downloads As List",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

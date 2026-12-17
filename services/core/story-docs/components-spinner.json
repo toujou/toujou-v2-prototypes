@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-spinner": {
+      "id": "components-spinner",
+      "name": "Spinner",
+      "path": "./src/stories/02-elements/spinner/spinner.stories.ts",
+      "stories": {
+        "components-spinner--spinner": {
+          "id": "components-spinner--spinner",
+          "name": "Spinner",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

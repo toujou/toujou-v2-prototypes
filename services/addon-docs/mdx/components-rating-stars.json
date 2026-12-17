@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-rating-stars": {
+      "id": "components-rating-stars",
+      "name": "components-rating-stars",
+      "docs": {
+        "components-rating-stars--docs": {
+          "id": "components-rating-stars--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/rating-stars/rating-stars.docs.mdx",
+          "title": "COMPONENTS/Rating Stars",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as RatingStarsStories from './rating-stars.stories';\n\n<Meta of={RatingStarsStories} name=\"Docs\" />\n\n# Rating-stars\n\nThe rating stars element allows us to quickly add a \"rating\" element without having to deal with images for the different values.\n\nThe rating element is configurable: we can change the color, the \"rating entity\", size, number of elements, ...\n\n## Markup Example\n```html\n <toujou-rating-stars\n    class=\"rating-stars\"\n    rating-value=\"3.5\"\n    rating-total=\"5\"\n    rating-suffix=\"D\"\n    aria-label=\"3.5 out of 5 stars\"\n></toujou-rating-stars>\n```\n\n## Attributes\n\n### class <toujou-chip class=\"chip\" chip-bg-color=\"warning\">required</toujou-chip>\nThe rating stars element must have the `rating-stars`\n\n### rating-value <toujou-chip class=\"chip\" chip-bg-color=\"warning\">required</toujou-chip>\nThe `rating-value` defines the value that should be shown on the element.\n\nThis value is used together with the `rating-total` to calculate the rate percentage\n\n### rating-total\nThe `rating-total` allows us to show a ratings element with a different number of items, for instance for a 0 - 10 rating.\n\nIf not available, the default value if 5\n\n```html\n<toujou-rating-stars class=\"rating-stars\" rating-total=\"10\" rating-value=\"7\">\n```\n",
+          "summary": "# Rating-stars The rating stars element allows us to quickly add a \"rating\" element withou..."
+        }
+      }
+    }
+  }
+}

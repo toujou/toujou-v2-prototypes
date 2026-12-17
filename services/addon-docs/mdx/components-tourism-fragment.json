@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-tourism-fragment": {
+      "id": "components-tourism-fragment",
+      "name": "components-tourism-fragment",
+      "docs": {
+        "components-tourism-fragment--docs": {
+          "id": "components-tourism-fragment--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/trip-fragment/trip-fragment.docs.mdx",
+          "title": "COMPONENTS/Tourism/Fragment",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as TripFragmentStories from './trip-fragment.stories';\n\n<Meta of={TripFragmentStories} name=\"Docs\" />\n\n# Trip Fragment\n\nIntroduction section that is shown on all trip pages, with some information about the trip\n",
+          "summary": "# Trip Fragment Introduction section that is shown on all trip pages, with some informatio..."
+        }
+      }
+    }
+  }
+}

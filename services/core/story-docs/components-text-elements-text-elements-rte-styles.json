@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-text-elements-text-elements-rte-styles": {
+      "id": "components-text-elements-text-elements-rte-styles",
+      "name": "Text Elements RTE Styles",
+      "path": "./src/stories/02-elements/text-elements/rte-text-elements.stories.ts",
+      "stories": {
+        "components-text-elements-text-elements-rte-styles--text-elements-rte-styles": {
+          "id": "components-text-elements-text-elements-rte-styles--text-elements-rte-styles",
+          "name": "Text Elements - RTE Styles",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

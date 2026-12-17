@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-forms-text-inputs": {
+      "id": "components-forms-text-inputs",
+      "name": "components-forms-text-inputs",
+      "docs": {
+        "components-forms-text-inputs--docs": {
+          "id": "components-forms-text-inputs--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/form/form.docs.mdx",
+          "title": "COMPONENTS/Forms/Text Inputs",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as S01TextInputsStories from './01.text-inputs.stories';\n\n<Meta of={S01TextInputsStories} name=\"Docs\" />\n\n# &lt;toujou-form&gt;\nThe toujou form element (with the class `toujou-form`) render form and form elements on the page. It can be created in a couple different ways, but most probably it will be created using the \"Forms\" module on the BE and then placed on a page using the \"Mail Form\" plugin.\n\n## Markup example\n```html\n<toujou-input-group class=\"input-group input-group--text input-group--required\">\n    <label for=\"text-1\" class=\"input-label\">Nice label</label>\n    <span class=\"input-description\">This is a description</span>\n    <input placeholder=\"This is a placeholder\"\n           required=\"required\"\n           data-pristine-required-message-de=\"The given subject was empty.\"\n           class=\"input input--text\"\n           id=\"text-1\"\n           type=\"text\" name=\"text-1\"\n           value=\"\">\n    <span class=\"pristine-error form__error\">This is an error message!</span>\n</toujou-input-group>\n```\n\n| ⚠️ This is an example of a simple text input markup. Please refer to the stories / code to see the markup for the other input types |\n|-------------------------------------------------------|\n\n## Structure\n\nEven though the input types differ slightly on their markup, the basics are:\n- toujou-input-group\n    - label\n    - description\n    - input\n    - error message\n",
+          "summary": "# &lt;toujou-form&gt; The toujou form element (with the class `toujou-form`) render form a..."
+        }
+      }
+    }
+  }
+}

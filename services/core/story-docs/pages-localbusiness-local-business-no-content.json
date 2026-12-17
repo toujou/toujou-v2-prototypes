@@ -1,0 +1,17 @@
+{
+  "components": {
+    "pages-localbusiness-local-business-no-content": {
+      "id": "pages-localbusiness-local-business-no-content",
+      "name": "Local Business No Content",
+      "path": "./src/stories/03-pages/local-business/local-business-no-content.stories.ts",
+      "stories": {
+        "pages-localbusiness-local-business-no-content--local-business-no-content": {
+          "id": "pages-localbusiness-local-business-no-content--local-business-no-content",
+          "name": "Local Business No Content",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,17 @@
+{
+  "components": {
+    "tokens-animation": {
+      "id": "tokens-animation",
+      "name": "Animation",
+      "path": "./src/stories/01-tokens/animation.stories.ts",
+      "stories": {
+        "tokens-animation--animation": {
+          "id": "tokens-animation--animation",
+          "name": "Animation",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

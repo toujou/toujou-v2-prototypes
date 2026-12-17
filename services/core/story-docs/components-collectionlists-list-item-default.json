@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-collectionlists-list-item-default": {
+      "id": "components-collectionlists-list-item-default",
+      "name": "List Item Default",
+      "path": "./src/stories/02-elements/toujou-collection-item/40. item-collection/01.toujou-list-item.stories.ts",
+      "stories": {
+        "components-collectionlists-list-item-default--list-item-default": {
+          "id": "components-collectionlists-list-item-default--list-item-default",
+          "name": "List Item Default",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

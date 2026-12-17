@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-media-video-autoplay": {
+      "id": "components-media-video-autoplay",
+      "name": "Video Autoplay",
+      "path": "./src/stories/02-elements/video-autoplay/video-autoplay.stories.ts",
+      "stories": {
+        "components-media-video-autoplay--video-autoplay": {
+          "id": "components-media-video-autoplay--video-autoplay",
+          "name": "Video Autoplay",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

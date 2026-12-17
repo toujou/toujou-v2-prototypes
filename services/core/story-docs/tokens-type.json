@@ -1,0 +1,52 @@
+{
+  "components": {
+    "tokens-type": {
+      "id": "tokens-type",
+      "name": "Type",
+      "path": "./src/stories/01-tokens/type.stories.ts",
+      "stories": {
+        "tokens-type--font-families": {
+          "id": "tokens-type--font-families",
+          "name": "Font Families",
+          "warning": "No static snippet: `meta.component` is not set."
+        },
+        "tokens-type--font-sizes": {
+          "id": "tokens-type--font-sizes",
+          "name": "Font Sizes",
+          "warning": "No static snippet: `meta.component` is not set."
+        },
+        "tokens-type--line-heights": {
+          "id": "tokens-type--line-heights",
+          "name": "Line Heights",
+          "warning": "No static snippet: `meta.component` is not set."
+        },
+        "tokens-type--letter-spacing": {
+          "id": "tokens-type--letter-spacing",
+          "name": "Letter Spacing",
+          "warning": "No static snippet: `meta.component` is not set."
+        },
+        "tokens-type--font-styles": {
+          "id": "tokens-type--font-styles",
+          "name": "Font Styles",
+          "warning": "No static snippet: `meta.component` is not set."
+        },
+        "tokens-type--tags": {
+          "id": "tokens-type--tags",
+          "name": "Tags",
+          "warning": "No static snippet: `meta.component` is not set."
+        },
+        "tokens-type--text-styles": {
+          "id": "tokens-type--text-styles",
+          "name": "Text Styles",
+          "warning": "No static snippet: `meta.component` is not set."
+        },
+        "tokens-type--old-font-variables": {
+          "id": "tokens-type--old-font-variables",
+          "name": "Old Font Variables",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

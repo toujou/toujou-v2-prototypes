@@ -1,0 +1,17 @@
+{
+  "components": {
+    "pages-product": {
+      "id": "pages-product",
+      "name": "Product",
+      "path": "./src/stories/03-pages/product/product.stories.ts",
+      "stories": {
+        "pages-product--product": {
+          "id": "pages-product--product",
+          "name": "Product",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

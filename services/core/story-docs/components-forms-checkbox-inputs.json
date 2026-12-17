@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-forms-checkbox-inputs": {
+      "id": "components-forms-checkbox-inputs",
+      "name": "Checkbox Inputs",
+      "path": "./src/stories/02-elements/form/04.checkbox.stories.ts",
+      "stories": {
+        "components-forms-checkbox-inputs--checkbox-inputs": {
+          "id": "components-forms-checkbox-inputs--checkbox-inputs",
+          "name": "Checkbox Inputs",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

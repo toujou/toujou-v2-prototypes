@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-map": {
+      "id": "components-map",
+      "name": "Map",
+      "path": "./src/stories/02-elements/map/map.stories.ts",
+      "stories": {
+        "components-map--map": {
+          "id": "components-map--map",
+          "name": "Map",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

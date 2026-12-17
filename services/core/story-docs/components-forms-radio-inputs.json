@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-forms-radio-inputs": {
+      "id": "components-forms-radio-inputs",
+      "name": "Radio Inputs",
+      "path": "./src/stories/02-elements/form/03.radio.stories.ts",
+      "stories": {
+        "components-forms-radio-inputs--radio-inputs": {
+          "id": "components-forms-radio-inputs--radio-inputs",
+          "name": "Radio Inputs",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-header-with-searchbar": {
+      "id": "components-header-with-searchbar",
+      "name": "Header With Searchbar",
+      "path": "./src/stories/02-elements/header/header-with-searchbar.stories.ts",
+      "stories": {
+        "components-header-with-searchbar--header-with-searchbar": {
+          "id": "components-header-with-searchbar--header-with-searchbar",
+          "name": "Header With Searchbar",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

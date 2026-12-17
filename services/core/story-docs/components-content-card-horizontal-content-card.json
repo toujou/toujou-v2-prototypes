@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-content-card-horizontal-content-card": {
+      "id": "components-content-card-horizontal-content-card",
+      "name": "Horizontal Content Card",
+      "path": "./src/stories/02-elements/content-card/content-card-horizontal.stories.ts",
+      "stories": {
+        "components-content-card-horizontal-content-card--horizontal-content-card": {
+          "id": "components-content-card-horizontal-content-card--horizontal-content-card",
+          "name": "Horizontal Content Card",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

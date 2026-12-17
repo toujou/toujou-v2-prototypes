@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-eventtable": {
+      "id": "components-eventtable",
+      "name": "components-eventtable",
+      "docs": {
+        "components-eventtable--docs": {
+          "id": "components-eventtable--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/event-table/event-table.docs.mdx",
+          "title": "COMPONENTS/EventTable",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as EventTableStories from './event-table.stories';\n\n<Meta of={EventTableStories} name=\"Docs\" />\n\n# Event table\n\nThe event table element renders a simple list of events showing a list item with just the most relevant information for each event.\n\nEvent are shown just once and are not grouped in any way.\n\n## Markup example\n```html\n<ol class=\"item-collection\">\n    <li class=\"item-collection__item\">\n        <a href=\"#\" class=\"event-table-card\">\n            <div class=\"calendar-pages event-table-card__calendar-pages\" aria-label=\"calendar page with date / time information\">\n                <time class=\"calendar-page\" datetime=\"2025-11-14\">\n                    <div class=\"calendar-page__date\">\n                        <p class=\"calendar-page__month\">Nov</p>\n                        <p class=\"calendar-page__day\">14</p>\n                    </div>\n                </time>\n            </div>\n            <div class=\"event-table-card__content\">\n                <h3 class=\"event-table-card__title\">The artist formerly known as Prince</h3>\n            </div>\n\n            <toujou-chip class=\"chip event-table-card__chip\" chip-size=\"extra-small\" chip-bg-color=\"error\">Abgesagt</toujou-chip>\n        </a>\n    </li>\n</ol>\n```\n",
+          "summary": "# Event table The event table element renders a simple list of events showing a list item ..."
+        }
+      }
+    }
+  }
+}

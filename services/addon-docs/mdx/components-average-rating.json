@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-average-rating": {
+      "id": "components-average-rating",
+      "name": "components-average-rating",
+      "docs": {
+        "components-average-rating--docs": {
+          "id": "components-average-rating--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/average-rating/average-rating.docs.mdx",
+          "title": "COMPONENTS/Average Rating",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as AverageRatingStories from './average-rating.stories';\n\n<Meta of={AverageRatingStories} name=\"Docs\" />\n\n# Rating-stars\n\nThe average-rating element shows the average value of the selected reviews\n\n| ⚠️ Note: the templates and partials are mostly inherited from the Reviews Extension\n\n## Markup Example\n```html\n<div class=\"average-rating\">\n    <h3 class=\"average-rating__title\">This is the average rating header</h3>\n    <p class=\"average-rating__text\">This is the average rating content element custom text</p>\n    <div class=\"average-rating__rating\">\n        <p class=\"average-rating__rating-text\">3.7</p>\n\n        <toujou-rating-stars\n            class=\"rating-stars average-rating__rating-stars\"\n            rating-total=\"5\"\n            rating-value=\"3.7\">\n        </toujou-rating-stars>\n\n        <p class=\"average-rating__count\">\n            <a href=\"#\" title=\"Nice rating link\" target=\"_blank\" class=\"average-rating__link\">\n                3 Bewertungen\n            </a>\n        </p>\n    </div>\n</div>\n```\n\n",
+          "summary": "# Rating-stars The average-rating element shows the average value of the selected reviews ..."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-forms-all-inputs": {
+      "id": "components-forms-all-inputs",
+      "name": "All Inputs",
+      "path": "./src/stories/02-elements/form/60.all.stories.ts",
+      "stories": {
+        "components-forms-all-inputs--all-inputs": {
+          "id": "components-forms-all-inputs--all-inputs",
+          "name": "All Inputs",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

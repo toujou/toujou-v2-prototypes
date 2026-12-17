@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-collectionlists-list-item-blog": {
+      "id": "components-collectionlists-list-item-blog",
+      "name": "List Item Blog",
+      "path": "./src/stories/02-elements/toujou-collection-item/40. item-collection/02.toujou-list-item--blog.stories.ts",
+      "stories": {
+        "components-collectionlists-list-item-blog--list-item-blog": {
+          "id": "components-collectionlists-list-item-blog--list-item-blog",
+          "name": "List Item Blog",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

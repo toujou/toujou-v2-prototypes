@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-tourism-fragment": {
+      "id": "components-tourism-fragment",
+      "name": "Fragment",
+      "path": "./src/stories/02-elements/trip-fragment/trip-fragment.stories.ts",
+      "stories": {
+        "components-tourism-fragment--fragment": {
+          "id": "components-tourism-fragment--fragment",
+          "name": "Fragment",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

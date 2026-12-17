@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-forms-select-input": {
+      "id": "components-forms-select-input",
+      "name": "Select Input",
+      "path": "./src/stories/02-elements/form/02.select.stories.ts",
+      "stories": {
+        "components-forms-select-input--select-input": {
+          "id": "components-forms-select-input--select-input",
+          "name": "Select Input",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-teaser-teaser": {
+      "id": "components-teaser-teaser",
+      "name": "components-teaser-teaser",
+      "docs": {
+        "components-teaser-teaser--docs": {
+          "id": "components-teaser-teaser--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/teaser/teaser.docs.mdx",
+          "title": "COMPONENTS/Teaser/Teaser",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as TeaserStories from './teaser.stories';\n\n<Meta of={TeaserStories} name=\"Docs\" />\n\n# teaser\n\nThe teaser element render an image and a text side by side (in a column on mobile).\n\n## Markup Example\n```html\n<toujou-teaser class=\"teaser\" teaser-type=\"cinema\" image-width=\"50\" image-side=\"left\" element-design=\"primary\">\n    <div class=\"teaser__figure\">\n        <img class=\"teaser__image\" src=\"https://picsum.photos/1024\" alt=\"nice image\" />\n        <toujou-media-info class=\"media-info\">\n            <button slot=\"open-button\" class=\"media-info__toggle\" aria-label=\"Toggle the image caption and / or copyright\">\n                <toujou-icon class=\"icon\" icon-color=\"background\" icon-name=\"info\" icon-size=\"ms\"></toujou-icon>\n            </button>\n            <button slot=\"close-button\" class=\"media-info__toggle\" aria-label=\"Toggle the image caption and / or copyright\">\n                <toujou-icon class=\"icon\" icon-color=\"background\" icon-name=\"close\" icon-size=\"ms\"></toujou-icon>\n            </button>\n            <figcaption slot=\"figcaption\" class=\"media-info__figcaption\">This is a beautiful description</figcaption>\n            <small slot=\"copyright\" class=\"media-info__copyright\">@Nice photographer</small>\n        </toujou-media-info>\n    </div>\n    <div class=\"teaser__content\">\n        <h3>Nice headline</h3>\n        <p>This is a simple element containing a headline and this text. There are no restrictions for the amount of content. So feel free to add as much information as long as it helps your story or your customer.</p>\n    </div>\n</toujou-teaser>\n```\n\n## Attribute\nThere are a couple of attributes that allow us to customize the teasers\n\n### teaser-type\nWhen the `teaser-type` is set to `cinema` the teaser image will have a 16:9 format. If it is set to `media` the teaser image will have its natural format.\n\nPossible values are `cinema` and `media`.\n\nThis attribute is set depending on the chosen content element.\n\n### image-width\nThis attribute defines how wide the teaser image in relation to the teaser it self.\n\nPossible values are `50`, `33`, `66` (which refer to width percentage)\n\nThis attribute is set depending on the chosen content element.\n\n### image-side\nThis attribute changes if the image is rendered on the right or left side of the teaser.\n\nPossible values are `left` and `right`.\n\nThis attribute is set depending on the chosen content element.\n\n### element-design\nThis attribute changes the design of the teaser element, by changing the background and text colors\n\nPossible values are `default`, `primary`, `secondary` and  `inverted`\n",
+          "summary": "# teaser The teaser element render an image and a text side by side (in a column on mobile..."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "components": {
+    "pages-trip-individual-trip": {
+      "id": "pages-trip-individual-trip",
+      "name": "Individual Trip",
+      "path": "./src/stories/03-pages/trip/individual-trip.stories.ts",
+      "stories": {
+        "pages-trip-individual-trip--individual-trip": {
+          "id": "pages-trip-individual-trip--individual-trip",
+          "name": "Individual Trip",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

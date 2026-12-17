@@ -1,0 +1,17 @@
+{
+  "components": {
+    "pages-event-with-content": {
+      "id": "pages-event-with-content",
+      "name": "With Content",
+      "path": "./src/stories/03-pages/event/event-with-content.stories.ts",
+      "stories": {
+        "pages-event-with-content--event-with-content": {
+          "id": "pages-event-with-content--event-with-content",
+          "name": "Event With Content",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

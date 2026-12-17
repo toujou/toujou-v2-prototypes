@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-clampedcontent": {
+      "id": "components-clampedcontent",
+      "name": "ClampedContent",
+      "path": "./src/stories/02-elements/clamped-content/clamped-content.stories.ts",
+      "stories": {
+        "components-clampedcontent--clamped-content": {
+          "id": "components-clampedcontent--clamped-content",
+          "name": "Clamped Content",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

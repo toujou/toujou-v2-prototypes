@@ -1,0 +1,17 @@
+{
+  "components": {
+    "tokens-aspectratio": {
+      "id": "tokens-aspectratio",
+      "name": "AspectRatio",
+      "path": "./src/stories/01-tokens/aspect-ratio.stories.ts",
+      "stories": {
+        "tokens-aspectratio--aspect-ratio": {
+          "id": "tokens-aspectratio--aspect-ratio",
+          "name": "Aspect Ratio",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

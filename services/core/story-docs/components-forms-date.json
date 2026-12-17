@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-forms-date": {
+      "id": "components-forms-date",
+      "name": "Date",
+      "path": "./src/stories/02-elements/form/07.date.stories.ts",
+      "stories": {
+        "components-forms-date--date": {
+          "id": "components-forms-date--date",
+          "name": "Date",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-tourism-booking-sidebar": {
+      "id": "components-tourism-booking-sidebar",
+      "name": "Booking Sidebar",
+      "path": "./src/stories/02-elements/trip-booking-sidebar/trip-booking-sidebar.stories.ts",
+      "stories": {
+        "components-tourism-booking-sidebar--booking-sidebar": {
+          "id": "components-tourism-booking-sidebar--booking-sidebar",
+          "name": "Booking Sidebar",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

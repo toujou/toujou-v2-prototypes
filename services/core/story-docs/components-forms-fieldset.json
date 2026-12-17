@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-forms-fieldset": {
+      "id": "components-forms-fieldset",
+      "name": "Fieldset",
+      "path": "./src/stories/02-elements/form/10.fieldset.stories.ts",
+      "stories": {
+        "components-forms-fieldset--fieldset": {
+          "id": "components-forms-fieldset--fieldset",
+          "name": "Fieldset",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

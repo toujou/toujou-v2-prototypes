@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-modal": {
+      "id": "components-modal",
+      "name": "Modal",
+      "path": "./src/stories/02-elements/modal/modal.stories.ts",
+      "stories": {
+        "components-modal--modal": {
+          "id": "components-modal--modal",
+          "name": "Modal",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

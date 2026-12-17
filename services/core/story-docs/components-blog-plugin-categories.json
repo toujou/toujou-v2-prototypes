@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-blog-plugin-categories": {
+      "id": "components-blog-plugin-categories",
+      "name": "Categories",
+      "path": "./src/stories/02-elements/blog-plugins/blog-plugin-categories.stories.ts",
+      "stories": {
+        "components-blog-plugin-categories--categories": {
+          "id": "components-blog-plugin-categories--categories",
+          "name": "Categories",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

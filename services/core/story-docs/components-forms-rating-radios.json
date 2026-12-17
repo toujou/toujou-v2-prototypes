@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-forms-rating-radios": {
+      "id": "components-forms-rating-radios",
+      "name": "Rating Radios",
+      "path": "./src/stories/02-elements/form/12.rating-input.stories.ts",
+      "stories": {
+        "components-forms-rating-radios--rating-radios": {
+          "id": "components-forms-rating-radios--rating-radios",
+          "name": "Rating Radios",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

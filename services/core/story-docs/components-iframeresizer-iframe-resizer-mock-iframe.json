@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-iframeresizer-iframe-resizer-mock-iframe": {
+      "id": "components-iframeresizer-iframe-resizer-mock-iframe",
+      "name": "Iframe Resizer Mock Iframe",
+      "path": "./src/stories/02-elements/iframe-resizer/iframe-resizer-mock-iframe.stories.ts",
+      "stories": {
+        "components-iframeresizer-iframe-resizer-mock-iframe--iframe-resizer-mock-iframe": {
+          "id": "components-iframeresizer-iframe-resizer-mock-iframe--iframe-resizer-mock-iframe",
+          "name": "Iframe Resizer Mock Iframe",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

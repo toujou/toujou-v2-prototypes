@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-tourism-accommodations": {
+      "id": "components-tourism-accommodations",
+      "name": "components-tourism-accommodations",
+      "docs": {
+        "components-tourism-accommodations--docs": {
+          "id": "components-tourism-accommodations--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/trip-accommodations/trip-accommodations.docs.mdx",
+          "title": "COMPONENTS/Tourism/Accommodations",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as TripAccommodationsStories from './trip-accommodations.stories';\n\n<Meta of={TripAccommodationsStories} name=\"Docs\" />\n\n# Trip Accommodations\n\nRenders the Trip / Accommodations content element\n",
+          "summary": "# Trip Accommodations Renders the Trip / Accommodations content element"
+        }
+      }
+    }
+  }
+}

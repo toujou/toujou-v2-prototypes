@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-alert": {
+      "id": "components-alert",
+      "name": "components-alert",
+      "docs": {
+        "components-alert--docs": {
+          "id": "components-alert--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/alert/alert.docs.mdx",
+          "title": "COMPONENTS/Alert",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as AlertStories from './alert.stories';\n\n<Meta of={AlertStories} name=\"Docs\" />\n\n# Toujou Alert\nThe `<toujou-alert>` is a custom element that renders a alert element to the page.\n\n\n## Markup example\n```html\n<toujou-alert class=\"alert\" role=\"alert\" alert-variant=\"primary\">\n    <typo3-icon></typo3-icon>\n    This is an alert\n</toujou-alert>\n```\n\n\n## Attributes\nThere are some attributes that allow us to customize the alert element:\n\n\n### role <toujou-chip class=\"chip\" chip-bg-color=\"warning\">required</toujou-chip>\nThe `<toujou-alert>` must have the `role` attribute. It must be set to `role=\"alert\"`.\n\n\n### alert variant <toujou-chip class=\"chip\" chip-bg-color=\"warning\">required</toujou-chip>\nBy setting the `alert-variant` attribute we can choose between different variants:\n\n| Name      | Attribute                   |\n|-----------|-----------------------------|\n| primary   | `alert-variant=\"primary\"`   |\n| secondary | `alert-variant=\"secondary\"` |\n| warning   | `alert-variant=\"warning\"`   |\n| success   | `alert-variant=\"success\"`   |\n| error     | `alert-variant=\"success\"`   |\n| info      | `alert-variant=\"info\"`      |\n",
+          "summary": "# Toujou Alert The `` is a custom element that renders a alert element to the page. ## Mar..."
+        }
+      }
+    }
+  }
+}

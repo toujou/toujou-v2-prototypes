@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-collectioncards-card-default": {
+      "id": "components-collectioncards-card-default",
+      "name": "Card Default",
+      "path": "./src/stories/02-elements/toujou-collection-item/20. card-collection/01.toujou-card.stories.ts",
+      "stories": {
+        "components-collectioncards-card-default--card-default": {
+          "id": "components-collectioncards-card-default--card-default",
+          "name": "Card Default",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

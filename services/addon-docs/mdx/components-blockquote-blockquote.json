@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-blockquote-blockquote": {
+      "id": "components-blockquote-blockquote",
+      "name": "components-blockquote-blockquote",
+      "docs": {
+        "components-blockquote-blockquote--docs": {
+          "id": "components-blockquote-blockquote--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/blockquote/blockquote.docs.mdx",
+          "title": "COMPONENTS/Blockquote/Blockquote",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as BlockquoteStories from './blockquote.stories';\n\n<Meta of={BlockquoteStories} name=\"Docs\" />\n\n# &lt;toujou-blockquote&gt;\nThe `<toujou-blockquote>` is a custom element that renders a blockquote element to the page.\n\n\n## Markup example\n```html\n<toujou-blockquote role=\"figcaption\" class=\"blockquote\" blockquote-direction=\"${args.direction}\">\n    <img slot=\"image\" class=\"blockquote__image\" src=\"https://picsum.photos/200/200\" alt=\"quote image\" />\n    <blockquote slot=\"quote\" class=\"blockquote__blockquote\">\n        <p class=\"blockquote__text\">Before you criticize someone, you should walk a mile in their shoes. That way when you criticize them, you are a mile away from them and you have their shoes.</p>\n    </blockquote>\n    <figcaption slot=\"author\" class=\"blockquote__author\">Jack Handey</figcaption>\n</toujou-blockquote>\n```\n\n\n## Attributes\nThere are some attributes that allow us to customize the blockquote element:\n\n\n### role <toujou-chip class=\"chip\" chip-bg-color=\"warning\">required</toujou-chip>\nThe `<toujou-blockquote>` must have the `role` attribute. It must be set to `role=\"figure\"`.\n\n\n### blockquote-direction <toujou-chip class=\"chip\" chip-bg-color=\"warning\">required</toujou-chip>\nThe `<toujou-blockquote>` element has a `blockquote-direction` attribute which defines the blockquote's content direction.\n\n| value | Example |\n|---|:---|\n| horizontal | `<toujou-blockquote role=\"figcaption\" blockquote-direction=\"horizontal\">` |\n| vertical | `<toujou-blockquote role=\"figcaption\" blockquote-direction=\"vertical\">` |",
+          "summary": "# &lt;toujou-blockquote&gt; The `` is a custom element that renders a blockquote element t..."
+        }
+      }
+    }
+  }
+}

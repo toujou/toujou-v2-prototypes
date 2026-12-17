@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-header-header": {
+      "id": "components-header-header",
+      "name": "Header",
+      "path": "./src/stories/02-elements/header/header.stories.ts",
+      "stories": {
+        "components-header-header--header": {
+          "id": "components-header-header--header",
+          "name": "Header",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

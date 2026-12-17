@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-blog-plugin-posts-list": {
+      "id": "components-blog-plugin-posts-list",
+      "name": "Posts List",
+      "path": "./src/stories/02-elements/blog-plugins/blog-plugin-posts-list.stories.ts",
+      "stories": {
+        "components-blog-plugin-posts-list--posts-list": {
+          "id": "components-blog-plugin-posts-list--posts-list",
+          "name": "Posts List",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

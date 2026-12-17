@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-header-header-three-to-one": {
+      "id": "components-header-header-three-to-one",
+      "name": "components-header-header-three-to-one",
+      "docs": {
+        "components-header-header-three-to-one--docs": {
+          "id": "components-header-header-three-to-one--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/header-3-1/header-3-1.docs.mdx",
+          "title": "COMPONENTS/Header/Header Three To One",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as Header31Stories from './header-3-1.stories';\n\n<Meta of={Header31Stories} name=\"Docs\" />\n\n# Header 3-1\n\nHeader element in a 3 to 1 format\n\n## Markup example\n```html\n<header class=\"header\" image-height=\"3-1\">\n    <img class=\"header__image\" src=\"https://picsum.photos/2000\" alt=\"quote image\" />\n\n    <div class=\"header-content\"\n        accent-color=\"primary\"\n        vertical-position=\"mid\"\n        horizontal-position=\"center\"\n        content-size=\"half\"\n        text-alignment=\"default\"\n        <h1 class=\"header-content__title font--${args.headlineSize}\">This is a headline</h1>\n    </div>\n\n    <toujou-media-info class=\"media-info\">\n        <button slot=\"open-button\" class=\"media-info__toggle\" aria-label=\"Toggle the image caption and / or copyright\">\n            <toujou-icon class=\"icon\" icon-color=\"background\" icon-name=\"info\" icon-size=\"ms\"></toujou-icon>\n        </button>\n        <button slot=\"close-button\" class=\"media-info__toggle\" aria-label=\"Toggle the image caption and / or copyright\">\n            <toujou-icon class=\"icon\" icon-color=\"background\" icon-name=\"close\" icon-size=\"ms\"></toujou-icon>\n        </button>\n        <figcaption slot=\"figcaption\" class=\"media-info__figcaption\">This is a beautiful description</figcaption>\n        <small slot=\"copyright\" class=\"media-info__copyright\">@Nice photographer</small>\n    </toujou-media-info>\n</header>\n```\n",
+          "summary": "# Header 3-1 Header element in a 3 to 1 format ## Markup example ```html This is a headlin..."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-text-elements-text-block": {
+      "id": "components-text-elements-text-block",
+      "name": "Text Block",
+      "path": "./src/stories/02-elements/text-block/text-block.stories.ts",
+      "stories": {
+        "components-text-elements-text-block--text-block": {
+          "id": "components-text-elements-text-block--text-block",
+          "name": "Text Block",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

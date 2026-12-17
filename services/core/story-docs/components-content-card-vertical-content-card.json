@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-content-card-vertical-content-card": {
+      "id": "components-content-card-vertical-content-card",
+      "name": "Vertical Content Card",
+      "path": "./src/stories/02-elements/content-card/content-card-vertical.stories.ts",
+      "stories": {
+        "components-content-card-vertical-content-card--vertical-content-card": {
+          "id": "components-content-card-vertical-content-card--vertical-content-card",
+          "name": "Vertical Content Card",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

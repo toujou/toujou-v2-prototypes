@@ -1,0 +1,17 @@
+{
+  "components": {
+    "pages-organization": {
+      "id": "pages-organization",
+      "name": "Organization",
+      "path": "./src/stories/03-pages/organization/organization.stories.ts",
+      "stories": {
+        "pages-organization--organization-no-content": {
+          "id": "pages-organization--organization-no-content",
+          "name": "Organization No Content",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-accordion-details": {
+      "id": "components-accordion-details",
+      "name": "components-accordion-details",
+      "docs": {
+        "components-accordion-details--docs": {
+          "id": "components-accordion-details--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/details/details.docs.mdx",
+          "title": "COMPONENTS/Accordion/Details",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as DetailsStories from './details.stories';\n\n<Meta of={DetailsStories} name=\"Docs\" />\n\n# &lt;toujou-details&gt;\nThe `<toujou-details>` renders a default html `<details>` element.\n\n## Markup example\n```html\n<toujou-details id=\"details-1\" class=\"toujou-details\" element-design=\"default\">\n    <h3 slot=\"summary\" class=\"toujou-details__title\">I am simple &lt;toujou-details&gt; element</h3>\n    <toujou-icon class=\"icon toujou-details__chevron\" icon-name=\"chevron-down\" slot=\"chevron\"></toujou-icon>\n    <p slot=\"content\">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>\n</toujou-details>\n```\n\n## Attributes\nThere are some attributes that allow us to customize the button\n\n\n### is-open\nThe `is-open` attribute allows us to define if the element is open or closed when the page loads. This is set by choosing the desired option on the BE.\n\nExample:\n```html\n<toujou-details id=\"details-1\" class=\"toujou-details\" is-open>\n    ...\n</toujou-details>\n```\n\n### element-design\nThe `element-design` attribute allows us to set the design for the details element. This is set by choosing the desired option on the BE.\n\nPossible values are: `default`, `primary`, `secondary` and `inverted`\n\nExample:\n```html\n<toujou-details id=\"details-1\" class=\"toujou-details\" element-design=\"primary\">\n    ...\n</toujou-details>\n```",
+          "summary": "# &lt;toujou-details&gt; The `` renders a default html `` element. ## Markup example ```ht..."
+        }
+      }
+    }
+  }
+}

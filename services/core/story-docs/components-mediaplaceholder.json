@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-mediaplaceholder": {
+      "id": "components-mediaplaceholder",
+      "name": "MediaPlaceholder",
+      "path": "./src/stories/02-elements/media-placeholder/media-placeholder.stories.ts",
+      "stories": {
+        "components-mediaplaceholder--media-placeholder": {
+          "id": "components-mediaplaceholder--media-placeholder",
+          "name": "Media Placeholder",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

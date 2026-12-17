@@ -1,0 +1,18 @@
+{
+  "components": {
+    "pages-organization": {
+      "id": "pages-organization",
+      "name": "pages-organization",
+      "docs": {
+        "pages-organization--docs": {
+          "id": "pages-organization--docs",
+          "name": "Docs",
+          "path": "./src/stories/03-pages/organization/organization.docs.mdx",
+          "title": "PAGES/Organization",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as OrganizationStories from './organization.stories';\n\n<Meta of={OrganizationStories} name=\"Docs\" />\n\n# Organization page\n",
+          "summary": "# Organization page"
+        }
+      }
+    }
+  }
+}

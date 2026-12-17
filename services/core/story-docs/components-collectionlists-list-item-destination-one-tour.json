@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-collectionlists-list-item-destination-one-tour": {
+      "id": "components-collectionlists-list-item-destination-one-tour",
+      "name": "List Item Destination One Tour",
+      "path": "./src/stories/02-elements/toujou-collection-item/40. item-collection/15.toujou-list-item--d1i-tour.stories.ts",
+      "stories": {
+        "components-collectionlists-list-item-destination-one-tour--list-item-destination-one-tour": {
+          "id": "components-collectionlists-list-item-destination-one-tour--list-item-destination-one-tour",
+          "name": "List Item Destination One Tour",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

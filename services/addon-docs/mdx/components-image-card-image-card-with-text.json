@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-image-card-image-card-with-text": {
+      "id": "components-image-card-image-card-with-text",
+      "name": "components-image-card-image-card-with-text",
+      "docs": {
+        "components-image-card-image-card-with-text--docs": {
+          "id": "components-image-card-image-card-with-text--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/image-card-with-text/image-card-with-text.docs.mdx",
+          "title": "COMPONENTS/Image Card/Image Card With Text",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as ImageCardWithTextStories from './image-card-with-text.stories';\n\n<Meta of={ImageCardWithTextStories} name=\"Docs\" />\n\n# Image card with text\nThe `image card with text` (either right or left) can be added on the \"Combined elements\" tab\n\nThis element is a combination of text elements and a `<toujou-image-card-grid>`\n\nFor more information please check the documentation for the `toujou-grid`, `toujou-image-card-grid` and `.image-card` elements\n\n## Markup example\n```html\n<toujou-grid class=\"grid\" number-of-columns=\"2\" grid-type=\"default\" column-layout=\"default\">\n     <toujou-grid-column class=\"grid-column\">\n        <h1>Please insert your Heading here!</h1>\n        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Quis blandit turpis cursus in hac habitasse. Integer quis auctor elit sed vulputate mi sit amet mauris. Dictum at tempor commodo ullamcorper. At auctor urna nunc id cursus metus. Non blandit massa enim nec dui nunc mattis enim ut. Placerat vestibulum lectus mauris ultrices eros in cursus. Id porta nibh venenatis cras sed. Est velit egestas dui id ornare arcu odio ut. Praesent semper feugiat nibh sed pulvinar proin gravida. Nec dui nunc mattis enim ut tellus elementum sagittis. Urna duis convallis convallis tellus. Elit scelerisque mauris pellentesque pulvinar pellentesque habitant. Adipiscing enim eu turpis egestas pretium. At elementum eu facilisis sed odio morbi quis commodo odio. Diam quis enim lobortis scelerisque fermentum dui faucibus. Dictum fusce ut placerat orci nulla pellentesque dignissim enim sit. Sed faucibus turpis in eu mi bibendum neque egestas. Elementum eu facilisis sed odio morbi quis. Quisque id diam vel quam elementum pulvinar etiam non quam.</p>\n    </toujou-grid-column>\n    <toujou-grid-column class=\"grid-column\">\n        <toujou-content-card-grid class=\"content-card-grid\" fullwidth=\"\">\n            <a href=\"/\" class=\"image-card\" image-format=\"16-9\" card-variant=\"secondary\">\n                <figure class=\"image-card__figure\">\n                    <img class=\"image-card__image\" src=\"https://picsum.photos/640/640\">\n                </figure>\n                <h3 class=\"image-card__title\">\n                    <toujou-icon class=\"icon\" icon-name=\"arrow-right\"></toujou-icon>\n                    Title one secondary\n                </h3>\n            </a>\n        </toujou-content-card-grid>\n    </toujou-grid-column>\n</toujou-grid>\n```\n\n| ⚠ notice the `fullwidth` attribute both on the `toujou-image-card-grid` and `.image-card` elements |\n|-----------------------------------------------------------------------------------------------|",
+          "summary": "# Image card with text The `image card with text` (either right or left) can be added on t..."
+        }
+      }
+    }
+  }
+}

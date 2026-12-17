@@ -1,0 +1,17 @@
+{
+  "components": {
+    "tests-type-tests-type-spacing-tests": {
+      "id": "tests-type-tests-type-spacing-tests",
+      "name": "Type Spacing Tests",
+      "path": "./src/stories/04-tests/type-tests/04. type-spacing-tests.stories.ts",
+      "stories": {
+        "tests-type-tests-type-spacing-tests--type-spacing-tests": {
+          "id": "tests-type-tests-type-spacing-tests--type-spacing-tests",
+          "name": "Type Spacing Tests",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

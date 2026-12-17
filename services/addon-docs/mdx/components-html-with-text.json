@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-html-with-text": {
+      "id": "components-html-with-text",
+      "name": "components-html-with-text",
+      "docs": {
+        "components-html-with-text--docs": {
+          "id": "components-html-with-text--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/html-with-text/html-with-text.docs.mdx",
+          "title": "COMPONENTS/HTML With Text",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as HtmlWithTextStories from './html-with-text.stories';\n\n<Meta of={HtmlWithTextStories} name=\"Docs\" />\n\n# HTML with text\n\nThe \"HTML with text\" elements allow the user to render custom html alongside with some text.\n\nIt is the same as the HTML content element, but it is rendered inside a grid\n\n## Markup example\n```html\n<toujou-grid class=\"grid\" grid-type=\"default\" number-of-columns=\"2\" column-layout=\"third-left\">\n    <toujou-grid-column class=\"grid-column\">\n        <toujou-html-container class=\"html-container\" fullwidth=\"\">\n            <!-- Here goes the custom html -->\n        </toujou-html-container>\n    </toujou-grid-column>\n    <toujou-grid-column class=\"grid-column\">\n        <!-- Here goes the text content -->\n    </toujou-grid-column>\n</toujou-grid>\n```\n\n## Attributes\n\n### fullwidth  <toujou-chip class=\"chip\" chip-bg-color=\"warning\">required</toujou-chip>\nWhen rendered inside a grid, the `toujou-html-container` must have the `fullwidth` attribute",
+          "summary": "# HTML with text The \"HTML with text\" elements allow the user to render custom html alongs..."
+        }
+      }
+    }
+  }
+}

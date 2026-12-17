@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-text-elements-text-block-third": {
+      "id": "components-text-elements-text-block-third",
+      "name": "Text Block Third",
+      "path": "./src/stories/02-elements/text-block/text-block-thirds.stories.ts",
+      "stories": {
+        "components-text-elements-text-block-third--text-block-third": {
+          "id": "components-text-elements-text-block-third--text-block-third",
+          "name": "Text Block Third",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

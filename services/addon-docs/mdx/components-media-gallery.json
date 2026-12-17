@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-media-gallery": {
+      "id": "components-media-gallery",
+      "name": "components-media-gallery",
+      "docs": {
+        "components-media-gallery--docs": {
+          "id": "components-media-gallery--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/gallery/gallery.docs.mdx",
+          "title": "COMPONENTS/Media/Gallery",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as GalleryStories from './gallery.stories';\n\n<Meta of={GalleryStories} name=\"Docs\" />\n\n# Gallery\nThis element displays a gallery and a lightbox on the page\n\nWe use the [PhotoSwipe](https://photoswipe.com/)\n\n## Markup Example\n```html\n<toujou-gallery id=\"test-gallery\" class=\"gallery\" lightbox-parent-id=\"123\">\n    <a href=\"https://cdn.photoswipe.com/photoswipe-demo-images/photos/1/img-2500.jpg\"\n        data-pswp-width=\"1669\"\n        data-pswp-height=\"2500\"\n        target=\"_blank\"\n        class=\"gallery__item\"\n        title=\"This is a beautiful caption\"\n        lightbox-item-id=\"1\"\n    >\n        <img class=\"gallery__image\" src=\"https://picsum.photos/600\" alt=\"\"/>\n    </a>\n    <a href=\"https://cdn.photoswipe.com/photoswipe-demo-images/photos/2/img-2500.jpg\"\n        data-pswp-width=\"1669\"\n        data-pswp-height=\"2500\"\n        target=\"_blank\"\n        class=\"gallery__item\"\n        lightbox-item-id=\"2\"\n    >\n        <img class=\"gallery__image\" src=\"https://picsum.photos/601\" alt=\"\" />\n    </a>\n</toujou-gallery>\n```\n\n## Attributes\n\n### id <toujou-chip class=\"chip\" chip-bg-color=\"warning\">required</toujou-chip>\nThe `toujou-gallery` element must have a unique `id` attribute\n\n### photoswipe attributes\nThe Gallery element must have `lightbox-parent-id=\"...\"` attribute\n\nThe gallery items (the `a` elements inside the `toujou-gallery`) must have:\n- `class=\"gallery__item\"`\n- `target=\"_blank\"`\n- `data-pswp-width=\"...\"` (width of the target image)\n- `data-pswp-height=\"...\"` (height of the target image)\n- `lightbox-item-id=\"...\"`\n\nThey may also have:\n- `title=\"...\"` (this is the caption that will be shown on the lightbox)\n\n",
+          "summary": "# Gallery This element displays a gallery and a lightbox on the page We use the [PhotoSwip..."
+        }
+      }
+    }
+  }
+}

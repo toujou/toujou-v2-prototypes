@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-accordion-details": {
+      "id": "components-accordion-details",
+      "name": "Details",
+      "path": "./src/stories/02-elements/details/details.stories.ts",
+      "stories": {
+        "components-accordion-details--details": {
+          "id": "components-accordion-details--details",
+          "name": "Details",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

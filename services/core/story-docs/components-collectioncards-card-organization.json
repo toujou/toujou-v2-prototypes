@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-collectioncards-card-organization": {
+      "id": "components-collectioncards-card-organization",
+      "name": "Card Organization",
+      "path": "./src/stories/02-elements/toujou-collection-item/20. card-collection/07.toujou-card--organization.stories.ts",
+      "stories": {
+        "components-collectioncards-card-organization--card-organization": {
+          "id": "components-collectioncards-card-organization--card-organization",
+          "name": "Card Organization",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

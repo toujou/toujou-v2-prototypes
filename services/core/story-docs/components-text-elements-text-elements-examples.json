@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-text-elements-text-elements-examples": {
+      "id": "components-text-elements-text-elements-examples",
+      "name": "Text Elements Examples",
+      "path": "./src/stories/02-elements/text-elements/text-elements.stories.ts",
+      "stories": {
+        "components-text-elements-text-elements-examples--text-elements-examples": {
+          "id": "components-text-elements-text-elements-examples--text-elements-examples",
+          "name": "Text Elements - Examples",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

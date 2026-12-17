@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-topbutton": {
+      "id": "components-topbutton",
+      "name": "Topbutton",
+      "path": "./src/stories/02-elements/topbutton/topbutton.stories.ts",
+      "stories": {
+        "components-topbutton--topbutton": {
+          "id": "components-topbutton--topbutton",
+          "name": "Topbutton",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

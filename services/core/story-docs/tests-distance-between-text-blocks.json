@@ -1,0 +1,17 @@
+{
+  "components": {
+    "tests-distance-between-text-blocks": {
+      "id": "tests-distance-between-text-blocks",
+      "name": "Text Blocks",
+      "path": "./src/stories/04-tests/distance-between-elements/text-blocks.stories.ts",
+      "stories": {
+        "tests-distance-between-text-blocks--text-blocks": {
+          "id": "tests-distance-between-text-blocks--text-blocks",
+          "name": "Text Blocks",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

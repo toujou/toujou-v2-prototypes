@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-solr": {
+      "id": "components-solr",
+      "name": "components-solr",
+      "docs": {
+        "components-solr--docs": {
+          "id": "components-solr--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/solr/solr-search.docs.mdx",
+          "title": "COMPONENTS/solr",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as SolrSearchStories from './solr-search.stories';\n\n<Meta of={SolrSearchStories} name=\"Docs\" />\n\n# SOLR search\n",
+          "summary": "# SOLR search"
+        }
+      }
+    }
+  }
+}

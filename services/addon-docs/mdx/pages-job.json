@@ -1,0 +1,18 @@
+{
+  "components": {
+    "pages-job": {
+      "id": "pages-job",
+      "name": "pages-job",
+      "docs": {
+        "pages-job--docs": {
+          "id": "pages-job--docs",
+          "name": "Docs",
+          "path": "./src/stories/03-pages/job/job.docs.mdx",
+          "title": "PAGES/Job",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as JobNoContentStories from './job-no-content.stories';\n\n<Meta of={JobNoContentStories} name=\"Docs\" />\n\n# Job page\n",
+          "summary": "# Job page"
+        }
+      }
+    }
+  }
+}

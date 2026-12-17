@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-header-with-searchcard": {
+      "id": "components-header-with-searchcard",
+      "name": "Header With Searchcard",
+      "path": "./src/stories/02-elements/header/header-with-searchcard.stories.ts",
+      "stories": {
+        "components-header-with-searchcard--header-with-searchcard": {
+          "id": "components-header-with-searchcard--header-with-searchcard",
+          "name": "Header With Searchcard",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

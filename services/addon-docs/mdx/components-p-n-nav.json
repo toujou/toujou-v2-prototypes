@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-p-n-nav": {
+      "id": "components-p-n-nav",
+      "name": "components-p-n-nav",
+      "docs": {
+        "components-p-n-nav--docs": {
+          "id": "components-p-n-nav--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/pn-nav/pn-nav.docs.mdx",
+          "title": "COMPONENTS/P N Nav",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as PnNavStories from './pn-nav.stories';\n\n<Meta of={PnNavStories} name=\"Docs\" />\n\n# PN Navigation\n\nThe \"previous / next page navigation\" element can be added as a content element to any page (\"Widgets\" tab on the new element wizard).\n\nIt provides a way to navigate to a previous or next page inside the same folder, which is very nice for instance on recipe or product pages.\n\nThe element is fixed in the middle of the screen and shows an arrow. On :hover it also shows the title and resource image of the target page.\n\n## Markup example:\n```html\n<toujou-pn-nav class=\"pn-nav\" aria-label=\"Page navigation buttons\">\n    <link rel=\"prefetch\" href=\"link1\">\n    <link rel=\"prefetch\" href=\"link2\">\n    <a href=\"link1\" class=\"pn-nav__link\" button-direction=\"prev\" title=\"Vorherige Seite\">\n        <span class=\"pn-nav__button\">\n            <toujou-icon class=\"icon pn-nav__icon\" icon-name=\"arrow-left\" icon-size=\"m\" icon-color=\"background\"></toujou-icon>\n        </span>\n        <span class=\"pn-nav__content\">\n            <span class=\"pn-nav__title\">Another Page</span>\n            <img src=\"https://picsum.photos/72\" alt=\"beautiful image\" class=\"pn-nav__image\">\n        </span>\n    </a>\n    <a href=\"link2\" class=\"pn-nav__link\" button-direction=\"next\" title=\"Nächste Seite\">\n        <span class=\"pn-nav__button\">\n            <toujou-icon class=\"icon pn-nav__icon\" icon-name=\"arrow-right\" icon-size=\"m\" icon-color=\"background\"></toujou-icon>\n        </span>\n        <span class=\"pn-nav__content\">\n            <span class=\"pn-nav__title\">Nice Page</span>\n            <img src=\"https://picsum.photos/72\" alt=\"beautiful image\" class=\"pn-nav__image\">\n        </span>\n    </a>\n</toujou-pn-nav>\n```\n\n## Toujou library\nThe toujou library has a link with some information about this content element [here](https://www.toujou.de/service/elementbibliothek/widgets/previous/next-page-navigation/)\n\n## Attributes\n\n### image-hidden\nThe `image-hidden` attribute is added to the element when the users set the `showImage` to `0` on the settings.\n\nTyposcript:\n```typo3_typoscript\ntt_content.prev_next_nav.20.settings {\n    showImage = 0\n}\n```\n\n### title-hidden\nThe `image-hidden` attribute is added to the element when the users set the `showTitle` to `0` on the settings.\n\nTyposcript:\n```typo3_typoscript\ntt_content.prev_next_nav.20.settings {\n    showTitle = 0\n}\n```\n",
+          "summary": "# PN Navigation The \"previous / next page navigation\" element can be added as a content el..."
+        }
+      }
+    }
+  }
+}

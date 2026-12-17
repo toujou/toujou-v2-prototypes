@@ -1,0 +1,17 @@
+{
+  "components": {
+    "tests-type-tests-single-headlines": {
+      "id": "tests-type-tests-single-headlines",
+      "name": "Single Headlines",
+      "path": "./src/stories/04-tests/type-tests/01. single-headlines.stories.ts",
+      "stories": {
+        "tests-type-tests-single-headlines--single-headlines": {
+          "id": "tests-type-tests-single-headlines--single-headlines",
+          "name": "Single Headlines",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

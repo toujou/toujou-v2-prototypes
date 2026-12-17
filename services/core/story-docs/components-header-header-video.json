@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-header-header-video": {
+      "id": "components-header-header-video",
+      "name": "Header Video",
+      "path": "./src/stories/02-elements/header/header-video.stories.ts",
+      "stories": {
+        "components-header-header-video--header-video": {
+          "id": "components-header-header-video--header-video",
+          "name": "Header Video",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

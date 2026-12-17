@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-collectioncards-card-event": {
+      "id": "components-collectioncards-card-event",
+      "name": "Card Event",
+      "path": "./src/stories/02-elements/toujou-collection-item/20. card-collection/03.toujou-card--event.stories.ts",
+      "stories": {
+        "components-collectioncards-card-event--card-event": {
+          "id": "components-collectioncards-card-event--card-event",
+          "name": "Card Event",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

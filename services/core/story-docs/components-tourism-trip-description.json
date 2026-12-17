@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-tourism-trip-description": {
+      "id": "components-tourism-trip-description",
+      "name": "Trip Description",
+      "path": "./src/stories/02-elements/trip-description/trip-description.stories.ts",
+      "stories": {
+        "components-tourism-trip-description--trip-description": {
+          "id": "components-tourism-trip-description--trip-description",
+          "name": "Trip Description",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

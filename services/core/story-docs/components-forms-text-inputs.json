@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-forms-text-inputs": {
+      "id": "components-forms-text-inputs",
+      "name": "Text Inputs",
+      "path": "./src/stories/02-elements/form/01.text-inputs.stories.ts",
+      "stories": {
+        "components-forms-text-inputs--text-inputs": {
+          "id": "components-forms-text-inputs--text-inputs",
+          "name": "Text Inputs",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

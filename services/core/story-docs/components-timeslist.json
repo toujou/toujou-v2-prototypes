@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-timeslist": {
+      "id": "components-timeslist",
+      "name": "TimesList",
+      "path": "./src/stories/02-elements/times-list/times-list.stories.ts",
+      "stories": {
+        "components-timeslist--times-list": {
+          "id": "components-timeslist--times-list",
+          "name": "Times List",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

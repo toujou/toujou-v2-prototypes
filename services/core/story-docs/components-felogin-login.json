@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-felogin-login": {
+      "id": "components-felogin-login",
+      "name": "Login",
+      "path": "./src/stories/02-elements/felogin/felogin-login.stories.ts",
+      "stories": {
+        "components-felogin-login--login": {
+          "id": "components-felogin-login--login",
+          "name": "Login",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,17 @@
+{
+  "components": {
+    "tokens-border": {
+      "id": "tokens-border",
+      "name": "Border",
+      "path": "./src/stories/01-tokens/border.stories.ts",
+      "stories": {
+        "tokens-border--border": {
+          "id": "tokens-border--border",
+          "name": "Border",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

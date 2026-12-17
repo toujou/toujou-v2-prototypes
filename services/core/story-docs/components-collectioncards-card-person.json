@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-collectioncards-card-person": {
+      "id": "components-collectioncards-card-person",
+      "name": "Card Person",
+      "path": "./src/stories/02-elements/toujou-collection-item/20. card-collection/06.toujou-card--person.stories.ts",
+      "stories": {
+        "components-collectioncards-card-person--card-person": {
+          "id": "components-collectioncards-card-person--card-person",
+          "name": "Card Person",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

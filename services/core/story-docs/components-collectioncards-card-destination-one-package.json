@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-collectioncards-card-destination-one-package": {
+      "id": "components-collectioncards-card-destination-one-package",
+      "name": "Card Destination One Package",
+      "path": "./src/stories/02-elements/toujou-collection-item/20. card-collection/16.toujou-card--d1i-package.stories.ts",
+      "stories": {
+        "components-collectioncards-card-destination-one-package--card-destination-one-package": {
+          "id": "components-collectioncards-card-destination-one-package--card-destination-one-package",
+          "name": "Card Destination One Package",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

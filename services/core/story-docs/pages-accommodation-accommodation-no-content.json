@@ -1,0 +1,17 @@
+{
+  "components": {
+    "pages-accommodation-accommodation-no-content": {
+      "id": "pages-accommodation-accommodation-no-content",
+      "name": "Accommodation No Content",
+      "path": "./src/stories/03-pages/accommodation/accommodation-no-content.stories.ts",
+      "stories": {
+        "pages-accommodation-accommodation-no-content--accommodation-no-content": {
+          "id": "pages-accommodation-accommodation-no-content--accommodation-no-content",
+          "name": "Accommodation No Content",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

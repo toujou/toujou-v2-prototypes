@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-product-grid": {
+      "id": "components-product-grid",
+      "name": "components-product-grid",
+      "docs": {
+        "components-product-grid--docs": {
+          "id": "components-product-grid--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/product-grid/product-grid.docs.mdx",
+          "title": "COMPONENTS/Product Grid",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as ProductGridStories from './product-grid.stories';\n\n<Meta of={ProductGridStories} name=\"Docs\" />\n\n# Product grid\nThe \"product grid\" content element renders a grid with image cards linking to product pages\n\nFor more information about the `toujou-image-card` element, please refer to the [Image Card Docs](/docs/components-image-card--image-card)\n\n## Example markup\n```html\n<toujou-image-card-grid class=\"image-card-grid\">\n    <a class=\"image-card\" href=\"#\" image-format=\"16-9\" card-variant=\"default\">\n        <figure class=\"image-card__figure\">\n            <img src=\"https://picsum.photos/400/400\" alt=\"beautiful image\" class=\"image-card__image\">\n        </figure>\n        <h3 class=\"image-card__title\">\n            <toujou-icon class=\"icon\" icon-name=\"arrow-right\"></toujou-icon>\n            Product name\n        </h3>\n    </a>\n\n    <a class=\"image-card\" href=\"#\" image-format=\"16-9\" card-variant=\"default\">\n        <figure class=\"image-card__figure\">\n            <img src=\"https://picsum.photos/400/400\" alt=\"beautiful image\" class=\"image-card__image\">\n        </figure>\n        <h3 class=\"image-card__title\">\n            <toujou-icon class=\"icon\" icon-name=\"arrow-right\"></toujou-icon>\n            Product name\n        </h3>\n    </a>\n\n    <a class=\"image-card\" href=\"#\" image-format=\"16-9\" card-variant=\"default\">\n        <figure class=\"image-card__figure\">\n            <img src=\"https://picsum.photos/400/400\" alt=\"beautiful image\" class=\"image-card__image\">\n        </figure>\n        <h3 class=\"image-card__title\">\n            <toujou-icon class=\"icon\" icon-name=\"arrow-right\"></toujou-icon>\n            Product name\n        </h3>\n    </a>\n\n    <a class=\"image-card\" href=\"#\" image-format=\"16-9\" card-variant=\"default\">\n        <figure class=\"image-card__figure\">\n            <img src=\"https://picsum.photos/400/400\" alt=\"beautiful image\" class=\"image-card__image\">\n        </figure>\n        <h3 class=\"image-card__title\">\n            <toujou-icon class=\"icon\" icon-name=\"arrow-right\"></toujou-icon>\n            Product name\n        </h3>\n    </a>\n</toujou-image-card-grid>\n```",
+          "summary": "# Product grid The \"product grid\" content element renders a grid with image cards linking ..."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-quicklinks": {
+      "id": "components-quicklinks",
+      "name": "components-quicklinks",
+      "docs": {
+        "components-quicklinks--docs": {
+          "id": "components-quicklinks--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/quick-links/quick-links.docs.mdx",
+          "title": "COMPONENTS/QuickLinks",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as QuickLinksStories from './quick-links.stories';\n\n<Meta of={QuickLinksStories} name=\"Docs\" />\n\n# Quick links\n\nThe Quick Links component renders a fixed-position navigation menu of floating action links.\nIt helps users quickly access important areas of the site, and is always visible on the page.\n\n## Markup example\n```html\n<nav\n    class=\"quick-links\"\n    aria-label=\"Quick links\"\n    data-vertical-position=\"bottom\"\n    data-horizontal-position=\"right\"\n>\n    <ul class=\"quick-links__list\">\n        <li class=\"quick-links__item\">\n            <a\n                href=\"#\"\n                class=\"quick-link\"\n                title=\"This is a link\"\n                data-element-design=\"primary\"\n            >\n                <figure class=\"quick-link__figure\">\n                    <span\n                        class=\"quick-link__icon\"\n                        style=\"--quick-link-image-icon: url('/assets/themes/kojo/icons/icon-star.svg')\"\n                        aria-hidden=\"true\"\n                    ></span>\n                </figure>\n                <span class=\"quick-link__text\">First link</span>\n            </a>\n        </li>\n    </ul>\n</nav>\n```\n\n## Attributes\n\n### data-vertical-position <toujou-chip class=\"chip\" chip-bg-color=\"warning\">required</toujou-chip>\n\nControls the vertical alignment of the quick links block. Possible values are \"top\", \"middle\" and \"bottom\"\n\n### data-horizontal-position <toujou-chip class=\"chip\" chip-bg-color=\"warning\">required</toujou-chip>\n\nControls the horizontal alignment of the quick links block. Possible values are \"left\" or \"right\"\n\n### data-element <toujou-chip class=\"chip\" chip-bg-color=\"warning\">required</toujou-chip>\n\nDefines the background design of each quick link. Possible values are \"primary\", \"secondary\" and \"inverted\"\n\n### iconOnly\n\nDefines whether the quick link displays only the icon, or both the icon and the text.\n\nWhen iconOnly is true, text element is omitted.\n\n## Accessibility notes\n\nEach link element must include an accessible aria-label if the visible text is hidden (icon-only mode).\n\nThe quick-links nav element must have an aria-label=\"Quick links\" or a similar descriptive label.\n",
+          "summary": "# Quick links The Quick Links component renders a fixed-position navigation menu of floati..."
+        }
+      }
+    }
+  }
+}

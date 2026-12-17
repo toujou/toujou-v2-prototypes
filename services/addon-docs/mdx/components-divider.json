@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-divider": {
+      "id": "components-divider",
+      "name": "components-divider",
+      "docs": {
+        "components-divider--docs": {
+          "id": "components-divider--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/divider/divider.docs.mdx",
+          "title": "COMPONENTS/Divider",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as DividerStories from './divider.stories';\n\n<Meta of={DividerStories} name=\"Docs\" />\n\n# divider\n\nThe divider (or the `hr`) provides a thematic break block to be used between paragraph level elements, like a change of story or shift in topic within a section\n\n## Markup example\n``` html\n<hr class=\"divider\" divider-type=\"primary\">\n```\n\nor\n``` html\n<hr divider-type=\"primary\">\n```\n\nor even\n``` html\n<hr>\n```\n\n## Attributes\n\n### divider-type\nThe divider type can be set by the user on the BE and it defines the style of the divider element.\n\nPossible values are `background`, `primary`, `secondary` and `grey`",
+          "summary": "# divider The divider (or the `hr`) provides a thematic break block to be used between par..."
+        }
+      }
+    }
+  }
+}

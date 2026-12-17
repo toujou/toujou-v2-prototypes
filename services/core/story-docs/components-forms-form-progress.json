@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-forms-form-progress": {
+      "id": "components-forms-form-progress",
+      "name": "Form Progress",
+      "path": "./src/stories/02-elements/form/90.progress.stories.ts",
+      "stories": {
+        "components-forms-form-progress--form-progress": {
+          "id": "components-forms-form-progress--form-progress",
+          "name": "Form Progress",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

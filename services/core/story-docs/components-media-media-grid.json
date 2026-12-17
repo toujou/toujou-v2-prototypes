@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-media-media-grid": {
+      "id": "components-media-media-grid",
+      "name": "Media Grid",
+      "path": "./src/stories/02-elements/media-grid/media-grid.stories.ts",
+      "stories": {
+        "components-media-media-grid--media-grid": {
+          "id": "components-media-media-grid--media-grid",
+          "name": "Media Grid",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

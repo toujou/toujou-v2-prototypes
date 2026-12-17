@@ -1,0 +1,2723 @@
+{
+  "v": 1,
+  "components": {
+    "components-a11yinfo": {
+      "id": "components-a11yinfo",
+      "name": "components-a11yinfo",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-a11yinfo.json#/components/components-a11yinfo"
+      },
+      "docs": {
+        "components-a11yinfo--docs": {
+          "id": "components-a11yinfo--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-a11yinfo.json#/components/components-a11yinfo/docs/components-a11yinfo--docs"
+          },
+          "summary": "# A11y-info The a11y-info component is a non-intrusive accessibility help panel intended f..."
+        }
+      }
+    },
+    "components-accordion-details": {
+      "id": "components-accordion-details",
+      "name": "components-accordion-details",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-accordion-details.json#/components/components-accordion-details"
+      },
+      "docs": {
+        "components-accordion-details--docs": {
+          "id": "components-accordion-details--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-accordion-details.json#/components/components-accordion-details/docs/components-accordion-details--docs"
+          },
+          "summary": "# &lt;toujou-details&gt; The `` renders a default html `` element. ## Markup example ```ht..."
+        }
+      }
+    },
+    "components-accordion-details-accordion": {
+      "id": "components-accordion-details-accordion",
+      "name": "components-accordion-details-accordion",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-accordion-details-accordion.json#/components/components-accordion-details-accordion"
+      },
+      "docs": {
+        "components-accordion-details-accordion--docs": {
+          "id": "components-accordion-details-accordion--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-accordion-details-accordion.json#/components/components-accordion-details-accordion/docs/components-accordion-details-accordion--docs"
+          },
+          "summary": "# &lt;toujou-details&gt; The `` renders an accordion element consisting of multiple `` ele..."
+        }
+      }
+    },
+    "components-accordion-details-accordion-with-text": {
+      "id": "components-accordion-details-accordion-with-text",
+      "name": "components-accordion-details-accordion-with-text",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-accordion-details-accordion-with-text.json#/components/components-accordion-details-accordion-with-text"
+      }
+    },
+    "components-additional-info": {
+      "id": "components-additional-info",
+      "name": "components-additional-info",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-additional-info.json#/components/components-additional-info"
+      },
+      "docs": {
+        "components-additional-info--docs": {
+          "id": "components-additional-info--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-additional-info.json#/components/components-additional-info/docs/components-additional-info--docs"
+          },
+          "summary": "# Additional-info Additional information element used on several other components, for ins..."
+        }
+      }
+    },
+    "components-alert": {
+      "id": "components-alert",
+      "name": "components-alert",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-alert.json#/components/components-alert"
+      },
+      "docs": {
+        "components-alert--docs": {
+          "id": "components-alert--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-alert.json#/components/components-alert/docs/components-alert--docs"
+          },
+          "summary": "# Toujou Alert The `` is a custom element that renders a alert element to the page. ## Mar..."
+        }
+      }
+    },
+    "components-average-rating": {
+      "id": "components-average-rating",
+      "name": "components-average-rating",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-average-rating.json#/components/components-average-rating"
+      },
+      "docs": {
+        "components-average-rating--docs": {
+          "id": "components-average-rating--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-average-rating.json#/components/components-average-rating/docs/components-average-rating--docs"
+          },
+          "summary": "# Rating-stars The average-rating element shows the average value of the selected reviews ..."
+        }
+      }
+    },
+    "components-blockquote-blockquote": {
+      "id": "components-blockquote-blockquote",
+      "name": "components-blockquote-blockquote",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-blockquote-blockquote.json#/components/components-blockquote-blockquote"
+      },
+      "docs": {
+        "components-blockquote-blockquote--docs": {
+          "id": "components-blockquote-blockquote--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-blockquote-blockquote.json#/components/components-blockquote-blockquote/docs/components-blockquote-blockquote--docs"
+          },
+          "summary": "# &lt;toujou-blockquote&gt; The `` is a custom element that renders a blockquote element t..."
+        }
+      }
+    },
+    "components-blockquote-blockquote-tag": {
+      "id": "components-blockquote-blockquote-tag",
+      "name": "components-blockquote-blockquote-tag",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-blockquote-blockquote-tag.json#/components/components-blockquote-blockquote-tag"
+      },
+      "docs": {
+        "components-blockquote-blockquote-tag--docs": {
+          "id": "components-blockquote-blockquote-tag--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-blockquote-blockquote-tag.json#/components/components-blockquote-blockquote-tag/docs/components-blockquote-blockquote-tag--docs"
+          },
+          "summary": "# &lt;blockquote&gt; The `` is added when the user uses the \"Blockquote\" content element f..."
+        }
+      }
+    },
+    "components-blockquote-blockquote-with-text": {
+      "id": "components-blockquote-blockquote-with-text",
+      "name": "components-blockquote-blockquote-with-text",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-blockquote-blockquote-with-text.json#/components/components-blockquote-blockquote-with-text"
+      }
+    },
+    "components-blockquote-toujou-blockquote-grid": {
+      "id": "components-blockquote-toujou-blockquote-grid",
+      "name": "components-blockquote-toujou-blockquote-grid",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-blockquote-toujou-blockquote-grid.json#/components/components-blockquote-toujou-blockquote-grid"
+      },
+      "docs": {
+        "components-blockquote-toujou-blockquote-grid--docs": {
+          "id": "components-blockquote-toujou-blockquote-grid--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-blockquote-toujou-blockquote-grid.json#/components/components-blockquote-toujou-blockquote-grid/docs/components-blockquote-toujou-blockquote-grid--docs"
+          },
+          "summary": "# &lt;toujou-blockquote-grid&gt; The `` is a custom element that renders a grid with `` el..."
+        }
+      }
+    },
+    "components-blog-plugin-archive": {
+      "id": "components-blog-plugin-archive",
+      "name": "components-blog-plugin-archive",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-blog-plugin-archive.json#/components/components-blog-plugin-archive"
+      }
+    },
+    "components-blog-plugin-authors": {
+      "id": "components-blog-plugin-authors",
+      "name": "components-blog-plugin-authors",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-blog-plugin-authors.json#/components/components-blog-plugin-authors"
+      },
+      "docs": {
+        "components-blog-plugin-authors--docs": {
+          "id": "components-blog-plugin-authors--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-blog-plugin-authors.json#/components/components-blog-plugin-authors/docs/components-blog-plugin-authors--docs"
+          },
+          "summary": "# Blog plugin - authors The blog plugin is available as a content element on the BE. It ca..."
+        }
+      }
+    },
+    "components-blog-plugin-categories": {
+      "id": "components-blog-plugin-categories",
+      "name": "components-blog-plugin-categories",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-blog-plugin-categories.json#/components/components-blog-plugin-categories"
+      }
+    },
+    "components-blog-plugin-footer": {
+      "id": "components-blog-plugin-footer",
+      "name": "components-blog-plugin-footer",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-blog-plugin-footer.json#/components/components-blog-plugin-footer"
+      }
+    },
+    "components-blog-plugin-header": {
+      "id": "components-blog-plugin-header",
+      "name": "components-blog-plugin-header",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-blog-plugin-header.json#/components/components-blog-plugin-header"
+      }
+    },
+    "components-blog-plugin-post-meta": {
+      "id": "components-blog-plugin-post-meta",
+      "name": "components-blog-plugin-post-meta",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-blog-plugin-post-meta.json#/components/components-blog-plugin-post-meta"
+      }
+    },
+    "components-blog-plugin-posts-list": {
+      "id": "components-blog-plugin-posts-list",
+      "name": "components-blog-plugin-posts-list",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-blog-plugin-posts-list.json#/components/components-blog-plugin-posts-list"
+      }
+    },
+    "components-blog-plugin-sidebar": {
+      "id": "components-blog-plugin-sidebar",
+      "name": "components-blog-plugin-sidebar",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-blog-plugin-sidebar.json#/components/components-blog-plugin-sidebar"
+      }
+    },
+    "components-blog-plugin-tags": {
+      "id": "components-blog-plugin-tags",
+      "name": "components-blog-plugin-tags",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-blog-plugin-tags.json#/components/components-blog-plugin-tags"
+      }
+    },
+    "components-breadcrumb": {
+      "id": "components-breadcrumb",
+      "name": "components-breadcrumb",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-breadcrumb.json#/components/components-breadcrumb"
+      },
+      "docs": {
+        "components-breadcrumb--docs": {
+          "id": "components-breadcrumb--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-breadcrumb.json#/components/components-breadcrumb/docs/components-breadcrumb--docs"
+          },
+          "summary": "# &lt;toujou-breadcrumb&gt; The `` is a custom element that renders a breadcrumb navigatio..."
+        }
+      }
+    },
+    "components-button-button": {
+      "id": "components-button-button",
+      "name": "components-button-button",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-button-button.json#/components/components-button-button"
+      },
+      "docs": {
+        "components-button-button--docs": {
+          "id": "components-button-button--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-button-button.json#/components/components-button-button/docs/components-button-button--docs"
+          },
+          "summary": "# &lt;toujou-button&gt; The `` is a simple custom element that allows us to render an icon..."
+        }
+      }
+    },
+    "components-button-old-buttons": {
+      "id": "components-button-old-buttons",
+      "name": "components-button-old-buttons",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-button-old-buttons.json#/components/components-button-old-buttons"
+      }
+    },
+    "components-calendar-pages": {
+      "id": "components-calendar-pages",
+      "name": "components-calendar-pages",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-calendar-pages.json#/components/components-calendar-pages"
+      },
+      "docs": {
+        "components-calendar-pages--docs": {
+          "id": "components-calendar-pages--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-calendar-pages.json#/components/components-calendar-pages/docs/components-calendar-pages--docs"
+          },
+          "summary": "# Calendar-pages Show 1 or 2 date / time elements in a \"calendar page\" optic. It is used o..."
+        }
+      }
+    },
+    "components-chapter": {
+      "id": "components-chapter",
+      "name": "components-chapter",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-chapter.json#/components/components-chapter"
+      },
+      "docs": {
+        "components-chapter--docs": {
+          "id": "components-chapter--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-chapter.json#/components/components-chapter/docs/components-chapter--docs"
+          },
+          "summary": "# Chapter The chapter content element renders a `section`, which helps us separate the pag..."
+        }
+      }
+    },
+    "components-chip": {
+      "id": "components-chip",
+      "name": "components-chip",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-chip.json#/components/components-chip"
+      },
+      "docs": {
+        "components-chip--docs": {
+          "id": "components-chip--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-chip.json#/components/components-chip/docs/components-chip--docs"
+          },
+          "summary": "# &lt;toujou-chip&gt; The `` is simple chip element which allows us to render a small piec..."
+        }
+      }
+    },
+    "components-clampedcontent": {
+      "id": "components-clampedcontent",
+      "name": "components-clampedcontent",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-clampedcontent.json#/components/components-clampedcontent"
+      }
+    },
+    "components-code-block": {
+      "id": "components-code-block",
+      "name": "components-code-block",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-code-block.json#/components/components-code-block"
+      },
+      "docs": {
+        "components-code-block--docs": {
+          "id": "components-code-block--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-code-block.json#/components/components-code-block/docs/components-code-block--docs"
+          },
+          "summary": "# Code block The code block is a content element that can be added to any page to display ..."
+        }
+      }
+    },
+    "components-collectioncards-card-accommodation": {
+      "id": "components-collectioncards-card-accommodation",
+      "name": "components-collectioncards-card-accommodation",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-collectioncards-card-accommodation.json#/components/components-collectioncards-card-accommodation"
+      }
+    },
+    "components-collectioncards-card-blog": {
+      "id": "components-collectioncards-card-blog",
+      "name": "components-collectioncards-card-blog",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-collectioncards-card-blog.json#/components/components-collectioncards-card-blog"
+      }
+    },
+    "components-collectioncards-card-default": {
+      "id": "components-collectioncards-card-default",
+      "name": "components-collectioncards-card-default",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-collectioncards-card-default.json#/components/components-collectioncards-card-default"
+      },
+      "docs": {
+        "components-collectioncards-card-default--docs": {
+          "id": "components-collectioncards-card-default--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-collectioncards-card-default.json#/components/components-collectioncards-card-default/docs/components-collectioncards-card-default--docs"
+          },
+          "summary": "# &lt;toujou-collection-item&gt; The `` is a custom element that renders a page as a card ..."
+        }
+      }
+    },
+    "components-collectioncards-card-destination-one-event": {
+      "id": "components-collectioncards-card-destination-one-event",
+      "name": "components-collectioncards-card-destination-one-event",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-collectioncards-card-destination-one-event.json#/components/components-collectioncards-card-destination-one-event"
+      }
+    },
+    "components-collectioncards-card-destination-one-gastro": {
+      "id": "components-collectioncards-card-destination-one-gastro",
+      "name": "components-collectioncards-card-destination-one-gastro",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-collectioncards-card-destination-one-gastro.json#/components/components-collectioncards-card-destination-one-gastro"
+      }
+    },
+    "components-collectioncards-card-destination-one-hotel": {
+      "id": "components-collectioncards-card-destination-one-hotel",
+      "name": "components-collectioncards-card-destination-one-hotel",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-collectioncards-card-destination-one-hotel.json#/components/components-collectioncards-card-destination-one-hotel"
+      }
+    },
+    "components-collectioncards-card-destination-one-package": {
+      "id": "components-collectioncards-card-destination-one-package",
+      "name": "components-collectioncards-card-destination-one-package",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-collectioncards-card-destination-one-package.json#/components/components-collectioncards-card-destination-one-package"
+      }
+    },
+    "components-collectioncards-card-destination-one-poi": {
+      "id": "components-collectioncards-card-destination-one-poi",
+      "name": "components-collectioncards-card-destination-one-poi",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-collectioncards-card-destination-one-poi.json#/components/components-collectioncards-card-destination-one-poi"
+      }
+    },
+    "components-collectioncards-card-destination-one-tour": {
+      "id": "components-collectioncards-card-destination-one-tour",
+      "name": "components-collectioncards-card-destination-one-tour",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-collectioncards-card-destination-one-tour.json#/components/components-collectioncards-card-destination-one-tour"
+      }
+    },
+    "components-collectioncards-card-event": {
+      "id": "components-collectioncards-card-event",
+      "name": "components-collectioncards-card-event",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-collectioncards-card-event.json#/components/components-collectioncards-card-event"
+      }
+    },
+    "components-collectioncards-card-external-link": {
+      "id": "components-collectioncards-card-external-link",
+      "name": "components-collectioncards-card-external-link",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-collectioncards-card-external-link.json#/components/components-collectioncards-card-external-link"
+      }
+    },
+    "components-collectioncards-card-job": {
+      "id": "components-collectioncards-card-job",
+      "name": "components-collectioncards-card-job",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-collectioncards-card-job.json#/components/components-collectioncards-card-job"
+      }
+    },
+    "components-collectioncards-card-mvk-event": {
+      "id": "components-collectioncards-card-mvk-event",
+      "name": "components-collectioncards-card-mvk-event",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-collectioncards-card-mvk-event.json#/components/components-collectioncards-card-mvk-event"
+      }
+    },
+    "components-collectioncards-card-organization": {
+      "id": "components-collectioncards-card-organization",
+      "name": "components-collectioncards-card-organization",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-collectioncards-card-organization.json#/components/components-collectioncards-card-organization"
+      }
+    },
+    "components-collectioncards-card-person": {
+      "id": "components-collectioncards-card-person",
+      "name": "components-collectioncards-card-person",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-collectioncards-card-person.json#/components/components-collectioncards-card-person"
+      }
+    },
+    "components-collectioncards-card-product": {
+      "id": "components-collectioncards-card-product",
+      "name": "components-collectioncards-card-product",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-collectioncards-card-product.json#/components/components-collectioncards-card-product"
+      }
+    },
+    "components-collectioncards-card-trip": {
+      "id": "components-collectioncards-card-trip",
+      "name": "components-collectioncards-card-trip",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-collectioncards-card-trip.json#/components/components-collectioncards-card-trip"
+      }
+    },
+    "components-collectioncards-collection-slider": {
+      "id": "components-collectioncards-collection-slider",
+      "name": "components-collectioncards-collection-slider",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-collectioncards-collection-slider.json#/components/components-collectioncards-collection-slider"
+      }
+    },
+    "components-collectionimagecards-image-card-default": {
+      "id": "components-collectionimagecards-image-card-default",
+      "name": "components-collectionimagecards-image-card-default",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-collectionimagecards-image-card-default.json#/components/components-collectionimagecards-image-card-default"
+      }
+    },
+    "components-collectionimagecards-image-card-slider": {
+      "id": "components-collectionimagecards-image-card-slider",
+      "name": "components-collectionimagecards-image-card-slider",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-collectionimagecards-image-card-slider.json#/components/components-collectionimagecards-image-card-slider"
+      }
+    },
+    "components-collectionlists-list-item-accommodation": {
+      "id": "components-collectionlists-list-item-accommodation",
+      "name": "components-collectionlists-list-item-accommodation",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-collectionlists-list-item-accommodation.json#/components/components-collectionlists-list-item-accommodation"
+      }
+    },
+    "components-collectionlists-list-item-blog": {
+      "id": "components-collectionlists-list-item-blog",
+      "name": "components-collectionlists-list-item-blog",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-collectionlists-list-item-blog.json#/components/components-collectionlists-list-item-blog"
+      }
+    },
+    "components-collectionlists-list-item-default": {
+      "id": "components-collectionlists-list-item-default",
+      "name": "components-collectionlists-list-item-default",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-collectionlists-list-item-default.json#/components/components-collectionlists-list-item-default"
+      }
+    },
+    "components-collectionlists-list-item-destination-one-event": {
+      "id": "components-collectionlists-list-item-destination-one-event",
+      "name": "components-collectionlists-list-item-destination-one-event",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-collectionlists-list-item-destination-one-event.json#/components/components-collectionlists-list-item-destination-one-event"
+      }
+    },
+    "components-collectionlists-list-item-destination-one-gastro": {
+      "id": "components-collectionlists-list-item-destination-one-gastro",
+      "name": "components-collectionlists-list-item-destination-one-gastro",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-collectionlists-list-item-destination-one-gastro.json#/components/components-collectionlists-list-item-destination-one-gastro"
+      }
+    },
+    "components-collectionlists-list-item-destination-one-hotel": {
+      "id": "components-collectionlists-list-item-destination-one-hotel",
+      "name": "components-collectionlists-list-item-destination-one-hotel",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-collectionlists-list-item-destination-one-hotel.json#/components/components-collectionlists-list-item-destination-one-hotel"
+      }
+    },
+    "components-collectionlists-list-item-destination-one-package": {
+      "id": "components-collectionlists-list-item-destination-one-package",
+      "name": "components-collectionlists-list-item-destination-one-package",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-collectionlists-list-item-destination-one-package.json#/components/components-collectionlists-list-item-destination-one-package"
+      }
+    },
+    "components-collectionlists-list-item-destination-one-poi": {
+      "id": "components-collectionlists-list-item-destination-one-poi",
+      "name": "components-collectionlists-list-item-destination-one-poi",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-collectionlists-list-item-destination-one-poi.json#/components/components-collectionlists-list-item-destination-one-poi"
+      }
+    },
+    "components-collectionlists-list-item-destination-one-tour": {
+      "id": "components-collectionlists-list-item-destination-one-tour",
+      "name": "components-collectionlists-list-item-destination-one-tour",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-collectionlists-list-item-destination-one-tour.json#/components/components-collectionlists-list-item-destination-one-tour"
+      }
+    },
+    "components-collectionlists-list-item-event": {
+      "id": "components-collectionlists-list-item-event",
+      "name": "components-collectionlists-list-item-event",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-collectionlists-list-item-event.json#/components/components-collectionlists-list-item-event"
+      }
+    },
+    "components-collectionlists-list-item-external-page": {
+      "id": "components-collectionlists-list-item-external-page",
+      "name": "components-collectionlists-list-item-external-page",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-collectionlists-list-item-external-page.json#/components/components-collectionlists-list-item-external-page"
+      }
+    },
+    "components-collectionlists-list-item-job": {
+      "id": "components-collectionlists-list-item-job",
+      "name": "components-collectionlists-list-item-job",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-collectionlists-list-item-job.json#/components/components-collectionlists-list-item-job"
+      }
+    },
+    "components-collectionlists-list-item-mvk-event": {
+      "id": "components-collectionlists-list-item-mvk-event",
+      "name": "components-collectionlists-list-item-mvk-event",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-collectionlists-list-item-mvk-event.json#/components/components-collectionlists-list-item-mvk-event"
+      }
+    },
+    "components-collectionlists-list-item-organization": {
+      "id": "components-collectionlists-list-item-organization",
+      "name": "components-collectionlists-list-item-organization",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-collectionlists-list-item-organization.json#/components/components-collectionlists-list-item-organization"
+      }
+    },
+    "components-collectionlists-list-item-person": {
+      "id": "components-collectionlists-list-item-person",
+      "name": "components-collectionlists-list-item-person",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-collectionlists-list-item-person.json#/components/components-collectionlists-list-item-person"
+      }
+    },
+    "components-collectionlists-list-item-product": {
+      "id": "components-collectionlists-list-item-product",
+      "name": "components-collectionlists-list-item-product",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-collectionlists-list-item-product.json#/components/components-collectionlists-list-item-product"
+      }
+    },
+    "components-collectionlists-list-item-trip": {
+      "id": "components-collectionlists-list-item-trip",
+      "name": "components-collectionlists-list-item-trip",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-collectionlists-list-item-trip.json#/components/components-collectionlists-list-item-trip"
+      }
+    },
+    "components-consent-consent-configuration": {
+      "id": "components-consent-consent-configuration",
+      "name": "components-consent-consent-configuration",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-consent-consent-configuration.json#/components/components-consent-consent-configuration"
+      }
+    },
+    "components-consent-consent-widget": {
+      "id": "components-consent-consent-widget",
+      "name": "components-consent-consent-widget",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-consent-consent-widget.json#/components/components-consent-consent-widget"
+      },
+      "docs": {
+        "components-consent-consent-widget--docs": {
+          "id": "components-consent-consent-widget--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-consent-consent-widget.json#/components/components-consent-consent-widget/docs/components-consent-consent-widget--docs"
+          },
+          "summary": "# Consent The consent element allows us to define the allowed cookies and external consent..."
+        }
+      }
+    },
+    "components-contact-dialog": {
+      "id": "components-contact-dialog",
+      "name": "components-contact-dialog",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-contact-dialog.json#/components/components-contact-dialog"
+      },
+      "docs": {
+        "components-contact-dialog--docs": {
+          "id": "components-contact-dialog--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-contact-dialog.json#/components/components-contact-dialog/docs/components-contact-dialog--docs"
+          },
+          "summary": "# contact box The contact box is and element that displays the contact information and is ..."
+        }
+      }
+    },
+    "components-content-card-content-card-with-text": {
+      "id": "components-content-card-content-card-with-text",
+      "name": "components-content-card-content-card-with-text",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-content-card-content-card-with-text.json#/components/components-content-card-content-card-with-text"
+      },
+      "docs": {
+        "components-content-card-content-card-with-text--docs": {
+          "id": "components-content-card-content-card-with-text--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-content-card-content-card-with-text.json#/components/components-content-card-content-card-with-text/docs/components-content-card-content-card-with-text--docs"
+          },
+          "summary": "# Content card with text The `content card with text` (either right or left) can be added ..."
+        }
+      }
+    },
+    "components-content-card-horizontal-content-card": {
+      "id": "components-content-card-horizontal-content-card",
+      "name": "components-content-card-horizontal-content-card",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-content-card-horizontal-content-card.json#/components/components-content-card-horizontal-content-card"
+      }
+    },
+    "components-content-card-vertical-content-card": {
+      "id": "components-content-card-vertical-content-card",
+      "name": "components-content-card-vertical-content-card",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-content-card-vertical-content-card.json#/components/components-content-card-vertical-content-card"
+      },
+      "docs": {
+        "components-content-card-vertical-content-card--docs": {
+          "id": "components-content-card-vertical-content-card--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-content-card-vertical-content-card.json#/components/components-content-card-vertical-content-card/docs/components-content-card-vertical-content-card--docs"
+          },
+          "summary": "# &lt;toujou-content-card&gt; The `` is a simple element that renders an content card on t..."
+        }
+      }
+    },
+    "components-countdown": {
+      "id": "components-countdown",
+      "name": "components-countdown",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-countdown.json#/components/components-countdown"
+      },
+      "docs": {
+        "components-countdown--docs": {
+          "id": "components-countdown--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-countdown.json#/components/components-countdown/docs/components-countdown--docs"
+          },
+          "summary": "# countdown"
+        }
+      }
+    },
+    "components-counter": {
+      "id": "components-counter",
+      "name": "components-counter",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-counter.json#/components/components-counter"
+      },
+      "docs": {
+        "components-counter--docs": {
+          "id": "components-counter--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-counter.json#/components/components-counter/docs/components-counter--docs"
+          },
+          "summary": "# &lt;toujou-counter&gt; The `` is a custom element animates a number counting up / down. ..."
+        }
+      }
+    },
+    "components-cover-slider": {
+      "id": "components-cover-slider",
+      "name": "components-cover-slider",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-cover-slider.json#/components/components-cover-slider"
+      },
+      "docs": {
+        "components-cover-slider--docs": {
+          "id": "components-cover-slider--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-cover-slider.json#/components/components-cover-slider/docs/components-cover-slider--docs"
+          },
+          "summary": "# Imagecard cover slider The imagecard cover slider show 9 / 16 image cards on a fullwidth..."
+        }
+      }
+    },
+    "components-divider": {
+      "id": "components-divider",
+      "name": "components-divider",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-divider.json#/components/components-divider"
+      },
+      "docs": {
+        "components-divider--docs": {
+          "id": "components-divider--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-divider.json#/components/components-divider/docs/components-divider--docs"
+          },
+          "summary": "# divider The divider (or the `hr`) provides a thematic break block to be used between par..."
+        }
+      }
+    },
+    "components-estimatedreadingtime": {
+      "id": "components-estimatedreadingtime",
+      "name": "components-estimatedreadingtime",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-estimatedreadingtime.json#/components/components-estimatedreadingtime"
+      },
+      "docs": {
+        "components-estimatedreadingtime--docs": {
+          "id": "components-estimatedreadingtime--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-estimatedreadingtime.json#/components/components-estimatedreadingtime/docs/components-estimatedreadingtime--docs"
+          },
+          "summary": "# Estimated reading time The `toujou-estimated-reading-time` is an element that estimated ..."
+        }
+      }
+    },
+    "components-eventschedule": {
+      "id": "components-eventschedule",
+      "name": "components-eventschedule",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-eventschedule.json#/components/components-eventschedule"
+      },
+      "docs": {
+        "components-eventschedule--docs": {
+          "id": "components-eventschedule--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-eventschedule.json#/components/components-eventschedule/docs/components-eventschedule--docs"
+          },
+          "summary": "# Event schedule The event schedule element renders event-schedule-card element inside a c..."
+        }
+      }
+    },
+    "components-eventtable": {
+      "id": "components-eventtable",
+      "name": "components-eventtable",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-eventtable.json#/components/components-eventtable"
+      },
+      "docs": {
+        "components-eventtable--docs": {
+          "id": "components-eventtable--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-eventtable.json#/components/components-eventtable/docs/components-eventtable--docs"
+          },
+          "summary": "# Event table The event table element renders a simple list of events showing a list item ..."
+        }
+      }
+    },
+    "components-exit-warning": {
+      "id": "components-exit-warning",
+      "name": "components-exit-warning",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-exit-warning.json#/components/components-exit-warning"
+      },
+      "docs": {
+        "components-exit-warning--docs": {
+          "id": "components-exit-warning--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-exit-warning.json#/components/components-exit-warning/docs/components-exit-warning--docs"
+          },
+          "summary": "# Exit warning The link must have the `toujou-exit-warning` attribute: ```html Link ``` an..."
+        }
+      }
+    },
+    "components-favorites-list": {
+      "id": "components-favorites-list",
+      "name": "components-favorites-list",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-favorites-list.json#/components/components-favorites-list"
+      },
+      "docs": {
+        "components-favorites-list--docs": {
+          "id": "components-favorites-list--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-favorites-list.json#/components/components-favorites-list/docs/components-favorites-list--docs"
+          },
+          "summary": "# Favorites-list"
+        }
+      }
+    },
+    "components-felogin-forgot-password": {
+      "id": "components-felogin-forgot-password",
+      "name": "components-felogin-forgot-password",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-felogin-forgot-password.json#/components/components-felogin-forgot-password"
+      }
+    },
+    "components-felogin-login": {
+      "id": "components-felogin-login",
+      "name": "components-felogin-login",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-felogin-login.json#/components/components-felogin-login"
+      },
+      "docs": {
+        "components-felogin-login--docs": {
+          "id": "components-felogin-login--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-felogin-login.json#/components/components-felogin-login/docs/components-felogin-login--docs"
+          },
+          "summary": "# Felogin"
+        }
+      }
+    },
+    "components-file-downloads": {
+      "id": "components-file-downloads",
+      "name": "components-file-downloads",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-file-downloads.json#/components/components-file-downloads"
+      }
+    },
+    "components-footer": {
+      "id": "components-footer",
+      "name": "components-footer",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-footer.json#/components/components-footer"
+      },
+      "docs": {
+        "components-footer--docs": {
+          "id": "components-footer--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-footer.json#/components/components-footer/docs/components-footer--docs"
+          },
+          "summary": "# footer The default footer element render 4 columns: - logo - Service navigation - Footer..."
+        }
+      }
+    },
+    "components-footer-layouts": {
+      "id": "components-footer-layouts",
+      "name": "components-footer-layouts",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-footer-layouts.json#/components/components-footer-layouts"
+      },
+      "docs": {
+        "components-footer-layouts--docs": {
+          "id": "components-footer-layouts--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-footer-layouts.json#/components/components-footer-layouts/docs/components-footer-layouts--docs"
+          },
+          "summary": "# footer layouts Element to render the different footer layout options available on the Ba..."
+        }
+      }
+    },
+    "components-forms-all-inputs": {
+      "id": "components-forms-all-inputs",
+      "name": "components-forms-all-inputs",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-forms-all-inputs.json#/components/components-forms-all-inputs"
+      }
+    },
+    "components-forms-checkbox-inputs": {
+      "id": "components-forms-checkbox-inputs",
+      "name": "components-forms-checkbox-inputs",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-forms-checkbox-inputs.json#/components/components-forms-checkbox-inputs"
+      }
+    },
+    "components-forms-date": {
+      "id": "components-forms-date",
+      "name": "components-forms-date",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-forms-date.json#/components/components-forms-date"
+      }
+    },
+    "components-forms-date-picker": {
+      "id": "components-forms-date-picker",
+      "name": "components-forms-date-picker",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-forms-date-picker.json#/components/components-forms-date-picker"
+      }
+    },
+    "components-forms-fieldset": {
+      "id": "components-forms-fieldset",
+      "name": "components-forms-fieldset",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-forms-fieldset.json#/components/components-forms-fieldset"
+      }
+    },
+    "components-forms-file-inputs": {
+      "id": "components-forms-file-inputs",
+      "name": "components-forms-file-inputs",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-forms-file-inputs.json#/components/components-forms-file-inputs"
+      }
+    },
+    "components-forms-form-grid": {
+      "id": "components-forms-form-grid",
+      "name": "components-forms-form-grid",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-forms-form-grid.json#/components/components-forms-form-grid"
+      }
+    },
+    "components-forms-form-navigation": {
+      "id": "components-forms-form-navigation",
+      "name": "components-forms-form-navigation",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-forms-form-navigation.json#/components/components-forms-form-navigation"
+      }
+    },
+    "components-forms-form-progress": {
+      "id": "components-forms-form-progress",
+      "name": "components-forms-form-progress",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-forms-form-progress.json#/components/components-forms-form-progress"
+      }
+    },
+    "components-forms-form-summary": {
+      "id": "components-forms-form-summary",
+      "name": "components-forms-form-summary",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-forms-form-summary.json#/components/components-forms-form-summary"
+      }
+    },
+    "components-forms-other-inputs": {
+      "id": "components-forms-other-inputs",
+      "name": "components-forms-other-inputs",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-forms-other-inputs.json#/components/components-forms-other-inputs"
+      }
+    },
+    "components-forms-password-input": {
+      "id": "components-forms-password-input",
+      "name": "components-forms-password-input",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-forms-password-input.json#/components/components-forms-password-input"
+      }
+    },
+    "components-forms-radio-inputs": {
+      "id": "components-forms-radio-inputs",
+      "name": "components-forms-radio-inputs",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-forms-radio-inputs.json#/components/components-forms-radio-inputs"
+      }
+    },
+    "components-forms-rating-radios": {
+      "id": "components-forms-rating-radios",
+      "name": "components-forms-rating-radios",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-forms-rating-radios.json#/components/components-forms-rating-radios"
+      }
+    },
+    "components-forms-required": {
+      "id": "components-forms-required",
+      "name": "components-forms-required",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-forms-required.json#/components/components-forms-required"
+      }
+    },
+    "components-forms-select-input": {
+      "id": "components-forms-select-input",
+      "name": "components-forms-select-input",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-forms-select-input.json#/components/components-forms-select-input"
+      }
+    },
+    "components-forms-submit": {
+      "id": "components-forms-submit",
+      "name": "components-forms-submit",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-forms-submit.json#/components/components-forms-submit"
+      }
+    },
+    "components-forms-text-inputs": {
+      "id": "components-forms-text-inputs",
+      "name": "components-forms-text-inputs",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-forms-text-inputs.json#/components/components-forms-text-inputs"
+      },
+      "docs": {
+        "components-forms-text-inputs--docs": {
+          "id": "components-forms-text-inputs--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-forms-text-inputs.json#/components/components-forms-text-inputs/docs/components-forms-text-inputs--docs"
+          },
+          "summary": "# &lt;toujou-form&gt; The toujou form element (with the class `toujou-form`) render form a..."
+        }
+      }
+    },
+    "components-forms-textarea-inputs": {
+      "id": "components-forms-textarea-inputs",
+      "name": "components-forms-textarea-inputs",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-forms-textarea-inputs.json#/components/components-forms-textarea-inputs"
+      }
+    },
+    "components-forms-toggle-inputs": {
+      "id": "components-forms-toggle-inputs",
+      "name": "components-forms-toggle-inputs",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-forms-toggle-inputs.json#/components/components-forms-toggle-inputs"
+      }
+    },
+    "components-grid": {
+      "id": "components-grid",
+      "name": "components-grid",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-grid.json#/components/components-grid"
+      },
+      "docs": {
+        "components-grid--docs": {
+          "id": "components-grid--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-grid.json#/components/components-grid/docs/components-grid--docs"
+          },
+          "summary": "# &lt;toujou-grid&gt; The `` is a custom element to help us place content on the page. It ..."
+        }
+      }
+    },
+    "components-header-header": {
+      "id": "components-header-header",
+      "name": "components-header-header",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-header-header.json#/components/components-header-header"
+      },
+      "docs": {
+        "components-header-header--docs": {
+          "id": "components-header-header--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-header-header.json#/components/components-header-header/docs/components-header-header--docs"
+          },
+          "summary": "# Header element The header element render a `` element with an image and header content o..."
+        }
+      }
+    },
+    "components-header-header-slider": {
+      "id": "components-header-header-slider",
+      "name": "components-header-header-slider",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-header-header-slider.json#/components/components-header-header-slider"
+      },
+      "docs": {
+        "components-header-header-slider--docs": {
+          "id": "components-header-header-slider--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-header-header-slider.json#/components/components-header-header-slider/docs/components-header-header-slider--docs"
+          },
+          "summary": "# Header slider element The header slider render a slider with image and text content on t..."
+        }
+      }
+    },
+    "components-header-header-teaser": {
+      "id": "components-header-header-teaser",
+      "name": "components-header-header-teaser",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-header-header-teaser.json#/components/components-header-header-teaser"
+      }
+    },
+    "components-header-header-three-to-one": {
+      "id": "components-header-header-three-to-one",
+      "name": "components-header-header-three-to-one",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-header-header-three-to-one.json#/components/components-header-header-three-to-one"
+      },
+      "docs": {
+        "components-header-header-three-to-one--docs": {
+          "id": "components-header-header-three-to-one--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-header-header-three-to-one.json#/components/components-header-header-three-to-one/docs/components-header-header-three-to-one--docs"
+          },
+          "summary": "# Header 3-1 Header element in a 3 to 1 format ## Markup example ```html This is a headlin..."
+        }
+      }
+    },
+    "components-header-header-video": {
+      "id": "components-header-header-video",
+      "name": "components-header-header-video",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-header-header-video.json#/components/components-header-header-video"
+      }
+    },
+    "components-header-with-searchbar": {
+      "id": "components-header-with-searchbar",
+      "name": "components-header-with-searchbar",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-header-with-searchbar.json#/components/components-header-with-searchbar"
+      }
+    },
+    "components-header-with-searchcard": {
+      "id": "components-header-with-searchcard",
+      "name": "components-header-with-searchcard",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-header-with-searchcard.json#/components/components-header-with-searchcard"
+      }
+    },
+    "components-headlines": {
+      "id": "components-headlines",
+      "name": "components-headlines",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-headlines.json#/components/components-headlines"
+      },
+      "docs": {
+        "components-headlines--docs": {
+          "id": "components-headlines--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-headlines.json#/components/components-headlines/docs/components-headlines--docs"
+          },
+          "summary": "# Headlines Different headline elements that can be used ## Markup example ```html This is..."
+        }
+      }
+    },
+    "components-html": {
+      "id": "components-html",
+      "name": "components-html",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-html.json#/components/components-html"
+      },
+      "docs": {
+        "components-html--docs": {
+          "id": "components-html--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-html.json#/components/components-html/docs/components-html--docs"
+          },
+          "summary": "# HTML The HTML element allows users to add their own custom html to the page. You can add..."
+        }
+      }
+    },
+    "components-html-with-text": {
+      "id": "components-html-with-text",
+      "name": "components-html-with-text",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-html-with-text.json#/components/components-html-with-text"
+      },
+      "docs": {
+        "components-html-with-text--docs": {
+          "id": "components-html-with-text--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-html-with-text.json#/components/components-html-with-text/docs/components-html-with-text--docs"
+          },
+          "summary": "# HTML with text The \"HTML with text\" elements allow the user to render custom html alongs..."
+        }
+      }
+    },
+    "components-icons": {
+      "id": "components-icons",
+      "name": "components-icons",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-icons.json#/components/components-icons"
+      },
+      "docs": {
+        "components-icons--docs": {
+          "id": "components-icons--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-icons.json#/components/components-icons/docs/components-icons--docs"
+          },
+          "summary": "# &lt;toujou-icon&gt; The `` is a simple custom element that allows us to render an icon o..."
+        }
+      }
+    },
+    "components-iframeresizer-iframe-resizer": {
+      "id": "components-iframeresizer-iframe-resizer",
+      "name": "components-iframeresizer-iframe-resizer",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-iframeresizer-iframe-resizer.json#/components/components-iframeresizer-iframe-resizer"
+      },
+      "docs": {
+        "components-iframeresizer-iframe-resizer--docs": {
+          "id": "components-iframeresizer-iframe-resizer--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-iframeresizer-iframe-resizer.json#/components/components-iframeresizer-iframe-resizer/docs/components-iframeresizer-iframe-resizer--docs"
+          },
+          "summary": "# &lt;toujou-iframe-resizer&gt; The `` is a wrapper for Iframes to help us resize the iFra..."
+        }
+      }
+    },
+    "components-iframeresizer-iframe-resizer-mock-iframe": {
+      "id": "components-iframeresizer-iframe-resizer-mock-iframe",
+      "name": "components-iframeresizer-iframe-resizer-mock-iframe",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-iframeresizer-iframe-resizer-mock-iframe.json#/components/components-iframeresizer-iframe-resizer-mock-iframe"
+      }
+    },
+    "components-image-card-image-card": {
+      "id": "components-image-card-image-card",
+      "name": "components-image-card-image-card",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-image-card-image-card.json#/components/components-image-card-image-card"
+      },
+      "docs": {
+        "components-image-card-image-card--docs": {
+          "id": "components-image-card-image-card--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-image-card-image-card.json#/components/components-image-card-image-card/docs/components-image-card-image-card--docs"
+          },
+          "summary": "# &lt;toujou-image-card&gt; The `` is a simple element that renders an image card on the p..."
+        }
+      }
+    },
+    "components-image-card-image-card-with-text": {
+      "id": "components-image-card-image-card-with-text",
+      "name": "components-image-card-image-card-with-text",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-image-card-image-card-with-text.json#/components/components-image-card-image-card-with-text"
+      },
+      "docs": {
+        "components-image-card-image-card-with-text--docs": {
+          "id": "components-image-card-image-card-with-text--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-image-card-image-card-with-text.json#/components/components-image-card-image-card-with-text/docs/components-image-card-image-card-with-text--docs"
+          },
+          "summary": "# Image card with text The `image card with text` (either right or left) can be added on t..."
+        }
+      }
+    },
+    "components-indexed-search-indexed-search-input": {
+      "id": "components-indexed-search-indexed-search-input",
+      "name": "components-indexed-search-indexed-search-input",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-indexed-search-indexed-search-input.json#/components/components-indexed-search-indexed-search-input"
+      }
+    },
+    "components-indexed-search-indexed-search-page": {
+      "id": "components-indexed-search-indexed-search-page",
+      "name": "components-indexed-search-indexed-search-page",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-indexed-search-indexed-search-page.json#/components/components-indexed-search-indexed-search-page"
+      },
+      "docs": {
+        "components-indexed-search-indexed-search-page--docs": {
+          "id": "components-indexed-search-indexed-search-page--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-indexed-search-indexed-search-page.json#/components/components-indexed-search-indexed-search-page/docs/components-indexed-search-indexed-search-page--docs"
+          },
+          "summary": "# &lt;indexed-search&gt;"
+        }
+      }
+    },
+    "components-inpage-nav": {
+      "id": "components-inpage-nav",
+      "name": "components-inpage-nav",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-inpage-nav.json#/components/components-inpage-nav"
+      },
+      "docs": {
+        "components-inpage-nav--docs": {
+          "id": "components-inpage-nav--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-inpage-nav.json#/components/components-inpage-nav/docs/components-inpage-nav--docs"
+          },
+          "summary": "# Inpage nav Display a inpage navigation bar on the page. There are different options that..."
+        }
+      }
+    },
+    "components-lazy-render": {
+      "id": "components-lazy-render",
+      "name": "components-lazy-render",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-lazy-render.json#/components/components-lazy-render"
+      },
+      "docs": {
+        "components-lazy-render--docs": {
+          "id": "components-lazy-render--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-lazy-render.json#/components/components-lazy-render/docs/components-lazy-render--docs"
+          },
+          "summary": "#lazy render User the `toujou-lazy-render` web-component"
+        }
+      }
+    },
+    "components-lightbox": {
+      "id": "components-lightbox",
+      "name": "components-lightbox",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-lightbox.json#/components/components-lightbox"
+      },
+      "docs": {
+        "components-lightbox--docs": {
+          "id": "components-lightbox--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-lightbox.json#/components/components-lightbox/docs/components-lightbox--docs"
+          },
+          "summary": "# Lightbox"
+        }
+      }
+    },
+    "components-lists": {
+      "id": "components-lists",
+      "name": "components-lists",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-lists.json#/components/components-lists"
+      },
+      "docs": {
+        "components-lists--docs": {
+          "id": "components-lists--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-lists.json#/components/components-lists/docs/components-lists--docs"
+          },
+          "summary": "# Lists"
+        }
+      }
+    },
+    "components-locationfinder": {
+      "id": "components-locationfinder",
+      "name": "components-locationfinder",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-locationfinder.json#/components/components-locationfinder"
+      },
+      "docs": {
+        "components-locationfinder--docs": {
+          "id": "components-locationfinder--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-locationfinder.json#/components/components-locationfinder/docs/components-locationfinder--docs"
+          },
+          "summary": "# Location finder ## Example from TOUJOU ```html ```"
+        }
+      }
+    },
+    "components-map": {
+      "id": "components-map",
+      "name": "components-map",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-map.json#/components/components-map"
+      },
+      "docs": {
+        "components-map--docs": {
+          "id": "components-map--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-map.json#/components/components-map/docs/components-map--docs"
+          },
+          "summary": "# Map contact The \"map contact\" elements can be added in the backend. There are a couple o..."
+        }
+      }
+    },
+    "components-mapbox": {
+      "id": "components-mapbox",
+      "name": "components-mapbox",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-mapbox.json#/components/components-mapbox"
+      },
+      "docs": {
+        "components-mapbox--docs": {
+          "id": "components-mapbox--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-mapbox.json#/components/components-mapbox/docs/components-mapbox--docs"
+          },
+          "summary": "# Mapbox We have created a `toujou-map` element, which is a wrapper for a [mapbox](https:/..."
+        }
+      }
+    },
+    "components-media-gallery": {
+      "id": "components-media-gallery",
+      "name": "components-media-gallery",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-media-gallery.json#/components/components-media-gallery"
+      },
+      "docs": {
+        "components-media-gallery--docs": {
+          "id": "components-media-gallery--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-media-gallery.json#/components/components-media-gallery/docs/components-media-gallery--docs"
+          },
+          "summary": "# Gallery This element displays a gallery and a lightbox on the page We use the [PhotoSwip..."
+        }
+      }
+    },
+    "components-media-hero-media": {
+      "id": "components-media-hero-media",
+      "name": "components-media-hero-media",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-media-hero-media.json#/components/components-media-hero-media"
+      },
+      "docs": {
+        "components-media-hero-media--docs": {
+          "id": "components-media-hero-media--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-media-hero-media.json#/components/components-media-hero-media/docs/components-media-hero-media--docs"
+          },
+          "summary": "# &lt;hero-media&gt; The `hero-media` element renders media with a headline in a 3 / 1 for..."
+        }
+      }
+    },
+    "components-media-media-grid": {
+      "id": "components-media-media-grid",
+      "name": "components-media-media-grid",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-media-media-grid.json#/components/components-media-media-grid"
+      },
+      "docs": {
+        "components-media-media-grid--docs": {
+          "id": "components-media-media-grid--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-media-media-grid.json#/components/components-media-media-grid/docs/components-media-media-grid--docs"
+          },
+          "summary": "# Media elements; The media elements, both images and video, are placed inside a `media-gr..."
+        }
+      }
+    },
+    "components-media-slider": {
+      "id": "components-media-slider",
+      "name": "components-media-slider",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-media-slider.json#/components/components-media-slider"
+      },
+      "docs": {
+        "components-media-slider--docs": {
+          "id": "components-media-slider--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-media-slider.json#/components/components-media-slider/docs/components-media-slider--docs"
+          },
+          "summary": "# &lt;toujou-slider&gt; The `` renders a slider on the page, using the [Splide](https://sp..."
+        }
+      }
+    },
+    "components-media-slider-logo": {
+      "id": "components-media-slider-logo",
+      "name": "components-media-slider-logo",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-media-slider-logo.json#/components/components-media-slider-logo"
+      }
+    },
+    "components-media-video-autoplay": {
+      "id": "components-media-video-autoplay",
+      "name": "components-media-video-autoplay",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-media-video-autoplay.json#/components/components-media-video-autoplay"
+      }
+    },
+    "components-mediaplaceholder": {
+      "id": "components-mediaplaceholder",
+      "name": "components-mediaplaceholder",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-mediaplaceholder.json#/components/components-mediaplaceholder"
+      },
+      "docs": {
+        "components-mediaplaceholder--docs": {
+          "id": "components-mediaplaceholder--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-mediaplaceholder.json#/components/components-mediaplaceholder/docs/components-mediaplaceholder--docs"
+          },
+          "summary": "# Media placeholder The `toujou-media-placeholder` is shown whenever we can't render some ..."
+        }
+      }
+    },
+    "components-modal": {
+      "id": "components-modal",
+      "name": "components-modal",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-modal.json#/components/components-modal"
+      },
+      "docs": {
+        "components-modal--docs": {
+          "id": "components-modal--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-modal.json#/components/components-modal/docs/components-modal--docs"
+          },
+          "summary": "# modal | This is a copy of the documentation that we can find on the `toujou-modal` compo..."
+        }
+      }
+    },
+    "components-overlay": {
+      "id": "components-overlay",
+      "name": "components-overlay",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-overlay.json#/components/components-overlay"
+      },
+      "docs": {
+        "components-overlay--docs": {
+          "id": "components-overlay--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-overlay.json#/components/components-overlay/docs/components-overlay--docs"
+          },
+          "summary": "# Overlay The overlay element allows ud to show a message or dialog on top of the content,..."
+        }
+      }
+    },
+    "components-p-n-nav": {
+      "id": "components-p-n-nav",
+      "name": "components-p-n-nav",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-p-n-nav.json#/components/components-p-n-nav"
+      },
+      "docs": {
+        "components-p-n-nav--docs": {
+          "id": "components-p-n-nav--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-p-n-nav.json#/components/components-p-n-nav/docs/components-p-n-nav--docs"
+          },
+          "summary": "# PN Navigation The \"previous / next page navigation\" element can be added as a content el..."
+        }
+      }
+    },
+    "components-portfolio-gallery": {
+      "id": "components-portfolio-gallery",
+      "name": "components-portfolio-gallery",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-portfolio-gallery.json#/components/components-portfolio-gallery"
+      },
+      "docs": {
+        "components-portfolio-gallery--docs": {
+          "id": "components-portfolio-gallery--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-portfolio-gallery.json#/components/components-portfolio-gallery/docs/components-portfolio-gallery--docs"
+          },
+          "summary": "# Portfolio gallery - The portfolio gallery render a slider on mobile and an \"image grid\" ..."
+        }
+      }
+    },
+    "components-portfolio-with-text": {
+      "id": "components-portfolio-with-text",
+      "name": "components-portfolio-with-text",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-portfolio-with-text.json#/components/components-portfolio-with-text"
+      }
+    },
+    "components-poster-reveal": {
+      "id": "components-poster-reveal",
+      "name": "components-poster-reveal",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-poster-reveal.json#/components/components-poster-reveal"
+      },
+      "docs": {
+        "components-poster-reveal--docs": {
+          "id": "components-poster-reveal--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-poster-reveal.json#/components/components-poster-reveal/docs/components-poster-reveal--docs"
+          },
+          "summary": "# toujou-poster-reveal"
+        }
+      }
+    },
+    "components-product-grid": {
+      "id": "components-product-grid",
+      "name": "components-product-grid",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-product-grid.json#/components/components-product-grid"
+      },
+      "docs": {
+        "components-product-grid--docs": {
+          "id": "components-product-grid--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-product-grid.json#/components/components-product-grid/docs/components-product-grid--docs"
+          },
+          "summary": "# Product grid The \"product grid\" content element renders a grid with image cards linking ..."
+        }
+      }
+    },
+    "components-quicklinks": {
+      "id": "components-quicklinks",
+      "name": "components-quicklinks",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-quicklinks.json#/components/components-quicklinks"
+      },
+      "docs": {
+        "components-quicklinks--docs": {
+          "id": "components-quicklinks--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-quicklinks.json#/components/components-quicklinks/docs/components-quicklinks--docs"
+          },
+          "summary": "# Quick links The Quick Links component renders a fixed-position navigation menu of floati..."
+        }
+      }
+    },
+    "components-rating-stars": {
+      "id": "components-rating-stars",
+      "name": "components-rating-stars",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-rating-stars.json#/components/components-rating-stars"
+      },
+      "docs": {
+        "components-rating-stars--docs": {
+          "id": "components-rating-stars--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-rating-stars.json#/components/components-rating-stars/docs/components-rating-stars--docs"
+          },
+          "summary": "# Rating-stars The rating stars element allows us to quickly add a \"rating\" element withou..."
+        }
+      }
+    },
+    "components-readmore": {
+      "id": "components-readmore",
+      "name": "components-readmore",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-readmore.json#/components/components-readmore"
+      },
+      "docs": {
+        "components-readmore--docs": {
+          "id": "components-readmore--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-readmore.json#/components/components-readmore/docs/components-readmore--docs"
+          },
+          "summary": "# &lt;toujou-read-more&gt; The `&lt;toujou-read-more&gt;` is a custom element that renders..."
+        }
+      }
+    },
+    "components-review-list": {
+      "id": "components-review-list",
+      "name": "components-review-list",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-review-list.json#/components/components-review-list"
+      },
+      "docs": {
+        "components-review-list--docs": {
+          "id": "components-review-list--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-review-list.json#/components/components-review-list/docs/components-review-list--docs"
+          },
+          "summary": "# review-list The review-list element renders a list of \"review\" cards ## Markup example `..."
+        }
+      }
+    },
+    "components-search": {
+      "id": "components-search",
+      "name": "components-search",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-search.json#/components/components-search"
+      },
+      "docs": {
+        "components-search--docs": {
+          "id": "components-search--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-search.json#/components/components-search/docs/components-search--docs"
+          },
+          "summary": "# Search The `` element delivers a single input field with a \"reset\" button as well as a m..."
+        }
+      }
+    },
+    "components-selectedpages-selected-pages-as-card-collection": {
+      "id": "components-selectedpages-selected-pages-as-card-collection",
+      "name": "components-selectedpages-selected-pages-as-card-collection",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-selectedpages-selected-pages-as-card-collection.json#/components/components-selectedpages-selected-pages-as-card-collection"
+      }
+    },
+    "components-selectedpages-selected-pages-as-card-collection-show-more": {
+      "id": "components-selectedpages-selected-pages-as-card-collection-show-more",
+      "name": "components-selectedpages-selected-pages-as-card-collection-show-more",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-selectedpages-selected-pages-as-card-collection-show-more.json#/components/components-selectedpages-selected-pages-as-card-collection-show-more"
+      }
+    },
+    "components-skiplinks": {
+      "id": "components-skiplinks",
+      "name": "components-skiplinks",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-skiplinks.json#/components/components-skiplinks"
+      },
+      "docs": {
+        "components-skiplinks--docs": {
+          "id": "components-skiplinks--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-skiplinks.json#/components/components-skiplinks/docs/components-skiplinks--docs"
+          },
+          "summary": "# Skip-links Skip links are links that are placed before any other content and provide a w..."
+        }
+      }
+    },
+    "components-snackbar": {
+      "id": "components-snackbar",
+      "name": "components-snackbar",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-snackbar.json#/components/components-snackbar"
+      },
+      "docs": {
+        "components-snackbar--docs": {
+          "id": "components-snackbar--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-snackbar.json#/components/components-snackbar/docs/components-snackbar--docs"
+          },
+          "summary": "# snackbar | This is a copy of the documentation that we can find on the `toujou-snackbar`..."
+        }
+      }
+    },
+    "components-social-media-bar": {
+      "id": "components-social-media-bar",
+      "name": "components-social-media-bar",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-social-media-bar.json#/components/components-social-media-bar"
+      },
+      "docs": {
+        "components-social-media-bar--docs": {
+          "id": "components-social-media-bar--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-social-media-bar.json#/components/components-social-media-bar/docs/components-social-media-bar--docs"
+          },
+          "summary": "# Social media bar The social media bar element is rendered when the \"Social Media Bar\" co..."
+        }
+      }
+    },
+    "components-solr": {
+      "id": "components-solr",
+      "name": "components-solr",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-solr.json#/components/components-solr"
+      },
+      "docs": {
+        "components-solr--docs": {
+          "id": "components-solr--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-solr.json#/components/components-solr/docs/components-solr--docs"
+          },
+          "summary": "# SOLR search"
+        }
+      }
+    },
+    "components-spinner": {
+      "id": "components-spinner",
+      "name": "components-spinner",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-spinner.json#/components/components-spinner"
+      },
+      "docs": {
+        "components-spinner--docs": {
+          "id": "components-spinner--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-spinner.json#/components/components-spinner/docs/components-spinner--docs"
+          },
+          "summary": "# spinner The `` element renders a spinner on the page so show that something is loading. ..."
+        }
+      }
+    },
+    "components-table": {
+      "id": "components-table",
+      "name": "components-table",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-table.json#/components/components-table"
+      },
+      "docs": {
+        "components-table--docs": {
+          "id": "components-table--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-table.json#/components/components-table/docs/components-table--docs"
+          },
+          "summary": "# table The table element renders a table on the page. To improve how it is rendered in sm..."
+        }
+      }
+    },
+    "components-tabs": {
+      "id": "components-tabs",
+      "name": "components-tabs",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-tabs.json#/components/components-tabs"
+      }
+    },
+    "components-teaser-teaser": {
+      "id": "components-teaser-teaser",
+      "name": "components-teaser-teaser",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-teaser-teaser.json#/components/components-teaser-teaser"
+      },
+      "docs": {
+        "components-teaser-teaser--docs": {
+          "id": "components-teaser-teaser--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-teaser-teaser.json#/components/components-teaser-teaser/docs/components-teaser-teaser--docs"
+          },
+          "summary": "# teaser The teaser element render an image and a text side by side (in a column on mobile..."
+        }
+      }
+    },
+    "components-teaser-teaser-slider": {
+      "id": "components-teaser-teaser-slider",
+      "name": "components-teaser-teaser-slider",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-teaser-teaser-slider.json#/components/components-teaser-teaser-slider"
+      },
+      "docs": {
+        "components-teaser-teaser-slider--docs": {
+          "id": "components-teaser-teaser-slider--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-teaser-teaser-slider.json#/components/components-teaser-teaser-slider/docs/components-teaser-teaser-slider--docs"
+          },
+          "summary": "# teaser slider The teaser slider renders multiple teaser elements inside a slider ## Mark..."
+        }
+      }
+    },
+    "components-text-elements-text-block": {
+      "id": "components-text-elements-text-block",
+      "name": "components-text-elements-text-block",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-text-elements-text-block.json#/components/components-text-elements-text-block"
+      },
+      "docs": {
+        "components-text-elements-text-block--docs": {
+          "id": "components-text-elements-text-block--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-text-elements-text-block.json#/components/components-text-elements-text-block/docs/components-text-elements-text-block--docs"
+          },
+          "summary": "# &lt;toujou-text-block&gt; The `` is a custom element that renders text and image content..."
+        }
+      }
+    },
+    "components-text-elements-text-block-media": {
+      "id": "components-text-elements-text-block-media",
+      "name": "components-text-elements-text-block-media",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-text-elements-text-block-media.json#/components/components-text-elements-text-block-media"
+      }
+    },
+    "components-text-elements-text-block-media-above": {
+      "id": "components-text-elements-text-block-media-above",
+      "name": "components-text-elements-text-block-media-above",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-text-elements-text-block-media-above.json#/components/components-text-elements-text-block-media-above"
+      }
+    },
+    "components-text-elements-text-block-media-below": {
+      "id": "components-text-elements-text-block-media-below",
+      "name": "components-text-elements-text-block-media-below",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-text-elements-text-block-media-below.json#/components/components-text-elements-text-block-media-below"
+      }
+    },
+    "components-text-elements-text-block-media-tests": {
+      "id": "components-text-elements-text-block-media-tests",
+      "name": "components-text-elements-text-block-media-tests",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-text-elements-text-block-media-tests.json#/components/components-text-elements-text-block-media-tests"
+      }
+    },
+    "components-text-elements-text-block-third": {
+      "id": "components-text-elements-text-block-third",
+      "name": "components-text-elements-text-block-third",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-text-elements-text-block-third.json#/components/components-text-elements-text-block-third"
+      }
+    },
+    "components-text-elements-text-elements-examples": {
+      "id": "components-text-elements-text-elements-examples",
+      "name": "components-text-elements-text-elements-examples",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-text-elements-text-elements-examples.json#/components/components-text-elements-text-elements-examples"
+      },
+      "docs": {
+        "components-text-elements-text-elements-examples--docs": {
+          "id": "components-text-elements-text-elements-examples--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-text-elements-text-elements-examples.json#/components/components-text-elements-text-elements-examples/docs/components-text-elements-text-elements-examples--docs"
+          },
+          "summary": "# Text elements"
+        }
+      }
+    },
+    "components-text-elements-text-elements-lists": {
+      "id": "components-text-elements-text-elements-lists",
+      "name": "components-text-elements-text-elements-lists",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-text-elements-text-elements-lists.json#/components/components-text-elements-text-elements-lists"
+      }
+    },
+    "components-text-elements-text-elements-rte-styles": {
+      "id": "components-text-elements-text-elements-rte-styles",
+      "name": "components-text-elements-text-elements-rte-styles",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-text-elements-text-elements-rte-styles.json#/components/components-text-elements-text-elements-rte-styles"
+      }
+    },
+    "components-third-party-content": {
+      "id": "components-third-party-content",
+      "name": "components-third-party-content",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-third-party-content.json#/components/components-third-party-content"
+      },
+      "docs": {
+        "components-third-party-content--docs": {
+          "id": "components-third-party-content--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-third-party-content.json#/components/components-third-party-content/docs/components-third-party-content--docs"
+          },
+          "summary": "# &lt;toujou-third-party-content&gt; [Docs copied from the `toujou-third-party-content` we..."
+        }
+      }
+    },
+    "components-timeline": {
+      "id": "components-timeline",
+      "name": "components-timeline",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-timeline.json#/components/components-timeline"
+      },
+      "docs": {
+        "components-timeline--docs": {
+          "id": "components-timeline--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-timeline.json#/components/components-timeline/docs/components-timeline--docs"
+          },
+          "summary": "# Timeline Display a timeline element on the page by using the \"Widgets/timeline\" content ..."
+        }
+      }
+    },
+    "components-timeslist": {
+      "id": "components-timeslist",
+      "name": "components-timeslist",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-timeslist.json#/components/components-timeslist"
+      },
+      "docs": {
+        "components-timeslist--docs": {
+          "id": "components-timeslist--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-timeslist.json#/components/components-timeslist/docs/components-timeslist--docs"
+          },
+          "summary": "# Times list Render a list of times, for instance repeating opening hours"
+        }
+      }
+    },
+    "components-topbar": {
+      "id": "components-topbar",
+      "name": "components-topbar",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-topbar.json#/components/components-topbar"
+      },
+      "docs": {
+        "components-topbar--burger-button": {
+          "id": "components-topbar--burger-button",
+          "name": "Burger Button",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-topbar.json#/components/components-topbar/docs/components-topbar--burger-button"
+          },
+          "summary": "## Burger button The burger button is an element that allows us to open / close the main n..."
+        },
+        "components-topbar--main-nav": {
+          "id": "components-topbar--main-nav",
+          "name": "Main Nav",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-topbar.json#/components/components-topbar/docs/components-topbar--main-nav"
+          },
+          "summary": "## Main nav The main navigation render a `` element which allows the users to navigate bet..."
+        },
+        "components-topbar--service-nav": {
+          "id": "components-topbar--service-nav",
+          "name": "Service Nav",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-topbar.json#/components/components-topbar/docs/components-topbar--service-nav"
+          },
+          "summary": "## Service nav The service navigation renders a `nav` element, which allows users to quick..."
+        },
+        "components-topbar--topbar-docs": {
+          "id": "components-topbar--topbar-docs",
+          "name": "Topbar Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-topbar.json#/components/components-topbar/docs/components-topbar--topbar-docs"
+          },
+          "summary": "# Topbar The topbar is a complex element, which render a topbar possibly with a main navig..."
+        }
+      }
+    },
+    "components-topbutton": {
+      "id": "components-topbutton",
+      "name": "components-topbutton",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-topbutton.json#/components/components-topbutton"
+      },
+      "docs": {
+        "components-topbutton--docs": {
+          "id": "components-topbutton--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-topbutton.json#/components/components-topbutton/docs/components-topbutton--docs"
+          },
+          "summary": "# topbutton | ⚠️ Needs to import the toujou-topbutton component | |-----------------------..."
+        }
+      }
+    },
+    "components-tourism-accommodations": {
+      "id": "components-tourism-accommodations",
+      "name": "components-tourism-accommodations",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-tourism-accommodations.json#/components/components-tourism-accommodations"
+      },
+      "docs": {
+        "components-tourism-accommodations--docs": {
+          "id": "components-tourism-accommodations--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-tourism-accommodations.json#/components/components-tourism-accommodations/docs/components-tourism-accommodations--docs"
+          },
+          "summary": "# Trip Accommodations Renders the Trip / Accommodations content element"
+        }
+      }
+    },
+    "components-tourism-booking-sidebar": {
+      "id": "components-tourism-booking-sidebar",
+      "name": "components-tourism-booking-sidebar",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-tourism-booking-sidebar.json#/components/components-tourism-booking-sidebar"
+      },
+      "docs": {
+        "components-tourism-booking-sidebar--docs": {
+          "id": "components-tourism-booking-sidebar--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-tourism-booking-sidebar.json#/components/components-tourism-booking-sidebar/docs/components-tourism-booking-sidebar--docs"
+          },
+          "summary": "# Trip page booking sidebar Side bar rendered on teh trip booking page with a contact-teas..."
+        }
+      }
+    },
+    "components-tourism-fragment": {
+      "id": "components-tourism-fragment",
+      "name": "components-tourism-fragment",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-tourism-fragment.json#/components/components-tourism-fragment"
+      },
+      "docs": {
+        "components-tourism-fragment--docs": {
+          "id": "components-tourism-fragment--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-tourism-fragment.json#/components/components-tourism-fragment/docs/components-tourism-fragment--docs"
+          },
+          "summary": "# Trip Fragment Introduction section that is shown on all trip pages, with some informatio..."
+        }
+      }
+    },
+    "components-tourism-location-list": {
+      "id": "components-tourism-location-list",
+      "name": "components-tourism-location-list",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-tourism-location-list.json#/components/components-tourism-location-list"
+      },
+      "docs": {
+        "components-tourism-location-list--docs": {
+          "id": "components-tourism-location-list--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-tourism-location-list.json#/components/components-tourism-location-list/docs/components-tourism-location-list--docs"
+          },
+          "summary": "# Location list Content element: Trip / Locationlist It renders a list of locations"
+        }
+      }
+    },
+    "components-tourism-season-switch": {
+      "id": "components-tourism-season-switch",
+      "name": "components-tourism-season-switch",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-tourism-season-switch.json#/components/components-tourism-season-switch"
+      },
+      "docs": {
+        "components-tourism-season-switch--docs": {
+          "id": "components-tourism-season-switch--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-tourism-season-switch.json#/components/components-tourism-season-switch/docs/components-tourism-season-switch--docs"
+          },
+          "summary": "# season-switch"
+        }
+      }
+    },
+    "components-tourism-trip-dates": {
+      "id": "components-tourism-trip-dates",
+      "name": "components-tourism-trip-dates",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-tourism-trip-dates.json#/components/components-tourism-trip-dates"
+      },
+      "docs": {
+        "components-tourism-trip-dates--docs": {
+          "id": "components-tourism-trip-dates--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-tourism-trip-dates.json#/components/components-tourism-trip-dates/docs/components-tourism-trip-dates--docs"
+          },
+          "summary": "# Tripdates Content element: Trip / Tripdates"
+        }
+      }
+    },
+    "components-tourism-trip-dates-by-person": {
+      "id": "components-tourism-trip-dates-by-person",
+      "name": "components-tourism-trip-dates-by-person",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-tourism-trip-dates-by-person.json#/components/components-tourism-trip-dates-by-person"
+      },
+      "docs": {
+        "components-tourism-trip-dates-by-person--docs": {
+          "id": "components-tourism-trip-dates-by-person--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-tourism-trip-dates-by-person.json#/components/components-tourism-trip-dates-by-person/docs/components-tourism-trip-dates-by-person--docs"
+          },
+          "summary": "# Tripdates by person Content element: Trip / Tripdates by person"
+        }
+      }
+    },
+    "components-tourism-trip-description": {
+      "id": "components-tourism-trip-description",
+      "name": "components-tourism-trip-description",
+      "stories": {
+        "$ref": "../services/core/story-docs/components-tourism-trip-description.json#/components/components-tourism-trip-description"
+      },
+      "docs": {
+        "components-tourism-trip-description--docs": {
+          "id": "components-tourism-trip-description--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-tourism-trip-description.json#/components/components-tourism-trip-description/docs/components-tourism-trip-description--docs"
+          },
+          "summary": "# Tourism trip description"
+        }
+      }
+    },
+    "tokens-animation": {
+      "id": "tokens-animation",
+      "name": "tokens-animation",
+      "stories": {
+        "$ref": "../services/core/story-docs/tokens-animation.json#/components/tokens-animation"
+      }
+    },
+    "tokens-aspectratio": {
+      "id": "tokens-aspectratio",
+      "name": "tokens-aspectratio",
+      "stories": {
+        "$ref": "../services/core/story-docs/tokens-aspectratio.json#/components/tokens-aspectratio"
+      }
+    },
+    "tokens-border": {
+      "id": "tokens-border",
+      "name": "tokens-border",
+      "stories": {
+        "$ref": "../services/core/story-docs/tokens-border.json#/components/tokens-border"
+      }
+    },
+    "tokens-borderradius": {
+      "id": "tokens-borderradius",
+      "name": "tokens-borderradius",
+      "stories": {
+        "$ref": "../services/core/story-docs/tokens-borderradius.json#/components/tokens-borderradius"
+      }
+    },
+    "tokens-color-color-extra": {
+      "id": "tokens-color-color-extra",
+      "name": "tokens-color-color-extra",
+      "stories": {
+        "$ref": "../services/core/story-docs/tokens-color-color-extra.json#/components/tokens-color-color-extra"
+      }
+    },
+    "tokens-color-color-old-variables": {
+      "id": "tokens-color-color-old-variables",
+      "name": "tokens-color-color-old-variables",
+      "stories": {
+        "$ref": "../services/core/story-docs/tokens-color-color-old-variables.json#/components/tokens-color-color-old-variables"
+      }
+    },
+    "tokens-color-font-color": {
+      "id": "tokens-color-font-color",
+      "name": "tokens-color-font-color",
+      "stories": {
+        "$ref": "../services/core/story-docs/tokens-color-font-color.json#/components/tokens-color-font-color"
+      }
+    },
+    "tokens-color-primary-color": {
+      "id": "tokens-color-primary-color",
+      "name": "tokens-color-primary-color",
+      "stories": {
+        "$ref": "../services/core/story-docs/tokens-color-primary-color.json#/components/tokens-color-primary-color"
+      }
+    },
+    "tokens-color-secondary-color": {
+      "id": "tokens-color-secondary-color",
+      "name": "tokens-color-secondary-color",
+      "stories": {
+        "$ref": "../services/core/story-docs/tokens-color-secondary-color.json#/components/tokens-color-secondary-color"
+      }
+    },
+    "tokens-color-system-colors": {
+      "id": "tokens-color-system-colors",
+      "name": "tokens-color-system-colors",
+      "stories": {
+        "$ref": "../services/core/story-docs/tokens-color-system-colors.json#/components/tokens-color-system-colors"
+      }
+    },
+    "tokens-introduction": {
+      "id": "tokens-introduction",
+      "name": "tokens-introduction",
+      "stories": {
+        "$ref": "../services/core/story-docs/tokens-introduction.json#/components/tokens-introduction"
+      }
+    },
+    "tokens-shadow": {
+      "id": "tokens-shadow",
+      "name": "tokens-shadow",
+      "stories": {
+        "$ref": "../services/core/story-docs/tokens-shadow.json#/components/tokens-shadow"
+      }
+    },
+    "tokens-spacing": {
+      "id": "tokens-spacing",
+      "name": "tokens-spacing",
+      "stories": {
+        "$ref": "../services/core/story-docs/tokens-spacing.json#/components/tokens-spacing"
+      }
+    },
+    "tokens-type": {
+      "id": "tokens-type",
+      "name": "tokens-type",
+      "stories": {
+        "$ref": "../services/core/story-docs/tokens-type.json#/components/tokens-type"
+      }
+    },
+    "tokens-zindex": {
+      "id": "tokens-zindex",
+      "name": "tokens-zindex",
+      "stories": {
+        "$ref": "../services/core/story-docs/tokens-zindex.json#/components/tokens-zindex"
+      }
+    },
+    "pages-accommodation-accommodation-no-content": {
+      "id": "pages-accommodation-accommodation-no-content",
+      "name": "pages-accommodation-accommodation-no-content",
+      "stories": {
+        "$ref": "../services/core/story-docs/pages-accommodation-accommodation-no-content.json#/components/pages-accommodation-accommodation-no-content"
+      }
+    },
+    "pages-accommodation-accommodation-with-content": {
+      "id": "pages-accommodation-accommodation-with-content",
+      "name": "pages-accommodation-accommodation-with-content",
+      "stories": {
+        "$ref": "../services/core/story-docs/pages-accommodation-accommodation-with-content.json#/components/pages-accommodation-accommodation-with-content"
+      },
+      "docs": {
+        "pages-accommodation-accommodation-with-content--docs": {
+          "id": "pages-accommodation-accommodation-with-content--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/pages-accommodation-accommodation-with-content.json#/components/pages-accommodation-accommodation-with-content/docs/pages-accommodation-accommodation-with-content--docs"
+          },
+          "summary": "# Accommodation page"
+        }
+      }
+    },
+    "pages-blogpost": {
+      "id": "pages-blogpost",
+      "name": "pages-blogpost",
+      "stories": {
+        "$ref": "../services/core/story-docs/pages-blogpost.json#/components/pages-blogpost"
+      },
+      "docs": {
+        "pages-blogpost--docs": {
+          "id": "pages-blogpost--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/pages-blogpost.json#/components/pages-blogpost/docs/pages-blogpost--docs"
+          },
+          "summary": "# Blog post Layout for the blog post pages. These pages render a couple of extra elements,..."
+        }
+      }
+    },
+    "pages-blogposttwo": {
+      "id": "pages-blogposttwo",
+      "name": "pages-blogposttwo",
+      "stories": {
+        "$ref": "../services/core/story-docs/pages-blogposttwo.json#/components/pages-blogposttwo"
+      }
+    },
+    "pages-destinationone-destination-one-event": {
+      "id": "pages-destinationone-destination-one-event",
+      "name": "pages-destinationone-destination-one-event",
+      "stories": {
+        "$ref": "../services/core/story-docs/pages-destinationone-destination-one-event.json#/components/pages-destinationone-destination-one-event"
+      }
+    },
+    "pages-destinationone-destination-one-gastro": {
+      "id": "pages-destinationone-destination-one-gastro",
+      "name": "pages-destinationone-destination-one-gastro",
+      "stories": {
+        "$ref": "../services/core/story-docs/pages-destinationone-destination-one-gastro.json#/components/pages-destinationone-destination-one-gastro"
+      }
+    },
+    "pages-destinationone-destination-one-hotel": {
+      "id": "pages-destinationone-destination-one-hotel",
+      "name": "pages-destinationone-destination-one-hotel",
+      "stories": {
+        "$ref": "../services/core/story-docs/pages-destinationone-destination-one-hotel.json#/components/pages-destinationone-destination-one-hotel"
+      }
+    },
+    "pages-destinationone-destination-one-package": {
+      "id": "pages-destinationone-destination-one-package",
+      "name": "pages-destinationone-destination-one-package",
+      "stories": {
+        "$ref": "../services/core/story-docs/pages-destinationone-destination-one-package.json#/components/pages-destinationone-destination-one-package"
+      }
+    },
+    "pages-destinationone-destination-one-poi": {
+      "id": "pages-destinationone-destination-one-poi",
+      "name": "pages-destinationone-destination-one-poi",
+      "stories": {
+        "$ref": "../services/core/story-docs/pages-destinationone-destination-one-poi.json#/components/pages-destinationone-destination-one-poi"
+      }
+    },
+    "pages-destinationone-destination-one-tour": {
+      "id": "pages-destinationone-destination-one-tour",
+      "name": "pages-destinationone-destination-one-tour",
+      "stories": {
+        "$ref": "../services/core/story-docs/pages-destinationone-destination-one-tour.json#/components/pages-destinationone-destination-one-tour"
+      }
+    },
+    "pages-event-no-content": {
+      "id": "pages-event-no-content",
+      "name": "pages-event-no-content",
+      "stories": {
+        "$ref": "../services/core/story-docs/pages-event-no-content.json#/components/pages-event-no-content"
+      }
+    },
+    "pages-event-with-content": {
+      "id": "pages-event-with-content",
+      "name": "pages-event-with-content",
+      "stories": {
+        "$ref": "../services/core/story-docs/pages-event-with-content.json#/components/pages-event-with-content"
+      },
+      "docs": {
+        "pages-event-with-content--docs": {
+          "id": "pages-event-with-content--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/pages-event-with-content.json#/components/pages-event-with-content/docs/pages-event-with-content--docs"
+          },
+          "summary": "# Event page"
+        }
+      }
+    },
+    "pages-job": {
+      "id": "pages-job",
+      "name": "pages-job",
+      "stories": {
+        "$ref": "../services/core/story-docs/pages-job.json#/components/pages-job"
+      },
+      "docs": {
+        "pages-job--docs": {
+          "id": "pages-job--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/pages-job.json#/components/pages-job/docs/pages-job--docs"
+          },
+          "summary": "# Job page"
+        }
+      }
+    },
+    "pages-localbusiness-local-business-no-content": {
+      "id": "pages-localbusiness-local-business-no-content",
+      "name": "pages-localbusiness-local-business-no-content",
+      "stories": {
+        "$ref": "../services/core/story-docs/pages-localbusiness-local-business-no-content.json#/components/pages-localbusiness-local-business-no-content"
+      }
+    },
+    "pages-localbusiness-local-business-with-content": {
+      "id": "pages-localbusiness-local-business-with-content",
+      "name": "pages-localbusiness-local-business-with-content",
+      "stories": {
+        "$ref": "../services/core/story-docs/pages-localbusiness-local-business-with-content.json#/components/pages-localbusiness-local-business-with-content"
+      },
+      "docs": {
+        "pages-localbusiness-local-business-with-content--docs": {
+          "id": "pages-localbusiness-local-business-with-content--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/pages-localbusiness-local-business-with-content.json#/components/pages-localbusiness-local-business-with-content/docs/pages-localbusiness-local-business-with-content--docs"
+          },
+          "summary": "# Local Business page"
+        }
+      }
+    },
+    "pages-mvk": {
+      "id": "pages-mvk",
+      "name": "pages-mvk",
+      "stories": {
+        "$ref": "../services/core/story-docs/pages-mvk.json#/components/pages-mvk"
+      }
+    },
+    "pages-organization": {
+      "id": "pages-organization",
+      "name": "pages-organization",
+      "stories": {
+        "$ref": "../services/core/story-docs/pages-organization.json#/components/pages-organization"
+      },
+      "docs": {
+        "pages-organization--docs": {
+          "id": "pages-organization--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/pages-organization.json#/components/pages-organization/docs/pages-organization--docs"
+          },
+          "summary": "# Organization page"
+        }
+      }
+    },
+    "pages-person-person-no-content": {
+      "id": "pages-person-person-no-content",
+      "name": "pages-person-person-no-content",
+      "stories": {
+        "$ref": "../services/core/story-docs/pages-person-person-no-content.json#/components/pages-person-person-no-content"
+      }
+    },
+    "pages-person-person-with-content": {
+      "id": "pages-person-person-with-content",
+      "name": "pages-person-person-with-content",
+      "stories": {
+        "$ref": "../services/core/story-docs/pages-person-person-with-content.json#/components/pages-person-person-with-content"
+      },
+      "docs": {
+        "pages-person-person-with-content--docs": {
+          "id": "pages-person-person-with-content--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/pages-person-person-with-content.json#/components/pages-person-person-with-content/docs/pages-person-person-with-content--docs"
+          },
+          "summary": "# Person page"
+        }
+      }
+    },
+    "pages-product": {
+      "id": "pages-product",
+      "name": "pages-product",
+      "stories": {
+        "$ref": "../services/core/story-docs/pages-product.json#/components/pages-product"
+      },
+      "docs": {
+        "pages-product--docs": {
+          "id": "pages-product--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/pages-product.json#/components/pages-product/docs/pages-product--docs"
+          },
+          "summary": "# Product page"
+        }
+      }
+    },
+    "pages-trip-group-trip": {
+      "id": "pages-trip-group-trip",
+      "name": "pages-trip-group-trip",
+      "stories": {
+        "$ref": "../services/core/story-docs/pages-trip-group-trip.json#/components/pages-trip-group-trip"
+      },
+      "docs": {
+        "pages-trip-group-trip--docs": {
+          "id": "pages-trip-group-trip--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/pages-trip-group-trip.json#/components/pages-trip-group-trip/docs/pages-trip-group-trip--docs"
+          },
+          "summary": "# Trip page"
+        }
+      }
+    },
+    "pages-trip-individual-trip": {
+      "id": "pages-trip-individual-trip",
+      "name": "pages-trip-individual-trip",
+      "stories": {
+        "$ref": "../services/core/story-docs/pages-trip-individual-trip.json#/components/pages-trip-individual-trip"
+      }
+    },
+    "tests-chapter": {
+      "id": "tests-chapter",
+      "name": "tests-chapter",
+      "stories": {
+        "$ref": "../services/core/story-docs/tests-chapter.json#/components/tests-chapter"
+      }
+    },
+    "tests-container-queries": {
+      "id": "tests-container-queries",
+      "name": "tests-container-queries",
+      "stories": {
+        "$ref": "../services/core/story-docs/tests-container-queries.json#/components/tests-container-queries"
+      }
+    },
+    "tests-content-cards-content-cards-horizontal": {
+      "id": "tests-content-cards-content-cards-horizontal",
+      "name": "tests-content-cards-content-cards-horizontal",
+      "stories": {
+        "$ref": "../services/core/story-docs/tests-content-cards-content-cards-horizontal.json#/components/tests-content-cards-content-cards-horizontal"
+      }
+    },
+    "tests-content-cards-content-cards-mixed": {
+      "id": "tests-content-cards-content-cards-mixed",
+      "name": "tests-content-cards-content-cards-mixed",
+      "stories": {
+        "$ref": "../services/core/story-docs/tests-content-cards-content-cards-mixed.json#/components/tests-content-cards-content-cards-mixed"
+      }
+    },
+    "tests-content-cards-content-cards-vertical": {
+      "id": "tests-content-cards-content-cards-vertical",
+      "name": "tests-content-cards-content-cards-vertical",
+      "stories": {
+        "$ref": "../services/core/story-docs/tests-content-cards-content-cards-vertical.json#/components/tests-content-cards-content-cards-vertical"
+      }
+    },
+    "tests-direct-child-elements": {
+      "id": "tests-direct-child-elements",
+      "name": "tests-direct-child-elements",
+      "stories": {
+        "$ref": "../services/core/story-docs/tests-direct-child-elements.json#/components/tests-direct-child-elements"
+      }
+    },
+    "tests-distance-between-text-blocks": {
+      "id": "tests-distance-between-text-blocks",
+      "name": "tests-distance-between-text-blocks",
+      "stories": {
+        "$ref": "../services/core/story-docs/tests-distance-between-text-blocks.json#/components/tests-distance-between-text-blocks"
+      }
+    },
+    "tests-distance-between-text-media-text": {
+      "id": "tests-distance-between-text-media-text",
+      "name": "tests-distance-between-text-media-text",
+      "stories": {
+        "$ref": "../services/core/story-docs/tests-distance-between-text-media-text.json#/components/tests-distance-between-text-media-text"
+      }
+    },
+    "tests-event-schedule-chapters": {
+      "id": "tests-event-schedule-chapters",
+      "name": "tests-event-schedule-chapters",
+      "stories": {
+        "$ref": "../services/core/story-docs/tests-event-schedule-chapters.json#/components/tests-event-schedule-chapters"
+      }
+    },
+    "tests-image-cards": {
+      "id": "tests-image-cards",
+      "name": "tests-image-cards",
+      "stories": {
+        "$ref": "../services/core/story-docs/tests-image-cards.json#/components/tests-image-cards"
+      }
+    },
+    "tests-media-elements": {
+      "id": "tests-media-elements",
+      "name": "tests-media-elements",
+      "stories": {
+        "$ref": "../services/core/story-docs/tests-media-elements.json#/components/tests-media-elements"
+      }
+    },
+    "tests-modal-content": {
+      "id": "tests-modal-content",
+      "name": "tests-modal-content",
+      "stories": {
+        "$ref": "../services/core/story-docs/tests-modal-content.json#/components/tests-modal-content"
+      }
+    },
+    "tests-smoothscroll": {
+      "id": "tests-smoothscroll",
+      "name": "tests-smoothscroll",
+      "stories": {
+        "$ref": "../services/core/story-docs/tests-smoothscroll.json#/components/tests-smoothscroll"
+      }
+    },
+    "tests-test-page": {
+      "id": "tests-test-page",
+      "name": "tests-test-page",
+      "stories": {
+        "$ref": "../services/core/story-docs/tests-test-page.json#/components/tests-test-page"
+      }
+    },
+    "tests-text-page": {
+      "id": "tests-text-page",
+      "name": "tests-text-page",
+      "stories": {
+        "$ref": "../services/core/story-docs/tests-text-page.json#/components/tests-text-page"
+      }
+    },
+    "tests-toujou-collection-items": {
+      "id": "tests-toujou-collection-items",
+      "name": "tests-toujou-collection-items",
+      "stories": {
+        "$ref": "../services/core/story-docs/tests-toujou-collection-items.json#/components/tests-toujou-collection-items"
+      }
+    },
+    "tests-toujou-de": {
+      "id": "tests-toujou-de",
+      "name": "tests-toujou-de",
+      "stories": {
+        "$ref": "../services/core/story-docs/tests-toujou-de.json#/components/tests-toujou-de"
+      }
+    },
+    "tests-type-tests-double-headlines": {
+      "id": "tests-type-tests-double-headlines",
+      "name": "tests-type-tests-double-headlines",
+      "stories": {
+        "$ref": "../services/core/story-docs/tests-type-tests-double-headlines.json#/components/tests-type-tests-double-headlines"
+      }
+    },
+    "tests-type-tests-single-headlines": {
+      "id": "tests-type-tests-single-headlines",
+      "name": "tests-type-tests-single-headlines",
+      "stories": {
+        "$ref": "../services/core/story-docs/tests-type-tests-single-headlines.json#/components/tests-type-tests-single-headlines"
+      }
+    },
+    "tests-type-tests-text-tags": {
+      "id": "tests-type-tests-text-tags",
+      "name": "tests-type-tests-text-tags",
+      "stories": {
+        "$ref": "../services/core/story-docs/tests-type-tests-text-tags.json#/components/tests-type-tests-text-tags"
+      }
+    },
+    "tests-type-tests-type-spacing-tests": {
+      "id": "tests-type-tests-type-spacing-tests",
+      "name": "tests-type-tests-type-spacing-tests",
+      "stories": {
+        "$ref": "../services/core/story-docs/tests-type-tests-type-spacing-tests.json#/components/tests-type-tests-type-spacing-tests"
+      }
+    }
+  },
+  "meta": {
+    "docgen": "custom-elements-manifest",
+    "durationMs": 0
+  }
+}

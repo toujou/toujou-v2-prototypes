@@ -1,0 +1,17 @@
+{
+  "components": {
+    "tests-test-page": {
+      "id": "tests-test-page",
+      "name": "Test Page",
+      "path": "./src/stories/04-tests/text-block/text-block-test-page.stories.ts",
+      "stories": {
+        "tests-test-page--test-page": {
+          "id": "tests-test-page--test-page",
+          "name": "Test Page",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

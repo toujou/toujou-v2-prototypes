@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-lightbox": {
+      "id": "components-lightbox",
+      "name": "components-lightbox",
+      "docs": {
+        "components-lightbox--docs": {
+          "id": "components-lightbox--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/lightbox/lightbox.docs.mdx",
+          "title": "COMPONENTS/Lightbox",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as LightboxStories from './lightbox.stories';\n\n<Meta of={LightboxStories} name=\"Docs\" />\n\n# Lightbox\n",
+          "summary": "# Lightbox"
+        }
+      }
+    }
+  }
+}

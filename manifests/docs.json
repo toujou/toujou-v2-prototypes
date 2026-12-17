@@ -1,0 +1,14 @@
+{
+  "v": 1,
+  "docs": {
+    "stories-02-elements-file-download-file-download-docs--docs": {
+      "id": "stories-02-elements-file-download-file-download-docs--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/stories-02-elements-file-download-file-download-docs--docs.json#/components/stories-02-elements-file-download-file-download-docs--docs/docs/stories-02-elements-file-download-file-download-docs--docs"
+      },
+      "title": "stories/02-elements/file-download/file-download.docs",
+      "summary": "# Toujou File Downloads The File Downloads component allows editors to display downloadabl..."
+    }
+  }
+}

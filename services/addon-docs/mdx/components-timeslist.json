@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-timeslist": {
+      "id": "components-timeslist",
+      "name": "components-timeslist",
+      "docs": {
+        "components-timeslist--docs": {
+          "id": "components-timeslist--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/times-list/times-list.docs.mdx",
+          "title": "COMPONENTS/TimesList",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as TimesListStories from './times-list.stories';\n\n<Meta of={TimesListStories} name=\"Docs\" />\n\n# Times list\nRender a list of times, for instance repeating opening hours\n",
+          "summary": "# Times list Render a list of times, for instance repeating opening hours"
+        }
+      }
+    }
+  }
+}

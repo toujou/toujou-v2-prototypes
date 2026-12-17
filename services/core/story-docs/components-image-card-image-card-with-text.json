@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-image-card-image-card-with-text": {
+      "id": "components-image-card-image-card-with-text",
+      "name": "Image Card With Text",
+      "path": "./src/stories/02-elements/image-card-with-text/image-card-with-text.stories.ts",
+      "stories": {
+        "components-image-card-image-card-with-text--image-card-with-text": {
+          "id": "components-image-card-image-card-with-text--image-card-with-text",
+          "name": "Image Card With Text",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

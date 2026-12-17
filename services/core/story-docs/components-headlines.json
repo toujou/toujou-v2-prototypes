@@ -1,0 +1,47 @@
+{
+  "components": {
+    "components-headlines": {
+      "id": "components-headlines",
+      "name": "Headlines",
+      "path": "./src/stories/02-elements/headlines/headlines.stories.ts",
+      "stories": {
+        "components-headlines--headline-h-1": {
+          "id": "components-headlines--headline-h-1",
+          "name": "Headline H 1",
+          "warning": "No static snippet: `meta.component` is not set."
+        },
+        "components-headlines--headline-h-2": {
+          "id": "components-headlines--headline-h-2",
+          "name": "Headline H 2",
+          "warning": "No static snippet: `meta.component` is not set."
+        },
+        "components-headlines--headline-h-3": {
+          "id": "components-headlines--headline-h-3",
+          "name": "Headline H 3",
+          "warning": "No static snippet: `meta.component` is not set."
+        },
+        "components-headlines--headline-h-4": {
+          "id": "components-headlines--headline-h-4",
+          "name": "Headline H 4",
+          "warning": "No static snippet: `meta.component` is not set."
+        },
+        "components-headlines--headline-h-5": {
+          "id": "components-headlines--headline-h-5",
+          "name": "Headline H 5",
+          "warning": "No static snippet: `meta.component` is not set."
+        },
+        "components-headlines--headline-h-6": {
+          "id": "components-headlines--headline-h-6",
+          "name": "Headline H 6",
+          "warning": "No static snippet: `meta.component` is not set."
+        },
+        "components-headlines--headline-p": {
+          "id": "components-headlines--headline-p",
+          "name": "Headline P",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

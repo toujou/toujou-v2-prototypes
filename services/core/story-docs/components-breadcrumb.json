@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-breadcrumb": {
+      "id": "components-breadcrumb",
+      "name": "Breadcrumb",
+      "path": "./src/stories/02-elements/breadrumb/breadcrumb.stories.ts",
+      "stories": {
+        "components-breadcrumb--breadcrumb": {
+          "id": "components-breadcrumb--breadcrumb",
+          "name": "Breadcrumb",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

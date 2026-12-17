@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-forms-form-summary": {
+      "id": "components-forms-form-summary",
+      "name": "Form Summary",
+      "path": "./src/stories/02-elements/form/100.summary.stories.ts",
+      "stories": {
+        "components-forms-form-summary--form-summary": {
+          "id": "components-forms-form-summary--form-summary",
+          "name": "Form Summary",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

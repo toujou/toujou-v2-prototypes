@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-collectionlists-list-item-mvk-event": {
+      "id": "components-collectionlists-list-item-mvk-event",
+      "name": "List Item Mvk Event",
+      "path": "./src/stories/02-elements/toujou-collection-item/40. item-collection/20.toujou-list-item--mvk-event.stories.ts",
+      "stories": {
+        "components-collectionlists-list-item-mvk-event--list-item-mvk-event": {
+          "id": "components-collectionlists-list-item-mvk-event--list-item-mvk-event",
+          "name": "List Item Mvk Event",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

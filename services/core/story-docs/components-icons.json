@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-icons": {
+      "id": "components-icons",
+      "name": "Icons",
+      "path": "./src/stories/02-elements/icon/icon.stories.ts",
+      "stories": {
+        "components-icons--icons": {
+          "id": "components-icons--icons",
+          "name": "Icons",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-text-elements-text-block-media-above": {
+      "id": "components-text-elements-text-block-media-above",
+      "name": "Text Block Media Above",
+      "path": "./src/stories/02-elements/text-block/text-block-media-above.stories.ts",
+      "stories": {
+        "components-text-elements-text-block-media-above--text-block-media-above": {
+          "id": "components-text-elements-text-block-media-above--text-block-media-above",
+          "name": "Text Block Media Above",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

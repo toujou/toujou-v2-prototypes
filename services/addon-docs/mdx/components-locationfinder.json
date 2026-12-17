@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-locationfinder": {
+      "id": "components-locationfinder",
+      "name": "components-locationfinder",
+      "docs": {
+        "components-locationfinder--docs": {
+          "id": "components-locationfinder--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/location-finder/location-finder.docs.mdx",
+          "title": "COMPONENTS/LocationFinder",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as LocationFinderStories from './location-finder.stories';\n\n<Meta of={LocationFinderStories} name=\"Docs\" />\n\n# Location finder\n\n## Example from TOUJOU\n```html\n<toujou-location-finder\n    class=\"location-finder\"\n    bounds=\"{mapBounds}\"\n    teaserUrl=\"{teaserUrl}\"\n    geoJsonUrl=\"{geoJsonUrl}\"\n    filterParams=\"{filterParams}\"\n    map-style=\"mapbox://styles/mapbox/light-v10\"\n    access-token=\"pk.eyJ1IjoiZGZhdSIsImEiOiJjbDdyanc5aHUwZzA2M29wMmM4cjJud2IxIn0.EtfjXD2re5QUhatJJoKPYg\">\n    <f:render partial=\"Content/LocationFinder/Layers\" />\n</toujou-location-finder>\n```\n",
+          "summary": "# Location finder ## Example from TOUJOU ```html ```"
+        }
+      }
+    }
+  }
+}

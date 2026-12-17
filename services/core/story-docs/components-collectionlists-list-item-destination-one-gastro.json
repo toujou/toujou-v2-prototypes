@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-collectionlists-list-item-destination-one-gastro": {
+      "id": "components-collectionlists-list-item-destination-one-gastro",
+      "name": "List Item Destination One Gastro",
+      "path": "./src/stories/02-elements/toujou-collection-item/40. item-collection/11.toujou-list-item--d1i-gastro.stories.ts",
+      "stories": {
+        "components-collectionlists-list-item-destination-one-gastro--list-item-destination-one-gastro": {
+          "id": "components-collectionlists-list-item-destination-one-gastro--list-item-destination-one-gastro",
+          "name": "List Item Destination One Gastro",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

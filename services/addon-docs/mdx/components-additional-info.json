@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-additional-info": {
+      "id": "components-additional-info",
+      "name": "components-additional-info",
+      "docs": {
+        "components-additional-info--docs": {
+          "id": "components-additional-info--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/additional-info/additional-info.docs.mdx",
+          "title": "COMPONENTS/Additional Info",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as AdditionalInfoStories from './additional-info.stories';\n\n<Meta of={AdditionalInfoStories} name=\"Docs\" />\n\n# Additional-info\n\nAdditional information element used on several other components, for instance on the tourism tripdates\n",
+          "summary": "# Additional-info Additional information element used on several other components, for ins..."
+        }
+      }
+    }
+  }
+}

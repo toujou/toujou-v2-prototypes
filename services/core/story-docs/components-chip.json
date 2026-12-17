@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-chip": {
+      "id": "components-chip",
+      "name": "Chip",
+      "path": "./src/stories/02-elements/chip/chip.stories.ts",
+      "stories": {
+        "components-chip--chip": {
+          "id": "components-chip--chip",
+          "name": "Chip",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

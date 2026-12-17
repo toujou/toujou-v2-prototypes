@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-locationfinder": {
+      "id": "components-locationfinder",
+      "name": "LocationFinder",
+      "path": "./src/stories/02-elements/location-finder/location-finder.stories.ts",
+      "stories": {
+        "components-locationfinder--location-finder": {
+          "id": "components-locationfinder--location-finder",
+          "name": "Location Finder",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

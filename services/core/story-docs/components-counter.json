@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-counter": {
+      "id": "components-counter",
+      "name": "Counter",
+      "path": "./src/stories/02-elements/counter/counter.stories.ts",
+      "stories": {
+        "components-counter--counter": {
+          "id": "components-counter--counter",
+          "name": "Counter",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

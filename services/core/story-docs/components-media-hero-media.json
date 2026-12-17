@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-media-hero-media": {
+      "id": "components-media-hero-media",
+      "name": "Hero Media",
+      "path": "./src/stories/02-elements/hero-media/hero-media.stories.ts",
+      "stories": {
+        "components-media-hero-media--hero-media": {
+          "id": "components-media-hero-media--hero-media",
+          "name": "Hero Media",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

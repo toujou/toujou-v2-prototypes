@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-mapbox": {
+      "id": "components-mapbox",
+      "name": "components-mapbox",
+      "docs": {
+        "components-mapbox--docs": {
+          "id": "components-mapbox--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/mapbox/mapbox.docs.mdx",
+          "title": "COMPONENTS/Mapbox",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as MapboxStories from './mapbox.stories';\n\n<Meta of={MapboxStories} name=\"Docs\" />\n\n# Mapbox\n\nWe have created a `toujou-map` element, which is a wrapper for a [mapbox](https://www.mapbox.com/) map. This element is used whenever we need to display a map, for instance on the \"map with contact\" content element\n\n| ⚠️ For the map element to work we need to enter a valid `access-token` (input on the BE's theme module) |\n|:--------------------------------------------------------------------------------------------------------|\n\n## Markup example\n```html\n<toujou-map\n    class=\"map\"\n    center=\"[11.0762549, 49.4579779]\"\n    zoom=\"14\"\n    map-style=\"mapbox://styles/mapbox/light-v10\"\n    interactive\n    access-token=\"pk.eyJ1IjoiZGZhdSIsImEiOiJjbDdyanc5aHUwZzA2M29wMmM4cjJud2IxIn0.EtfjXD2re5QUhatJJoKPYg\">\n    <toujou-map-marker coordinates=\"[11.0762549, 49.4579779]\" color=\"#0079A8\"></toujou-map-marker>\n</toujou-map>\n```\n\n\n## Mapbox parameters\nWe can find the mapbox parameters documentation [here](https://docs.mapbox.com/mapbox-gl-js/api/map/#map-parameters)\n\n\n## Attributes\n\n### class <toujou-chip class=\"chip\" chip-bg-color=\"warning\">required</toujou-chip>\nWe must add the `class=\"map\"` attribute, so the element gets the correct styles\n\n### center\nWe can add a `center` attribute to define the map's initial geographical centerpoint. If not specified it will be `[0, 0]`\n\n| ℹ️ Mapbox GL uses longitude, latitude coordinate order (as opposed to latitude, longitude) to match GeoJSON |\n|:------------------------------------------------------------------------------------------------------------|\n\n### zoom\nSet the `zoom` attribute to define the map's initial zoom level. It must be a value between 0 and 22. If not set, it will default to 0.\n\n| ℹ️ On toujou the default is 14 |\n|:-------------------------------|\n\n### map-style <toujou-chip class=\"chip\" chip-bg-color=\"warning\">required</toujou-chip>\nWe must add the `map-style` attribute with a valid mapbox style link.\n\nWe can add a link for the style on the theme module's \"mapbox custom style\" input (\"Analytics\" tab)\n\n### access-token <toujou-chip class=\"chip\" chip-bg-color=\"warning\">required</toujou-chip>\nWe must add an `access-token` attribute with a valid mapbox token value.\n\nMore info about mapbox's access token [here](https://docs.mapbox.com/help/glossary/access-token/)\n",
+          "summary": "# Mapbox We have created a `toujou-map` element, which is a wrapper for a [mapbox](https:/..."
+        }
+      }
+    }
+  }
+}

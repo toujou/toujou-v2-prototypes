@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-eventschedule": {
+      "id": "components-eventschedule",
+      "name": "EventSchedule",
+      "path": "./src/stories/02-elements/event-schedule/event-schedule.stories.ts",
+      "stories": {
+        "components-eventschedule--event-schedule": {
+          "id": "components-eventschedule--event-schedule",
+          "name": "Event Schedule",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

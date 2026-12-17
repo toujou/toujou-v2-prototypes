@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-collectioncards-card-trip": {
+      "id": "components-collectioncards-card-trip",
+      "name": "Card Trip",
+      "path": "./src/stories/02-elements/toujou-collection-item/20. card-collection/04.toujou-card--trip.stories.ts",
+      "stories": {
+        "components-collectioncards-card-trip--card-trip": {
+          "id": "components-collectioncards-card-trip--card-trip",
+          "name": "Card Trip",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

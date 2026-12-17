@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-media-media-grid": {
+      "id": "components-media-media-grid",
+      "name": "components-media-media-grid",
+      "docs": {
+        "components-media-media-grid--docs": {
+          "id": "components-media-media-grid--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/media-grid/media-grid.docs.mdx",
+          "title": "COMPONENTS/Media/Media Grid",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as MediaGridStories from './media-grid.stories';\n\n<Meta of={MediaGridStories} name=\"Docs\" />\n\n# Media elements;\nThe media elements, both images and video, are placed inside a `media-grid` element. It has the width of normal content.\n\nFor each media element we use `<toujou-single-media>` element.\n\nExample:\n```html\n<div class=\"media-grid\" media-grid-column-number=\"2\">\n    <toujou-single-media class=\"single-media\">\n        <img class=\"single-media__image\" src=\"https://picsum.photos/1599/900\" alt=\"Nice image\">\n        <toujou-media-info class=\"media-info\">\n            <button slot=\"open-button\" class=\"media-info__toggle\" aria-label=\"Toggle the image caption and / or copyright\">\n                <toujou-icon class=\"icon\" icon-color=\"background\" icon-name=\"info\" icon-size=\"ms\"></toujou-icon>\n            </button>\n            <button slot=\"close-button\" class=\"media-info__toggle\" aria-label=\"Toggle the image caption and / or copyright\">\n                <toujou-icon class=\"icon\" icon-color=\"background\" icon-name=\"close\" icon-size=\"ms\"></toujou-icon>\n            </button>\n            <figcaption slot=\"figcaption\" class=\"media-info__figcaption\">This is a beautiful description</figcaption>\n            <small slot=\"copyright\" class=\"media-info__copyright\">@Nice photographer</small>\n        </toujou-media-info>\n    </toujou-single-media>\n    <toujou-single-media class=\"single-media\">\n        <img class=\"single-media__image\" src=\"https://picsum.photos/1599/900\" alt=\"Nice image\">\n    </toujou-single-media>\n</div>\n```\n\n| ⚠️ We still need to add the `<toujou-third-party-content>` element |\n|--------------------------------------------------------------------|\n\n## Attributes\n\nThe `media-grid` element has some attributes that allow us to configure how it is rendered\n\n### media-grid-column-number\nThis attribute allows us to defined the number of columns we want to render. The grid will automatically adjust to the different viewports.\n\nValid values are `1`, `2`, `3`, and `4`\n",
+          "summary": "# Media elements; The media elements, both images and video, are placed inside a `media-gr..."
+        }
+      }
+    }
+  }
+}

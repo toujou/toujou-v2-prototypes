@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-map": {
+      "id": "components-map",
+      "name": "components-map",
+      "docs": {
+        "components-map--docs": {
+          "id": "components-map--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/map/map.docs.mdx",
+          "title": "COMPONENTS/Map",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as MapStories from './map.stories';\n\n<Meta of={MapStories} name=\"Docs\" />\n\n# Map contact\nThe \"map contact\" elements can be added in the backend.\n\nThere are a couple of different elements, which render slightly different content:\n- Map with contact information\n- Map of address\n- Map image\n- Map of coordinates\n\nEach of these versions exists with\n- Map right or map left\n- Square or 16 / 9 map\n\n## Markup example\n```html\n<toujou-map-contact class=\"map-contact\" direction=\"normal\" map-aspect-ratio=\"1-1\" element-design=\"default\">\n    <div class=\"map-contact__map-container\">\n        <img src=\"https://placehold.co/600x600.png?text=Map\" alt=\"beautiful image\" class=\"map-contact__image\">\n    </div>\n    <div class=\"map-contact__content\">\n        <h2 class=\"map-contact__headline\">Wildlife adventures</h2>\n        <address class=\"map-contact__address\">\n            Gustav-Weißkopf-Straße 5<br>\n            90768 Fürth<br>\n            <span class=\"map-contact__label\">Tel:</span> <a href=\"tel:0911 123456789\">0911 123456789</a><br>\n            <span class=\"map-contact__label\">E-Mail:</span> <a href=\"mailto:hello@dfau.de\">hello@dfau.de</a>\n        </address>\n        <div class=\"map-contact__socials\">\n            <a href=\"#\" class=\"map-contact__social\">\n                <toujou-icon class=\"icon map-contact__social-icon\" icon-color=\"font\" icon-name=\"sm-facebook\" icon-size=\"m\"></toujou-icon>\n            </a>\n            <a href=\"#\" class=\"map-contact__social\">\n                <toujou-icon class=\"icon map-contact__social-icon\" icon-color=\"font\" icon-name=\"sm-instagram\" icon-size=\"m\"></toujou-icon>\n            </a>\n            <a href=\"#\" class=\"map-contact__social\">\n                <toujou-icon class=\"icon map-contact__social-icon\" icon-color=\"font\" icon-name=\"sm-youtube\" icon-size=\"m\"></toujou-icon>\n            </a>\n        </div>\n    </div>\n</toujou-map-contact>\n```\n\n## Attributes\nThe `toujou-map-contact` element can take a couple of attributes which change how the element is rendered\n\n### `direction` <toujou-chip class=\"chip\" chip-bg-color=\"warning\">required</toujou-chip>\nThe `direction` attribute defines the order of the columns on desktop devices.\n\nPossible values are `normal` and `reverse`.\n\n### `map-aspect-ratio` <toujou-chip class=\"chip\" chip-bg-color=\"warning\">required</toujou-chip>\nThe `map-aspect-ratio` defines the aspect ratio of the map element (the container and the map itself).\n\nPossible values are `1-1` and `16-9`.\n\n### `element-design` <toujou-chip class=\"chip\" chip-bg-color=\"warning\">required</toujou-chip>\nThe `element-design` defines the design (background color and text color) for the element\n\nPossible values are:\n- `default`\n- `primary`\n- `secondary`\n- `inverted`\n",
+          "summary": "# Map contact The \"map contact\" elements can be added in the backend. There are a couple o..."
+        }
+      }
+    }
+  }
+}

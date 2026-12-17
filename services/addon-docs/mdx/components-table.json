@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-table": {
+      "id": "components-table",
+      "name": "components-table",
+      "docs": {
+        "components-table--docs": {
+          "id": "components-table--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/table/table.docs.mdx",
+          "title": "COMPONENTS/Table",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as TableStories from './table.stories';\n\n<Meta of={TableStories} name=\"Docs\" />\n\n# table\n\nThe table element renders a table on the page. To improve how it is rendered in smaller devices we must wrap it on a `toujou-table-wrapper` element\n\n## Markup example\n```html\n<toujou-table-container class=\"table-container\">\n    <table text-alignment=\"${args.tableAlignment}\" class=\"table\">\n        <caption class=\"table__caption\">\n            This is a caption\n            <span class=\"table__summary\">This is a beautiful summary</span>\n        </caption>\n        <tr>\n            <td>&nbsp;</td>\n            <td>Knocky</td>\n            <td>Flor</td>\n            <td>Ella</td>\n            <td>Juan</td>\n        </tr>\n        <tr>\n            <th>Breed</th>\n            <td>Jack Russell</td>\n            <td>Poodle</td>\n            <td>Streetdog</td>\n            <td>Cocker Spaniel</td>\n        </tr>\n        <tr>\n            <th>Age</th>\n            <td>16</td>\n            <td>9</td>\n            <td>10</td>\n            <td>5</td>\n        </tr>\n        <tr>\n            <th>Owner</th>\n            <td>Mother-in-law</td>\n            <td>Me</td>\n            <td>Me</td>\n            <td>Sister-in-law</td>\n        </tr>\n        <tr>\n            <th>Eating Habits</th>\n            <td>Eats everyone's leftovers</td>\n            <td>Nibbles at food</td>\n            <td>Hearty eater</td>\n            <td>Will eat till he explodes</td>\n        </tr>\n    </table>\n</toujou-table-container>\n```\n\n## Attributes\nThe `table` element accepts a `text-alignment` attribute, which defines the text alignment for all elements inside the table (including caption, summary, ...)\n\nAccepted values are:\n- `none`\n- `center`\n- `left`\n- `right`",
+          "summary": "# table The table element renders a table on the page. To improve how it is rendered in sm..."
+        }
+      }
+    }
+  }
+}

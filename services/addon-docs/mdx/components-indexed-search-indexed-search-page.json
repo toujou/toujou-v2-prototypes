@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-indexed-search-indexed-search-page": {
+      "id": "components-indexed-search-indexed-search-page",
+      "name": "components-indexed-search-indexed-search-page",
+      "docs": {
+        "components-indexed-search-indexed-search-page--docs": {
+          "id": "components-indexed-search-indexed-search-page--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/indexed-search/indexed-search.docs.mdx",
+          "title": "COMPONENTS/Indexed Search/Indexed Search Page",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as IndexedSearchPageStories from './indexed-search-page.stories';\n\n<Meta of={IndexedSearchPageStories} name=\"Docs\" />\n\n# &lt;indexed-search&gt;\n",
+          "summary": "# &lt;indexed-search&gt;"
+        }
+      }
+    }
+  }
+}

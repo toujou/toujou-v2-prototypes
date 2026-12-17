@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-collectioncards-card-destination-one-tour": {
+      "id": "components-collectioncards-card-destination-one-tour",
+      "name": "Card Destination One Tour",
+      "path": "./src/stories/02-elements/toujou-collection-item/20. card-collection/15.toujou-card--d1i-tour.stories.ts",
+      "stories": {
+        "components-collectioncards-card-destination-one-tour--card-destination-one-tour": {
+          "id": "components-collectioncards-card-destination-one-tour--card-destination-one-tour",
+          "name": "Card Destination One Tour",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

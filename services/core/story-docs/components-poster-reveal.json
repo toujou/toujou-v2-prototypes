@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-poster-reveal": {
+      "id": "components-poster-reveal",
+      "name": "Poster Reveal",
+      "path": "./src/stories/02-elements/poster-reveal/poster-reveal.stories.ts",
+      "stories": {
+        "components-poster-reveal--poster-reveal": {
+          "id": "components-poster-reveal--poster-reveal",
+          "name": "Poster Reveal",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,17 @@
+{
+  "components": {
+    "tests-container-queries": {
+      "id": "tests-container-queries",
+      "name": "Container Queries",
+      "path": "./src/stories/04-tests/container queries/container-queries.stories.ts",
+      "stories": {
+        "tests-container-queries--container-queries": {
+          "id": "tests-container-queries--container-queries",
+          "name": "Container Queries",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

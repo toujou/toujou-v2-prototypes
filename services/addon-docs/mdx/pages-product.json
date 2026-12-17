@@ -1,0 +1,18 @@
+{
+  "components": {
+    "pages-product": {
+      "id": "pages-product",
+      "name": "pages-product",
+      "docs": {
+        "pages-product--docs": {
+          "id": "pages-product--docs",
+          "name": "Docs",
+          "path": "./src/stories/03-pages/product/product.docs.mdx",
+          "title": "PAGES/Product",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as ProductStories from './product.stories';\n\n<Meta of={ProductStories} name=\"Docs\" />\n\n# Product page\n",
+          "summary": "# Product page"
+        }
+      }
+    }
+  }
+}

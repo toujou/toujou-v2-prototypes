@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-collectionlists-list-item-destination-one-package": {
+      "id": "components-collectionlists-list-item-destination-one-package",
+      "name": "List Item Destination One Package",
+      "path": "./src/stories/02-elements/toujou-collection-item/40. item-collection/16.toujou-list-item--d1i-package.stories.ts",
+      "stories": {
+        "components-collectionlists-list-item-destination-one-package--list-item-destination-one-package": {
+          "id": "components-collectionlists-list-item-destination-one-package--list-item-destination-one-package",
+          "name": "List Item Destination One Package",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

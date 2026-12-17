@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-p-n-nav": {
+      "id": "components-p-n-nav",
+      "name": "P N Nav",
+      "path": "./src/stories/02-elements/pn-nav/pn-nav.stories.ts",
+      "stories": {
+        "components-p-n-nav--pn-nav": {
+          "id": "components-p-n-nav--pn-nav",
+          "name": "PN Nav",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

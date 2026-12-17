@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-footer-layouts": {
+      "id": "components-footer-layouts",
+      "name": "Footer Layouts",
+      "path": "./src/stories/02-elements/footer-layouts/footer-layouts.stories.ts",
+      "stories": {
+        "components-footer-layouts--footer-layouts": {
+          "id": "components-footer-layouts--footer-layouts",
+          "name": "Footer Layouts",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

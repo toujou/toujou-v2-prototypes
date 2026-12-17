@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-a11yinfo": {
+      "id": "components-a11yinfo",
+      "name": "A11yInfo",
+      "path": "./src/stories/02-elements/a11y-info/a11y-info.stories.ts",
+      "stories": {
+        "components-a11yinfo--a-11-y-info": {
+          "id": "components-a11yinfo--a-11-y-info",
+          "name": "A 11 Y Info",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,18 @@
+{
+  "components": {
+    "pages-trip-group-trip": {
+      "id": "pages-trip-group-trip",
+      "name": "pages-trip-group-trip",
+      "docs": {
+        "pages-trip-group-trip--docs": {
+          "id": "pages-trip-group-trip--docs",
+          "name": "Docs",
+          "path": "./src/stories/03-pages/trip/trip.docs.mdx",
+          "title": "PAGES/Trip/Group Trip",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as GroupTrip from './group-trip.stories';\n\n<Meta of={GroupTrip} name=\"Docs\" />\n\n# Trip page\n",
+          "summary": "# Trip page"
+        }
+      }
+    }
+  }
+}

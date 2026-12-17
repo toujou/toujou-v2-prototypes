@@ -1,0 +1,18 @@
+{
+  "components": {
+    "pages-event-with-content": {
+      "id": "pages-event-with-content",
+      "name": "pages-event-with-content",
+      "docs": {
+        "pages-event-with-content--docs": {
+          "id": "pages-event-with-content--docs",
+          "name": "Docs",
+          "path": "./src/stories/03-pages/event/event.docs.mdx",
+          "title": "PAGES/Event/With Content",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as EventWithContent from './event-with-content.stories';\n\n<Meta of={EventWithContent} name=\"Docs\" />\n\n# Event page\n",
+          "summary": "# Event page"
+        }
+      }
+    }
+  }
+}

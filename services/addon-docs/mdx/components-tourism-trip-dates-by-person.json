@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-tourism-trip-dates-by-person": {
+      "id": "components-tourism-trip-dates-by-person",
+      "name": "components-tourism-trip-dates-by-person",
+      "docs": {
+        "components-tourism-trip-dates-by-person--docs": {
+          "id": "components-tourism-trip-dates-by-person--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/trip-dates-by-person/trip-dates-by-person.docs.mdx",
+          "title": "COMPONENTS/Tourism/Trip Dates By Person",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as TripDatesByPersonStories from './trip-dates-by-person.stories';\n\n<Meta of={TripDatesByPersonStories} name=\"Docs\" />\n\n# Tripdates by person\n\nContent element: Trip / Tripdates by person\n",
+          "summary": "# Tripdates by person Content element: Trip / Tripdates by person"
+        }
+      }
+    }
+  }
+}

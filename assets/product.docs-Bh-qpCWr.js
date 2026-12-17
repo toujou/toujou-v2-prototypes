@@ -1,0 +1,2 @@
+import{u as r,j as o}from"./index-CRPybKER.js";import{M as s}from"./blocks-DcwY6Dte.js";import{P as c}from"./product.stories-D5w9OKbg.js";import"./iframe-B85Ak9Zo.js";import"./preload-helper-PPVm8Dsz.js";function e(t){const n={h1:"h1",...r(),...t.components};return o.jsxs(o.Fragment,{children:[o.jsx(s,{of:c,name:"Docs"}),`
+`,o.jsx(n.h1,{id:"product-page",children:"Product page"})]})}function d(t={}){const{wrapper:n}={...r(),...t.components};return n?o.jsx(n,{...t,children:o.jsx(e,{...t})}):e(t)}export{d as default};

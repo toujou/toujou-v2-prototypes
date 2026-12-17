@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-blockquote-toujou-blockquote-grid": {
+      "id": "components-blockquote-toujou-blockquote-grid",
+      "name": "Toujou Blockquote Grid",
+      "path": "./src/stories/02-elements/blockquote-grid/blockquote-grid.stories.ts",
+      "stories": {
+        "components-blockquote-toujou-blockquote-grid--toujou-blockquote-grid": {
+          "id": "components-blockquote-toujou-blockquote-grid--toujou-blockquote-grid",
+          "name": "Toujou Blockquote Grid",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

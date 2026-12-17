@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-header-header-slider": {
+      "id": "components-header-header-slider",
+      "name": "Header Slider",
+      "path": "./src/stories/02-elements/header-slider/header-slider.stories.ts",
+      "stories": {
+        "components-header-header-slider--header-slider": {
+          "id": "components-header-header-slider--header-slider",
+          "name": "Header Slider",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

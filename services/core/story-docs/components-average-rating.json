@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-average-rating": {
+      "id": "components-average-rating",
+      "name": "Average Rating",
+      "path": "./src/stories/02-elements/average-rating/average-rating.stories.ts",
+      "stories": {
+        "components-average-rating--average-rating": {
+          "id": "components-average-rating--average-rating",
+          "name": "Average Rating",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

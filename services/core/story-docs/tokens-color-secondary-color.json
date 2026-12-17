@@ -1,0 +1,17 @@
+{
+  "components": {
+    "tokens-color-secondary-color": {
+      "id": "tokens-color-secondary-color",
+      "name": "Secondary Color",
+      "path": "./src/stories/01-tokens/color-secondary.stories.ts",
+      "stories": {
+        "tokens-color-secondary-color--secondary-color": {
+          "id": "tokens-color-secondary-color--secondary-color",
+          "name": "Secondary Color",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

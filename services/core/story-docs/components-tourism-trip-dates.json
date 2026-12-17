@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-tourism-trip-dates": {
+      "id": "components-tourism-trip-dates",
+      "name": "Trip Dates",
+      "path": "./src/stories/02-elements/trip-dates/trip-dates.stories.ts",
+      "stories": {
+        "components-tourism-trip-dates--tripdates": {
+          "id": "components-tourism-trip-dates--tripdates",
+          "name": "Tripdates",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

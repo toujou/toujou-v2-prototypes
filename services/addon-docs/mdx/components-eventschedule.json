@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-eventschedule": {
+      "id": "components-eventschedule",
+      "name": "components-eventschedule",
+      "docs": {
+        "components-eventschedule--docs": {
+          "id": "components-eventschedule--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/event-schedule/event-schedule.docs.mdx",
+          "title": "COMPONENTS/EventSchedule",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as EventScheduleStories from './event-schedule.stories';\n\n<Meta of={EventScheduleStories} name=\"Docs\" />\n\n# Event schedule\n\nThe event schedule element renders event-schedule-card element inside a card-collection.\n\nThese cards show only the most important event information.\n\n## Markup example\n```html\n<div class=\"event-schedule-card\">\n    <div class=\"event-schedule-card__top\">\n        <div class=\"calendar-pages\" aria-label=\"calendar page with date / time information\">\n            <time class=\"calendar-page\" datetime=\"2025-11-14\">\n                <div class=\"calendar-page__date\">\n                    <p class=\"calendar-page__month\">Nov</p>\n                    <p class=\"calendar-page__day\">14</p>\n                    <p class=\"calendar-page__year\">2025</p>\n                </div>\n            </time>\n        </div>\n        <toujou-chip class=\"chip\" chip-size=\"small\" chip-bg-color=\"error\">Event abgesagt</toujou-chip>\n    </div>\n    <div class=\"event-schedule-card__content\">\n        <h3 class=\"event-schedule-card__title\">The artist formerly known as Prince</h3>\n        <p class=\"event-schedule-card__info\">\n            <toujou-icon class=\"icon\" icon-name=\"info\" icon-color=\"primary\" icon-size=\"ms\"></toujou-icon>\n            <span class=\"event-schedule-card__info-text\">Meistersingerhalle - Nürnberg</span>\n        </p>\n    </div>\n    <a href=\"#\" class=\"event-schedule-card__button\">\n        <toujou-icon class=\"icon\" icon-name=\"arrow-right\" icon-size=\"ms\"></toujou-icon>\n        Mehr Informationen\n    </a>\n</div>\n```\n",
+          "summary": "# Event schedule The event schedule element renders event-schedule-card element inside a c..."
+        }
+      }
+    }
+  }
+}

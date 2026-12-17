@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-lazy-render": {
+      "id": "components-lazy-render",
+      "name": "components-lazy-render",
+      "docs": {
+        "components-lazy-render--docs": {
+          "id": "components-lazy-render--docs",
+          "name": "Docs",
+          "path": "./src/stories/02-elements/lazy-render/lazy-render.docs.mdx",
+          "title": "COMPONENTS/Lazy Render",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as LazyRenderStories from './lazy-render.stories';\n\n<Meta of={LazyRenderStories} name=\"Docs\" />\n\n#lazy render\n\nUser the `toujou-lazy-render` web-component\n",
+          "summary": "#lazy render User the `toujou-lazy-render` web-component"
+        }
+      }
+    }
+  }
+}

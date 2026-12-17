@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-countdown": {
+      "id": "components-countdown",
+      "name": "Countdown",
+      "path": "./src/stories/02-elements/countdown/countdown.stories.ts",
+      "stories": {
+        "components-countdown--countdown": {
+          "id": "components-countdown--countdown",
+          "name": "Countdown",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

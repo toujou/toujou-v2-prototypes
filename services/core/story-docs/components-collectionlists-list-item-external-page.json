@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-collectionlists-list-item-external-page": {
+      "id": "components-collectionlists-list-item-external-page",
+      "name": "List Item External Page",
+      "path": "./src/stories/02-elements/toujou-collection-item/40. item-collection/10.toujou-list-item--external-page.stories.ts",
+      "stories": {
+        "components-collectionlists-list-item-external-page--list-item-external-page": {
+          "id": "components-collectionlists-list-item-external-page--list-item-external-page",
+          "name": "List Item External Page",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

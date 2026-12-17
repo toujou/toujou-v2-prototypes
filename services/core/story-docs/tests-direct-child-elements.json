@@ -1,0 +1,17 @@
+{
+  "components": {
+    "tests-direct-child-elements": {
+      "id": "tests-direct-child-elements",
+      "name": "Direct Child Elements",
+      "path": "./src/stories/04-tests/direct-child-elements/direct-child-elements.stories.ts",
+      "stories": {
+        "tests-direct-child-elements--direct-child-elements": {
+          "id": "tests-direct-child-elements--direct-child-elements",
+          "name": "Direct Child Elements",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

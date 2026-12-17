@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-tourism-location-list": {
+      "id": "components-tourism-location-list",
+      "name": "Location List",
+      "path": "./src/stories/02-elements/location-list/location-list.stories.ts",
+      "stories": {
+        "components-tourism-location-list--location-list": {
+          "id": "components-tourism-location-list--location-list",
+          "name": "Location List",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,17 @@
+{
+  "components": {
+    "pages-person-person-no-content": {
+      "id": "pages-person-person-no-content",
+      "name": "Person No Content",
+      "path": "./src/stories/03-pages/person/person-no-content.stories.ts",
+      "stories": {
+        "pages-person-person-no-content--person-no-content": {
+          "id": "pages-person-person-no-content--person-no-content",
+          "name": "Person No Content",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

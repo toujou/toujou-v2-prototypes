@@ -1,0 +1,18 @@
+{
+  "components": {
+    "pages-accommodation-accommodation-with-content": {
+      "id": "pages-accommodation-accommodation-with-content",
+      "name": "pages-accommodation-accommodation-with-content",
+      "docs": {
+        "pages-accommodation-accommodation-with-content--docs": {
+          "id": "pages-accommodation-accommodation-with-content--docs",
+          "name": "Docs",
+          "path": "./src/stories/03-pages/accommodation/accommodation.docs.mdx",
+          "title": "PAGES/Accommodation/Accommodation With Content",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport * as AccommodationWithContent from './accommodation-with-content.stories';\n\n<Meta of={AccommodationWithContent} name=\"Docs\" />\n\n# Accommodation page\n",
+          "summary": "# Accommodation page"
+        }
+      }
+    }
+  }
+}
