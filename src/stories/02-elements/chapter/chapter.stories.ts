@@ -79,7 +79,6 @@ export default {
             description: "Choose the padding top for the chapter",
             options: ['default', 'none', 'xs', 's', 'base', 'm', 'l', 'xl'],
             control: { type: 'radio' },
-            defaultValue: ['default'],
             required: true,
         },
         paddingBottom: {

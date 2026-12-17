@@ -41,7 +41,6 @@ export default {
             name: 'autoplay',
             description: "Slide automatically",
             control: { type: 'boolean' },
-            defaultValue: 'false',
             required: true,
         },
         autoplayInterval: {
