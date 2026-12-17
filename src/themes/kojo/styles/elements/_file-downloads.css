@@ -1,0 +1,46 @@
+.file-downloads {
+    --file-downloads-column-count: 1;
+    --file-downloads-display: block;
+    --file-downloads-width: var(--content-width-with-padding);
+    --file-downloads-margin: var(--spacing-between-elements-normal) auto 0;
+
+    --file-downloads-list-style: none;
+    --file-downloads-list-padding: 0;
+    --file-downloads-list-margin: 0;
+    --file-downloads-list-display: flex;
+    --file-downloads-list-flex-flow: row wrap;
+
+    display: var(--file-downloads-display);
+    width: var(--file-downloads-width);
+    max-width: var(--file-downloads-max-width);
+    margin: var(--file-downloads-margin);
+    container-name: file-downloads;
+    container-type: inline-size;
+}
+
+.file-downloads[data-file-downloads-layout="list"] {
+    --file-downloads-max-width: var(--content-max-width);
+    --file-downloads-list-gap: 0;
+    --file-downloads-list-display: grid;
+}
+
+.file-downloads[data-file-downloads-layout="grid"] {
+    --file-downloads-max-width: var(--content-wide-max-width);
+    --file-downloads-list-gap: var(--content-spacing-between-columns);
+    --file-downloads-list-display: flex;
+    --file-downloads-list-flex-flow: row wrap;
+    --file-downloads-list-justify-content: center;
+}
+
+.file-downloads__list {
+    list-style: var(--file-downloads-list-style);
+    padding: var(--file-downloads-list-padding);
+    margin: var(--file-downloads-list-margin);
+    display: var(--file-downloads-list-display);
+    gap: var(--file-downloads-list-gap);
+}
+
+.file-downloads[data-file-downloads-layout="grid"] .file-downloads__list {
+    flex-flow: var(--file-downloads-list-flex-flow);
+    justify-content: var(--file-downloads-list-justify-content);
+}
