@@ -61,20 +61,6 @@ export default definePreview({
             },
         },
         options: {
-            storySort: {
-                method: 'alphabetic',
-                includeNames: true,
-                order: [
-                    'COMPONENTS',
-                    [
-                        ['Tourism', ['*', ['*', 'Docs']]],
-                        '*',
-                        ['*', 'Docs'],
-                    ],
-                    'TOKENS',
-                    'PAGES',
-                ],
-            },
             selectedPanel: 'storybook/controls/panel',
         },
     },

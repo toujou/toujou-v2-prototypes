@@ -29,5 +29,22 @@ export default {
     "features": {
         // Disable interactive onboarding checklist widget on the sidebar
         "sidebarOnboardingChecklist": false,
-    }
+    },
+    "storySorts": [
+        {
+            "method": "alphabetical",
+            "includeNames": true,
+            "order": [
+                "COMPONENTS",
+                [
+                    ["Tourism", ["*", ["*", "Docs"]]],
+                    "*",
+                    ["*", "Docs"],
+                ],
+                "TOKENS",
+                "PAGES",
+                "TESTS",
+            ],
+        },
+    ],
 };
