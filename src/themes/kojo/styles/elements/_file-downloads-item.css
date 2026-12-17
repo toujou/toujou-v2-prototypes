@@ -8,11 +8,11 @@
         "button button";
     --file-downloads-item-content-gap: var(--spacing-normal);
     --file-downloads-item-content-background-color: var(--color-bg);
-    --file-downloads-item-content-border-radius: 0;
+    --file-downloads-item-content-border-radius: var(--border-radius-normal);
     --file-downloads-item-content-padding: var(--spacing-normal);
 
     --file-downloads-item-icon-size: var(--spacing-xl);
-    --file-downloads-item-icon-border-radius: var(--border-radius-normal);
+    --file-downloads-item-icon-border-radius: 0;
     --file-downloads-item-icon-color: var(--color-font-light);
 
     --file-downloads-item-thumbnail-border-radius: var(--border-radius-s);
