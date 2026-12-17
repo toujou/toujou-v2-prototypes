@@ -1,0 +1,3 @@
+import{u as i,j as n}from"./index-B5crmynl.js";import{M as r}from"./blocks-CnGEvhbV.js";import{A as s}from"./additional-info.stories-A3ciKwI9.js";import"./iframe-CTcX3tQz.js";import"./preload-helper-PPVm8Dsz.js";function e(o){const t={h1:"h1",p:"p",...i(),...o.components};return n.jsxs(n.Fragment,{children:[n.jsx(r,{of:s,name:"Docs"}),`
+`,n.jsx(t.h1,{id:"additional-info",children:"Additional-info"}),`
+`,n.jsx(t.p,{children:"Additional information element used on several other components, for instance on the tourism tripdates"})]})}function p(o={}){const{wrapper:t}={...i(),...o.components};return t?n.jsx(t,{...o,children:n.jsx(e,{...o})}):e(o)}export{p as default};

@@ -1,2 +1,0 @@
-import{u as e,j as n}from"./index-CRPybKER.js";import{M as r}from"./blocks-DcwY6Dte.js";import{L as i}from"./lists.stories-B1XKHZPe.js";import"./iframe-B85Ak9Zo.js";import"./preload-helper-PPVm8Dsz.js";function s(t){const o={h1:"h1",...e(),...t.components};return n.jsxs(n.Fragment,{children:[n.jsx(r,{of:i,name:"Docs"}),`
-`,n.jsx(o.h1,{id:"lists",children:"Lists"})]})}function f(t={}){const{wrapper:o}={...e(),...t.components};return o?n.jsx(o,{...t,children:n.jsx(s,{...t})}):s(t)}export{f as default};

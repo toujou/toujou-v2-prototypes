@@ -1,0 +1,2 @@
+import{u as r,j as o}from"./index-B5crmynl.js";import{M as s}from"./blocks-CnGEvhbV.js";import{F as i}from"./felogin-login.stories-C30nhhP6.js";import"./iframe-CTcX3tQz.js";import"./preload-helper-PPVm8Dsz.js";function e(n){const t={h1:"h1",...r(),...n.components};return o.jsxs(o.Fragment,{children:[o.jsx(s,{of:i,name:"Docs"}),`
+`,o.jsx(t.h1,{id:"felogin",children:"Felogin"})]})}function f(n={}){const{wrapper:t}={...r(),...n.components};return t?o.jsx(t,{...n,children:o.jsx(e,{...n})}):e(n)}export{f as default};

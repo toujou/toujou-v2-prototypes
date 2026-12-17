@@ -1,3 +1,0 @@
-import{u as r,j as e}from"./index-CRPybKER.js";import{M as s}from"./blocks-DcwY6Dte.js";import{R as a}from"./read-more.stories-Hh3lGrEa.js";import"./iframe-B85Ak9Zo.js";import"./preload-helper-PPVm8Dsz.js";function n(t){const o={code:"code",h1:"h1",p:"p",...r(),...t.components};return e.jsxs(e.Fragment,{children:[e.jsx(s,{of:a,name:"Docs"}),`
-`,e.jsx(o.h1,{id:"toujou-read-more",children:"<toujou-read-more>"}),`
-`,e.jsxs(o.p,{children:["The ",e.jsx(o.code,{children:"&lt;toujou-read-more&gt;"})," is a custom element that renders a alert element to the page."]})]})}function j(t={}){const{wrapper:o}={...r(),...t.components};return o?e.jsx(o,{...t,children:e.jsx(n,{...t})}):n(t)}export{j as default};

@@ -1,0 +1,2 @@
+import{u as r,j as o}from"./index-B5crmynl.js";import{M as s}from"./blocks-CnGEvhbV.js";import{L as i}from"./lightbox.stories-CZTj2TCc.js";import"./iframe-CTcX3tQz.js";import"./preload-helper-PPVm8Dsz.js";import"./photoswipe-lightbox-creator-BKHHoylo.js";function e(t){const n={h1:"h1",...r(),...t.components};return o.jsxs(o.Fragment,{children:[o.jsx(s,{of:i,name:"Docs"}),`
+`,o.jsx(n.h1,{id:"lightbox",children:"Lightbox"})]})}function p(t={}){const{wrapper:n}={...r(),...t.components};return n?o.jsx(n,{...t,children:o.jsx(e,{...t})}):e(t)}export{p as default};

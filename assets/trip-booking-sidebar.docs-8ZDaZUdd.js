@@ -1,3 +1,0 @@
-import{u as r,j as n}from"./index-CRPybKER.js";import{M as i}from"./blocks-DcwY6Dte.js";import{T as s}from"./trip-booking-sidebar.stories-Dnqu2Ayx.js";import"./iframe-B85Ak9Zo.js";import"./preload-helper-PPVm8Dsz.js";function t(o){const e={h1:"h1",p:"p",...r(),...o.components};return n.jsxs(n.Fragment,{children:[n.jsx(i,{of:s,name:"Docs"}),`
-`,n.jsx(e.h1,{id:"trip-page-booking-sidebar",children:"Trip page booking sidebar"}),`
-`,n.jsx(e.p,{children:"Side bar rendered on teh trip booking page with a contact-teaser and a booking-summary sections"})]})}function u(o={}){const{wrapper:e}={...r(),...o.components};return e?n.jsx(e,{...o,children:n.jsx(t,{...o})}):t(o)}export{u as default};

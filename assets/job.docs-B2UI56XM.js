@@ -1,0 +1,2 @@
+import{u as r,j as t}from"./index-B5crmynl.js";import{M as s}from"./blocks-CnGEvhbV.js";import{J as m}from"./job-no-content.stories-BhY_A_ae.js";import"./iframe-CTcX3tQz.js";import"./preload-helper-PPVm8Dsz.js";function e(o){const n={h1:"h1",...r(),...o.components};return t.jsxs(t.Fragment,{children:[t.jsx(s,{of:m,name:"Docs"}),`
+`,t.jsx(n.h1,{id:"job-page",children:"Job page"})]})}function x(o={}){const{wrapper:n}={...r(),...o.components};return n?t.jsx(n,{...o,children:t.jsx(e,{...o})}):e(o)}export{x as default};

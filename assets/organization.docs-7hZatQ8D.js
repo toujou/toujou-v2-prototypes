@@ -1,0 +1,2 @@
+import{u as r,j as t}from"./index-B5crmynl.js";import{M as a}from"./blocks-CnGEvhbV.js";import{O as i}from"./organization.stories-COwqVEX1.js";import"./iframe-CTcX3tQz.js";import"./preload-helper-PPVm8Dsz.js";function e(n){const o={h1:"h1",...r(),...n.components};return t.jsxs(t.Fragment,{children:[t.jsx(a,{of:i,name:"Docs"}),`
+`,t.jsx(o.h1,{id:"organization-page",children:"Organization page"})]})}function x(n={}){const{wrapper:o}={...r(),...n.components};return o?t.jsx(o,{...n,children:t.jsx(e,{...n})}):e(n)}export{x as default};

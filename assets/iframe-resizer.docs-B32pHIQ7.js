@@ -1,0 +1,3 @@
+import{u as n,j as e}from"./index-B5crmynl.js";import{M as s}from"./blocks-CnGEvhbV.js";import{I as i}from"./iframe-resizer.stories-Bqe17YuN.js";import"./iframe-CTcX3tQz.js";import"./preload-helper-PPVm8Dsz.js";function t(o){const r={code:"code",h1:"h1",p:"p",...n(),...o.components};return e.jsxs(e.Fragment,{children:[e.jsx(s,{of:i,name:"Docs"}),`
+`,e.jsx(r.h1,{id:"toujou-iframe-resizer",children:"<toujou-iframe-resizer>"}),`
+`,e.jsxs(r.p,{children:["The ",e.jsx(r.code,{children:"<toujou-iframe-resizer>"})," is a wrapper for Iframes to help us resize the iFrame to fit the content"]})]})}function p(o={}){const{wrapper:r}={...n(),...o.components};return r?e.jsx(r,{...o,children:e.jsx(t,{...o})}):t(o)}export{p as default};

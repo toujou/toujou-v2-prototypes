@@ -1,2 +1,0 @@
-import{u as r,j as n}from"./index-CRPybKER.js";import{M as s}from"./blocks-DcwY6Dte.js";import{E as m}from"./event-with-content.stories-Bsr2xX19.js";import"./iframe-B85Ak9Zo.js";import"./preload-helper-PPVm8Dsz.js";function o(t){const e={h1:"h1",...r(),...t.components};return n.jsxs(n.Fragment,{children:[n.jsx(s,{of:m,name:"Docs"}),`
-`,n.jsx(e.h1,{id:"event-page",children:"Event page"})]})}function x(t={}){const{wrapper:e}={...r(),...t.components};return e?n.jsx(e,{...t,children:n.jsx(o,{...t})}):o(t)}export{x as default};
