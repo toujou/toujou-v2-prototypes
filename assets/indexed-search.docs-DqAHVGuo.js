@@ -1,2 +1,0 @@
-import{u as r,j as n}from"./index-B5crmynl.js";import{M as s}from"./blocks-CnGEvhbV.js";import{I as a}from"./indexed-search-page.stories-DH7l_l97.js";import"./iframe-CTcX3tQz.js";import"./preload-helper-PPVm8Dsz.js";function o(e){const t={h1:"h1",...r(),...e.components};return n.jsxs(n.Fragment,{children:[n.jsx(s,{of:a,name:"Docs"}),`
-`,n.jsx(t.h1,{id:"indexed-search",children:"<indexed-search>"})]})}function h(e={}){const{wrapper:t}={...r(),...e.components};return t?n.jsx(t,{...e,children:n.jsx(o,{...e})}):o(e)}export{h as default};

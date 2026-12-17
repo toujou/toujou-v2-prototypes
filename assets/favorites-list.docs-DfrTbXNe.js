@@ -1,0 +1,2 @@
+import{u as s,j as o}from"./index-Q7bqQqrB.js";import{M as r}from"./blocks-DdO59GqM.js";import{F as i}from"./favorites-list.stories-PSjb3PMA.js";import"./iframe-N6yAUVnu.js";import"./preload-helper-PPVm8Dsz.js";function e(t){const n={h1:"h1",...s(),...t.components};return o.jsxs(o.Fragment,{children:[o.jsx(r,{of:i,name:"Docs"}),`
+`,o.jsx(n.h1,{id:"favorites-list",children:"Favorites-list"})]})}function f(t={}){const{wrapper:n}={...s(),...t.components};return n?o.jsx(n,{...t,children:o.jsx(e,{...t})}):e(t)}export{f as default};

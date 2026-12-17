@@ -1,0 +1,2 @@
+import{u as e,j as n}from"./index-Q7bqQqrB.js";import{M as i}from"./blocks-DdO59GqM.js";import{T as s}from"./trip-description.stories--BUuXhEP.js";import"./iframe-N6yAUVnu.js";import"./preload-helper-PPVm8Dsz.js";function r(t){const o={h1:"h1",...e(),...t.components};return n.jsxs(n.Fragment,{children:[n.jsx(i,{of:s,name:"Docs"}),`
+`,n.jsx(o.h1,{id:"tourism-trip-description",children:"Tourism trip description"})]})}function x(t={}){const{wrapper:o}={...e(),...t.components};return o?n.jsx(o,{...t,children:n.jsx(r,{...t})}):r(t)}export{x as default};

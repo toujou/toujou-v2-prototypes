@@ -1,2 +1,0 @@
-import{u as e,j as n}from"./index-B5crmynl.js";import{M as r}from"./blocks-CnGEvhbV.js";import{S as i}from"./season-switch.stories-uy7CITfQ.js";import"./iframe-CTcX3tQz.js";import"./preload-helper-PPVm8Dsz.js";function s(t){const o={h1:"h1",...e(),...t.components};return n.jsxs(n.Fragment,{children:[n.jsx(r,{of:i,name:"Docs"}),`
-`,n.jsx(o.h1,{id:"season-switch",children:"season-switch"})]})}function x(t={}){const{wrapper:o}={...e(),...t.components};return o?n.jsx(o,{...t,children:n.jsx(s,{...t})}):s(t)}export{x as default};
